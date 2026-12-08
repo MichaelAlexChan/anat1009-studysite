@@ -1,85 +1,4208 @@
 [
-  {"id":"intro-001","lecture":"Introduction","topic":"Anatomy & physiology","type":"single","difficulty":"Easy","prompt":"Which statement best distinguishes anatomy from physiology?","options":["Anatomy studies function; physiology studies structure","Anatomy studies structure; physiology studies function","Both terms refer only to microscopic structures","Anatomy studies disease; physiology studies treatment"],"answer":1,"explanation":"The lecture defines anatomy as the study of body structure (form, position, size and relationships) and physiology as the study of body function—how things work.","source":{"file":"ANAT1009 - Introduction","page":16}},
-  {"id":"intro-002","lecture":"Introduction","topic":"Levels of organization","type":"single","difficulty":"Easy","prompt":"Which sequence correctly orders structural complexity from simplest to most complex?","options":["Cell → molecule → tissue → organ → organ system → organism","Molecule → cell → tissue → organ → organ system → organism","Tissue → cell → molecule → organ system → organ → organism","Molecule → tissue → cell → organ → organism → organ system"],"answer":1,"explanation":"The slides list molecules, cells, tissues, organs, organ systems and the organism in increasing order of structural complexity.","source":{"file":"ANAT1009 - Introduction","page":19}},
-  {"id":"intro-003","lecture":"Introduction","topic":"Homeostasis","type":"single","difficulty":"Moderate","prompt":"A physiological variable moves away from its normal range. Which response best describes the negative-feedback process presented in the lecture?","options":["The change is amplified until the variable reaches an extreme","The body detects the change and activates mechanisms that move conditions back toward normal","The body permanently turns off all regulatory mechanisms","The variable changes without any response from the body"],"answer":1,"explanation":"Homeostasis is a relatively steady internal state. Negative-feedback mechanisms respond to a deviation and act to restore conditions toward normal; once homeostasis is achieved, the mechanisms are turned off.","source":{"file":"ANAT1009 - Introduction","page":35}},
-  {"id":"intro-004","lecture":"Introduction","topic":"Anatomical position","type":"single","difficulty":"Easy","prompt":"Which description matches the standard anatomical position?","options":["Standing erect, feet close together, arms at sides, palms facing forward","Standing erect, arms crossed, palms facing backward","Lying supine with arms above the head","Standing with palms facing the thighs"],"answer":0,"explanation":"The lecture defines anatomical position as standing erect with feet close together, arms at the sides and palms facing forward. Anatomical descriptions assume this position unless stated otherwise.","source":{"file":"ANAT1009 - Introduction","page":52}},
-  {"id":"intro-005","lecture":"Introduction","topic":"Body planes","type":"single","difficulty":"Moderate","prompt":"A transverse plane divides the body into which portions?","options":["Left and right","Anterior and posterior","Superior and inferior","Proximal and distal"],"answer":2,"explanation":"The transverse (horizontal) plane separates the body into superior and inferior portions. The sagittal plane separates left and right; the frontal (coronal) plane separates anterior and posterior.","source":{"file":"ANAT1009 - Introduction","page":68}},
-
-  {"id":"cells-001","lecture":"Cells & Tissues","topic":"Genetics","type":"single","difficulty":"Easy","prompt":"Where are human chromosomes stored in a typical body cell, according to the lecture?","options":["Cell membrane","Cytoplasm","Nucleus","Ribosome"],"answer":2,"explanation":"The slides state that human DNA is divided into chromosomes and that the chromosomes are stored in the cell nucleus.","source":{"file":"ANAT1009 - Cells and Tissues","page":9}},
-  {"id":"cells-002","lecture":"Cells & Tissues","topic":"Genetics","type":"single","difficulty":"Easy","prompt":"What is the role of genes described in the lecture?","options":["They store fats for later use","They encode information needed to make specific proteins","They form the cell membrane","They directly produce ATP"],"answer":1,"explanation":"Genes are short segments of DNA on chromosomes. The lecture describes them as blueprints containing information needed to make specific proteins.","source":{"file":"ANAT1009 - Cells and Tissues","page":11}},
-  {"id":"cells-003","lecture":"Cells & Tissues","topic":"Stem cells","type":"single","difficulty":"Moderate","prompt":"What happens when a stem cell differentiates?","options":["It loses all its DNA","It matures into a cell type with a specific function","It becomes an extracellular fluid compartment","It changes into a chromosome"],"answer":1,"explanation":"The slides describe stem cells as cells without a specific function other than dividing. They can mature (differentiate) into specific cell types.","source":{"file":"ANAT1009 - Cells and Tissues","page":14}},
-  {"id":"cells-004","lecture":"Cells & Tissues","topic":"Epithelial tissue","type":"single","difficulty":"Moderate","prompt":"Which combination is characteristic of epithelial tissue in the lecture?","options":["Widely spaced cells and abundant blood vessels","Tightly packed cells, a free apical surface and a basal surface attached to a basement membrane","Cells embedded in a hard mineral matrix","Long contractile cells arranged into sarcomeres"],"answer":1,"explanation":"The lecture describes epithelial cells as tightly packed, with an unattached apical surface and a basal surface attached to a basement membrane. Epithelial tissue is not vascularized.","source":{"file":"ANAT1009 - Cells and Tissues","page":19}},
-  {"id":"cells-005","lecture":"Cells & Tissues","topic":"Epithelial tissue","type":"single","difficulty":"Moderate","prompt":"A tissue appears to have multiple layers because its nuclei are at different heights, but every cell contacts the basement membrane. How is it classified?","options":["Simple","Stratified","Pseudostratified","Transitional"],"answer":2,"explanation":"Pseudostratified epithelium looks stratified, but all cells are attached to the basement membrane. Simple epithelium is one cell thick; stratified epithelium has multiple layers.","source":{"file":"ANAT1009 - Cells and Tissues","page":26}},
-
-  {"id":"skeletal-001","lecture":"Skeletal System","topic":"Bone functions","type":"single","difficulty":"Easy","prompt":"Which of the following is NOT listed as a function of bones in the lecture?","options":["Support","Protection","Blood cell formation","Production of digestive enzymes"],"answer":3,"explanation":"The lecture lists support, protection, movement, storage of minerals and fat, and blood cell formation (hematopoiesis) as bone functions.","source":{"file":"ANAT1009 - Skeletal","page":5}},
-  {"id":"skeletal-002","lecture":"Skeletal System","topic":"Bone cells","type":"single","difficulty":"Moderate","prompt":"Which bone cell synthesizes and secretes osteoid and initiates calcification?","options":["Osteoclast","Osteocyte","Osteoblast","Osteoprogenitor cell"],"answer":2,"explanation":"Osteoblasts produce osteoid (pre-bone matrix) and initiate calcification. When surrounded by matrix, they become osteocytes.","source":{"file":"ANAT1009 - Skeletal","page":14}},
-  {"id":"skeletal-003","lecture":"Skeletal System","topic":"Bone cells","type":"single","difficulty":"Moderate","prompt":"A cell releases enzymes that dissolve bone matrix during bone resorption. Which cell is responsible?","options":["Osteoblast","Osteoclast","Osteocyte","Osteoprogenitor cell"],"answer":1,"explanation":"Osteoclasts secrete enzymes that dissolve bone matrix. The slides associate them with bone growth, repair and remodeling.","source":{"file":"ANAT1009 - Skeletal","page":17}},
-  {"id":"skeletal-004","lecture":"Skeletal System","topic":"Compact vs. spongy bone","type":"single","difficulty":"Moderate","prompt":"Which statement correctly compares compact and spongy bone?","options":["Compact bone contains trabeculae but no osteons","Spongy bone is organized into osteons","Compact bone is composed of osteons; spongy bone is a latticework of trabeculae and has no osteons","Both types consist only of marrow"],"answer":2,"explanation":"The slides describe compact bone as composed of osteons. Spongy bone is a latticework of thin plates called trabeculae and does not contain osteons.","source":{"file":"ANAT1009 - Skeletal","page":22}},
-  {"id":"skeletal-005","lecture":"Skeletal System","topic":"Skeleton divisions","type":"single","difficulty":"Easy","prompt":"Which structures belong to the axial skeleton in the lecture's overview?","options":["Upper limbs, pelvic girdle and lower limbs","Skull, spinal column and thoracic cage","Only the vertebral column","Shoulder girdle, arms and hands"],"answer":1,"explanation":"The axial skeleton consists of the skull, spinal column and thoracic cage. The appendicular skeleton includes the limbs and girdles.","source":{"file":"ANAT1009 - Skeletal","page":40}},
-
-  {"id":"muscle-001","lecture":"Muscular System","topic":"Muscle organization","type":"single","difficulty":"Moderate","prompt":"Which connective tissue sheath surrounds an individual skeletal muscle fibre?","options":["Epimysium","Perimysium","Endomysium","Periosteum"],"answer":2,"explanation":"The slides identify endomysium as the connective tissue sheath around each muscle fibre. Perimysium surrounds a fascicle; epimysium surrounds the whole muscle.","source":{"file":"ANAT1009 - Muscle","page":16}},
-  {"id":"muscle-002","lecture":"Muscular System","topic":"Muscle organization","type":"single","difficulty":"Moderate","prompt":"A bundle of skeletal muscle fibres is called a fascicle. Which connective tissue layer surrounds it?","options":["Endomysium","Perimysium","Epimysium","Sarcolemma"],"answer":1,"explanation":"Muscle fibres are bundled into fascicles, and each fascicle is surrounded by perimysium. Epimysium surrounds the whole muscle.","source":{"file":"ANAT1009 - Muscle","page":18}},
-  {"id":"muscle-003","lecture":"Muscular System","topic":"Muscle proteins","type":"single","difficulty":"Easy","prompt":"Which protein forms the thick filaments in skeletal muscle?","options":["Actin","Myosin","Troponin","Tropomyosin"],"answer":1,"explanation":"The lecture identifies myosin as the protein forming thick filaments. Thin filaments contain actin, troponin and tropomyosin.","source":{"file":"ANAT1009 - Muscle","page":40}},
-  {"id":"muscle-004","lecture":"Muscular System","topic":"Muscle contraction","type":"single","difficulty":"Moderate","prompt":"During initiation of skeletal muscle contraction, what happens when calcium binds to troponin?","options":["Tropomyosin moves to expose myosin-binding sites on actin","Myosin filaments are broken down","ATP production stops","The sarcoplasmic reticulum permanently closes"],"answer":0,"explanation":"Calcium binds to troponin, moving the troponin-tropomyosin complex and exposing myosin-binding sites on actin so cross-bridges can form.","source":{"file":"ANAT1009 - Muscle","page":56}},
-  {"id":"muscle-005","lecture":"Muscular System","topic":"Muscle contraction","type":"single","difficulty":"Moderate","prompt":"Which statement describes the sliding-filament mechanism presented in the lecture?","options":["Actin and myosin filaments both shorten","Actin slides alongside myosin, shortening the sarcomere","The sarcomere lengthens as myosin detaches","Only the Z-discs shorten"],"answer":1,"explanation":"The slides emphasize that actin and myosin do not themselves shorten. Actin slides alongside myosin, pulling the Z-discs closer and shortening the sarcomere.","source":{"file":"ANAT1009 - Muscle","page":59}},
-
-  {"id":"nervous1-001","lecture":"Nervous System — Part 1","topic":"Nervous system organization","type":"single","difficulty":"Easy","prompt":"Which structures make up the central nervous system (CNS)?","options":["Cranial nerves and spinal nerves","Brain and spinal cord","Sensory receptors and ganglia","Brain and peripheral nerves"],"answer":1,"explanation":"The lecture defines the CNS as the brain and spinal cord and describes it as the integration centre.","source":{"file":"ANAT1009 - Nervous part 1","page":8}},
-  {"id":"nervous1-002","lecture":"Nervous System — Part 1","topic":"Functional divisions","type":"single","difficulty":"Moderate","prompt":"Which division sends motor signals to skeletal muscle and is described as voluntary?","options":["Autonomic","Enteric","Somatic","Sympathetic"],"answer":2,"explanation":"The somatic nervous system carries sensory information from somatic and special-sense receptors to the CNS and motor output to skeletal muscle. The lecture labels it voluntary.","source":{"file":"ANAT1009 - Nervous part 1","page":12}},
-  {"id":"nervous1-003","lecture":"Nervous System — Part 1","topic":"Functional divisions","type":"single","difficulty":"Moderate","prompt":"Which structures are controlled by the autonomic nervous system's motor pathways?","options":["Skeletal muscle only","Smooth muscle, cardiac muscle and glands","Bones and cartilage","Only sensory receptors in the skin"],"answer":1,"explanation":"The autonomic nervous system sends motor signals to smooth muscle, cardiac muscle and glands. Its sensory input comes from visceral organs.","source":{"file":"ANAT1009 - Nervous part 1","page":13}},
-  {"id":"nervous1-004","lecture":"Nervous System — Part 1","topic":"Neurons and glia","type":"single","difficulty":"Moderate","prompt":"Which neuroglial cell forms the myelin sheath around axons in the peripheral nervous system?","options":["Oligodendrocyte","Astrocyte","Schwann cell","Ependymal cell"],"answer":2,"explanation":"The slides identify Schwann cells as the cells that surround PNS axons and form their myelin sheath. Oligodendrocytes myelinate axons in the CNS.","source":{"file":"ANAT1009 - Nervous part 1","page":34}},
-  {"id":"nervous1-005","lecture":"Nervous System — Part 1","topic":"Action potentials","type":"single","difficulty":"Moderate","prompt":"The lecture describes an action potential as an all-or-none response. What does this mean?","options":["A neuron can produce a partial action potential","The action potential either occurs or does not occur","An action potential occurs only in muscle cells","The action potential has no threshold"],"answer":1,"explanation":"The slides state that if signals are strong enough to reach threshold, the neuron transmits an action potential. It is all-or-none rather than a partial response.","source":{"file":"ANAT1009 - Nervous part 1","page":78}},
-
-  {"id":"nervous2-001","lecture":"Nervous System — Part 2","topic":"Synaptic transmission","type":"single","difficulty":"Moderate","prompt":"What triggers neurotransmitter release at the axon terminal, according to the lecture?","options":["Potassium leaving the nucleus","An action potential arriving and calcium entering through gated channels","Chloride entering the dendrite","The myelin sheath dissolving"],"answer":1,"explanation":"When an action potential reaches the axon terminal, voltage-gated calcium channels open. Calcium enters and triggers neurotransmitter release by exocytosis.","source":{"file":"ANAT1009 - Nervous part 2","page":86}},
-  {"id":"nervous2-002","lecture":"Nervous System — Part 2","topic":"Postsynaptic potentials","type":"single","difficulty":"Moderate","prompt":"What is the effect of an excitatory postsynaptic potential (EPSP) as described in the slides?","options":["It hyperpolarizes the postsynaptic membrane and makes threshold less likely","It depolarizes the postsynaptic membrane and makes threshold more likely","It prevents all neurotransmitter release","It destroys the postsynaptic receptor"],"answer":1,"explanation":"The lecture says EPSPs are produced by neurotransmitters that depolarize the postsynaptic membrane, making the postsynaptic cell more likely to reach threshold.","source":{"file":"ANAT1009 - Nervous part 2","page":87}},
-  {"id":"nervous2-003","lecture":"Nervous System — Part 2","topic":"Neurotransmitters","type":"single","difficulty":"Easy","prompt":"Which neurotransmitter is identified in the lecture as inhibitory in the brain?","options":["Glutamate","GABA","Acetylcholine","Dopamine"],"answer":1,"explanation":"The neurotransmitter slide lists glutamate as excitatory for the brain and GABA as inhibitory in the brain. It notes that acetylcholine and dopamine can have different effects depending on context.","source":{"file":"ANAT1009 - Nervous part 2","page":89}},
-  {"id":"nervous2-004","lecture":"Nervous System — Part 2","topic":"Meninges","type":"single","difficulty":"Moderate","prompt":"Which meningeal layer is the most superficial, thick and strong?","options":["Pia mater","Arachnoid mater","Dura mater","Ependyma"],"answer":2,"explanation":"The slides describe dura as the most superficial and thick, strong layer; arachnoid as an avascular network; and pia as thin and vascular, closely applied to the CNS.","source":{"file":"ANAT1009 - Nervous part 2","page":92}},
-  {"id":"nervous2-005","lecture":"Nervous System — Part 2","topic":"Cerebrospinal fluid","type":"single","difficulty":"Moderate","prompt":"Where is cerebrospinal fluid reabsorbed, according to the lecture?","options":["At the choroid plexuses","In arachnoid villi in the venous sinuses","In the spinal nerve roots","In the dura mater"],"answer":1,"explanation":"The slides state that CSF is secreted by choroid plexuses in the ventricles and reabsorbed through arachnoid villi into venous sinuses.","source":{"file":"ANAT1009 - Nervous part 2","page":99}},
-
-  {"id":"resp-001","lecture":"Respiratory System","topic":"Respiratory anatomy","type":"single","difficulty":"Easy","prompt":"Which structure is listed as part of the lower respiratory tract?","options":["Nasal cavity","Pharynx","Larynx","Alveoli"],"answer":3,"explanation":"The slides list the upper respiratory tract as the nose/nasal passages, pharynx and larynx. The lower tract includes the trachea, bronchi, bronchioles and alveoli.","source":{"file":"ANAT1009 - Respiratory","page":4}},
-  {"id":"resp-002","lecture":"Respiratory System","topic":"Respiratory epithelium","type":"single","difficulty":"Moderate","prompt":"Which cells produce mucus in the respiratory epithelium shown in the lecture?","options":["Goblet cells","Olfactory receptor cells","Alveolar macrophages","Smooth muscle cells"],"answer":0,"explanation":"The nasal cavity slides identify goblet cells in the pseudostratified ciliated columnar respiratory epithelium. Mucus helps trap material, while cilia move material along the surface.","source":{"file":"ANAT1009 - Respiratory","page":7}},
-  {"id":"resp-003","lecture":"Respiratory System","topic":"Nasal cavity","type":"single","difficulty":"Easy","prompt":"What is the function of the olfactory epithelium?","options":["Warm inspired air","House receptors for smell","Produce surfactant","Exchange oxygen and carbon dioxide"],"answer":1,"explanation":"The lecture identifies the olfactory epithelium as the area that houses receptors for smell.","source":{"file":"ANAT1009 - Respiratory","page":7}},
-  {"id":"resp-004","lecture":"Respiratory System","topic":"Respiratory function","type":"single","difficulty":"Moderate","prompt":"Which set of functions is assigned to respiratory passageways in the lecture?","options":["Filter, humidify and warm or cool air","Produce red blood cells, regulate glucose and digest proteins","Store bile, absorb nutrients and eliminate urine","Control heart rate, blood pressure and blood clotting"],"answer":0,"explanation":"The lecture states that respiratory passageways purify (filter), humidify, and warm or cool the air. Gas exchange is a separate function that occurs in the respiratory region.","source":{"file":"ANAT1009 - Respiratory","page":3}},
-  {"id":"resp-005","lecture":"Respiratory System","topic":"Respiratory anatomy","type":"single","difficulty":"Moderate","prompt":"Which sequence correctly follows the airflow pathway from the upper to lower respiratory tract, using the structures listed in the lecture?","options":["Alveoli → bronchioles → bronchi → trachea → larynx","Nose/nasal passages → pharynx → larynx → trachea → bronchi → bronchioles → alveoli","Pharynx → nose → trachea → alveoli → larynx","Larynx → pharynx → bronchioles → bronchi → alveoli"],"answer":1,"explanation":"The lecture's tract outline places the nasal passages, pharynx and larynx in the upper tract, followed by the trachea, bronchi, bronchioles and alveoli in the lower tract.","source":{"file":"ANAT1009 - Respiratory","page":4}},
-
-  {"id":"endo-001","lecture":"Endocrine System","topic":"Endocrine vs. nervous communication","type":"single","difficulty":"Easy","prompt":"Which comparison between endocrine and nervous communication matches the lecture?","options":["Endocrine communication is faster and shorter lasting","Nervous communication uses hormones in blood","Endocrine communication uses hormones carried in body fluids and is generally slower acting but longer lasting","Both systems communicate only through direct cell contact"],"answer":2,"explanation":"The slides contrast endocrine communication (hormones carried by body fluids; slower acting and longer lasting) with nervous communication (nerve impulses transmitted through neurons; fast acting and short lasting).","source":{"file":"ANAT1009 - Endocrine","page":2}},
-  {"id":"endo-002","lecture":"Endocrine System","topic":"Endocrine glands","type":"single","difficulty":"Moderate","prompt":"How does an endocrine gland differ from an exocrine gland in the lecture?","options":["Endocrine glands use ducts to release digestive fluid","Endocrine glands secrete hormones directly into blood or body fluid; exocrine glands release products to a cavity or body surface","Exocrine glands release hormones directly into blood","There is no functional difference"],"answer":1,"explanation":"The lecture defines endocrine glands as secreting hormones directly into blood or body fluid. Exocrine glands secrete fluids to an open cavity or body surface and have ducts.","source":{"file":"ANAT1009 - Endocrine","page":3}},
-  {"id":"endo-003","lecture":"Endocrine System","topic":"Hormones and receptors","type":"single","difficulty":"Moderate","prompt":"Why does a hormone affect only certain target cells?","options":["Only target cells have the specific receptors for that hormone","The hormone enters every cell but is destroyed in most","Only target cells have a nucleus","Hormones act only on cells next to the gland"],"answer":0,"explanation":"The slides state that hormones affect only cells with the specific receptors for that hormone. Receptor availability helps determine the target cell's response.","source":{"file":"ANAT1009 - Endocrine","page":8}},
-  {"id":"endo-004","lecture":"Endocrine System","topic":"Feedback regulation","type":"single","difficulty":"Moderate","prompt":"What happens in the negative-feedback mechanism described in the endocrine lecture once the desired biological effect occurs?","options":["The pathway that caused the effect shuts down","The hormone is produced at an ever-increasing rate","All target-cell receptors are permanently removed","The endocrine gland becomes an exocrine gland"],"answer":0,"explanation":"The lecture states that most hormones are regulated by negative feedback: once the desired biological effect occurs, the pathway that caused it shuts down.","source":{"file":"ANAT1009 - Endocrine","page":10}},
-  {"id":"endo-005","lecture":"Endocrine System","topic":"Hormone categories","type":"single","difficulty":"Easy","prompt":"Which two chemical categories of hormones are listed in the lecture?","options":["Acidic and alkaline","Steroid (lipid-soluble) and protein (water-soluble)","Enzymatic and structural","Intracellular and extracellular"],"answer":1,"explanation":"The slides classify hormones into steroid hormones, which are lipid-soluble, and protein hormones, which are water-soluble.","source":{"file":"ANAT1009 - Endocrine","page":11}},
-
-  {"id":"cardio-001","lecture":"Cardiovascular System","topic":"Blood composition","type":"single","difficulty":"Easy","prompt":"Approximately what proportion of blood is plasma according to the lecture?","options":["15%","25%","45%","55%"],"answer":3,"explanation":"The lecture describes blood as approximately 55% plasma and 45% formed elements.","source":{"file":"ANAT1009 - Cardiovascular","page":7}},
-  {"id":"cardio-002","lecture":"Cardiovascular System","topic":"Hematopoiesis","type":"single","difficulty":"Moderate","prompt":"What is hematopoiesis?","options":["The breakdown of plasma proteins","The process of blood cell production","The movement of blood through capillaries","The formation of a blood clot"],"answer":1,"explanation":"The lecture defines hematopoiesis as the process of blood cell production. In adults, it usually occurs in bone marrow.","source":{"file":"ANAT1009 - Cardiovascular","page":10}},
-  {"id":"cardio-003","lecture":"Cardiovascular System","topic":"Blood composition","type":"single","difficulty":"Moderate","prompt":"Which components are included in the formed elements of blood?","options":["Water and dissolved solutes only","Red blood cells, white blood cells and platelets","Albumin, globulins and electrolytes only","Hormones and nutrients only"],"answer":1,"explanation":"The slides divide blood into plasma and formed elements. Formed elements include red and white blood cells and platelets.","source":{"file":"ANAT1009 - Cardiovascular","page":7}},
-  {"id":"cardio-004","lecture":"Cardiovascular System","topic":"Blood functions","type":"multi","difficulty":"Moderate","prompt":"Which functions of blood are explicitly listed in the lecture? Select all that apply.","options":["Transport of nutrients and electrolytes","Transport of hormones and gases","Transport of wastes","Transport of heat","Production of digestive enzymes in the stomach"],"answer":[0,1,2,3],"explanation":"The slides list transportation of nutrients, electrolytes, hormones, gases, proteins, wastes, immune cells/proteins and heat. Production of stomach digestive enzymes is not listed as a blood function.","source":{"file":"ANAT1009 - Cardiovascular","page":3}},
-  {"id":"cardio-005","lecture":"Cardiovascular System","topic":"Blood cell production","type":"single","difficulty":"Moderate","prompt":"Where does hematopoiesis usually occur in adults, according to the lecture?","options":["Red bone marrow","The thymus only","The kidneys","The heart"],"answer":0,"explanation":"The slides state that hematopoiesis usually occurs in bone marrow in adults, although it may occur in the spleen, liver or lymph nodes in some circumstances.","source":{"file":"ANAT1009 - Cardiovascular","page":10}},
-
-  {"id":"lymph-001","lecture":"Lymphatic System","topic":"Lymphatic functions","type":"single","difficulty":"Easy","prompt":"Which is one of the three major functions of the lymphatic system listed in the lecture?","options":["Produce bile","Drain excess interstitial fluid and proteins","Produce red blood cells in the lungs","Secrete digestive enzymes into the stomach"],"answer":1,"explanation":"The slides list drainage of excess interstitial fluid and proteins, transport of dietary lipids, and carrying out immune responses as lymphatic-system functions.","source":{"file":"ANAT1009 - Lymphatics","page":5}},
-  {"id":"lymph-002","lecture":"Lymphatic System","topic":"Lymphatic functions","type":"single","difficulty":"Moderate","prompt":"Which combination correctly lists the three functions of the lymphatic system from the lecture?","options":["Fluid drainage, dietary lipid transport and immune response","Gas exchange, blood pressure regulation and urine formation","Hormone production, digestion and thermoregulation","Bone formation, muscle contraction and nerve conduction"],"answer":0,"explanation":"The lecture outline identifies three functions: drain excess interstitial fluid, transport dietary lipids and carry out immune responses.","source":{"file":"ANAT1009 - Lymphatics","page":5}},
-  {"id":"lymph-003","lecture":"Lymphatic System","topic":"Lymphatic circulation","type":"single","difficulty":"Moderate","prompt":"What material does the lymphatic system return from the interstitial spaces, according to the lecture?","options":["Excess interstitial fluid and proteins","Air and carbon dioxide","Urine and creatinine","Bile salts and digestive enzymes"],"answer":0,"explanation":"One stated function of the lymphatic system is draining excess interstitial fluid and proteins. This helps return excess fluid from tissues to the circulation.","source":{"file":"ANAT1009 - Lymphatics","page":5}},
-  {"id":"lymph-004","lecture":"Lymphatic System","topic":"Lymphatic functions","type":"single","difficulty":"Easy","prompt":"Which type of nutrient transport is specifically associated with the lymphatic system in the lecture?","options":["Monosaccharides","Dietary lipids","Amino acids only","Water-soluble vitamins only"],"answer":1,"explanation":"The lecture specifically lists transport of dietary lipids as one of the lymphatic system's functions.","source":{"file":"ANAT1009 - Lymphatics","page":5}},
-  {"id":"lymph-005","lecture":"Lymphatic System","topic":"Immune function","type":"single","difficulty":"Easy","prompt":"Which broad role does the lymphatic system play in immunity?","options":["It carries out immune responses","It prevents all pathogens from entering the body","It produces all circulating hormones","It directly oxygenates blood"],"answer":0,"explanation":"The slides identify carrying out immune responses as one of the three major functions of the lymphatic system.","source":{"file":"ANAT1009 - Lymphatics","page":5}},
-
-  {"id":"urinary-001","lecture":"Urinary System","topic":"Kidney functions","type":"single","difficulty":"Easy","prompt":"Which broad role of the kidneys is emphasized in the urinary-system overview?","options":["Regulating blood and maintaining homeostasis","Producing digestive enzymes","Exchanging gases with the atmosphere","Producing bile"],"answer":0,"explanation":"The lecture emphasizes that the kidneys regulate many aspects of the blood and are important for maintaining homeostasis.","source":{"file":"ANAT1009 - Urinary","page":2}},
-  {"id":"urinary-002","lecture":"Urinary System","topic":"Water balance and blood pressure","type":"single","difficulty":"Moderate","prompt":"According to the lecture, what can the kidneys do when blood pressure is low because of dehydration?","options":["Increase water loss into urine","Reabsorb water and activate the renin pathway","Stop all filtration permanently","Increase water secretion into the bladder"],"answer":1,"explanation":"The slides state that when blood pressure is low, such as during dehydration, the kidneys reabsorb water to increase blood pressure and activate the renin pathway.","source":{"file":"ANAT1009 - Urinary","page":5}},
-  {"id":"urinary-003","lecture":"Urinary System","topic":"Water balance and blood pressure","type":"single","difficulty":"Moderate","prompt":"What is the expected kidney response when blood pressure is too high, according to the lecture?","options":["More water passes from the blood into urine, reducing blood volume and pressure","The kidneys reabsorb all water","The kidneys stop regulating electrolytes","The kidneys increase red blood cell breakdown"],"answer":0,"explanation":"The lecture states that when blood pressure is too high, more water from the blood passes into urine, decreasing blood volume and therefore blood pressure.","source":{"file":"ANAT1009 - Urinary","page":5}},
-  {"id":"urinary-004","lecture":"Urinary System","topic":"Electrolyte balance","type":"single","difficulty":"Moderate","prompt":"How do the kidneys help maintain appropriate blood electrolyte levels?","options":["By changing reabsorption or secretion of ions","By converting all ions into proteins","By moving electrolytes into the lungs","By preventing any ions from entering urine"],"answer":0,"explanation":"The slides explain that kidneys maintain appropriate ion levels through reabsorption or secretion. Examples include calcium, sodium, potassium and bicarbonate.","source":{"file":"ANAT1009 - Urinary","page":6}},
-  {"id":"urinary-005","lecture":"Urinary System","topic":"Acid-base regulation","type":"single","difficulty":"Moderate","prompt":"Why are the kidneys involved in blood acid-base balance?","options":["They regulate hydrogen and bicarbonate levels","They remove all carbon dioxide from the lungs","They produce hydrochloric acid for digestion","They control oxygen binding to haemoglobin"],"answer":0,"explanation":"The lecture notes that hydrogen and bicarbonate ions help control blood pH. The kidneys contribute to acid-base balance by regulating these ions through reabsorption and secretion.","source":{"file":"ANAT1009 - Urinary","page":6}},
-
-  {"id":"acid-001","lecture":"Acid-Base Balance","topic":"pH","type":"single","difficulty":"Easy","prompt":"What is the normal blood pH range given in the lecture?","options":["6.80–7.00","7.00–7.20","7.35–7.45","7.60–7.80"],"answer":2,"explanation":"The lecture gives the normal blood pH range as 7.35–7.45.","source":{"file":"ANAT1009 - Acid-Base Balance","page":10}},
-  {"id":"acid-002","lecture":"Acid-Base Balance","topic":"Acids and bases","type":"single","difficulty":"Easy","prompt":"According to the lecture, what happens when an acid is dissolved in water?","options":["It releases H+ ions","It removes all ions from solution","It necessarily releases oxygen gas","It always raises pH"],"answer":0,"explanation":"The slides define an acid as a substance that dissociates into one or more hydrogen ions (H+) and one or more anions.","source":{"file":"ANAT1009 - Acid-Base Balance","page":11}},
-  {"id":"acid-003","lecture":"Acid-Base Balance","topic":"Respiratory disorders","type":"single","difficulty":"Moderate","prompt":"Which change is associated with respiratory acidosis in the lecture?","options":["Low pCO2 due to hyperventilation","High pCO2 due to hypoventilation","Low bicarbonate due to diarrhoea","High bicarbonate due to vomiting"],"answer":1,"explanation":"The lecture associates respiratory acidosis with hypoventilation and elevated pCO2 (above 45 mmHg), which lowers blood pH.","source":{"file":"ANAT1009 - Acid-Base Balance","page":32}},
-  {"id":"acid-004","lecture":"Acid-Base Balance","topic":"Respiratory disorders","type":"single","difficulty":"Moderate","prompt":"Which situation is identified as a possible cause of respiratory alkalosis?","options":["Hypoventilation","Hyperventilation","Loss of bicarbonate through diarrhoea","Accumulation of hydrogen ions due to renal disease"],"answer":1,"explanation":"The slides associate respiratory alkalosis with hyperventilation, which lowers pCO2. Examples listed include oxygen deficiency at high altitude, CVAs, stress and anxiety.","source":{"file":"ANAT1009 - Acid-Base Balance","page":33}},
-  {"id":"acid-005","lecture":"Acid-Base Balance","topic":"Metabolic disorders","type":"single","difficulty":"Moderate","prompt":"A patient has metabolic acidosis. Which pattern is described in the lecture?","options":["Low pH with low HCO3−","High pH with high HCO3−","Low pH with high pCO2 as the primary change","High pH with low pCO2 as the primary change"],"answer":0,"explanation":"The lecture describes metabolic acidosis as a low blood pH with low bicarbonate (HCO3−). Listed causes include bicarbonate loss through diarrhoea, increased metabolic acids and renal disease.","source":{"file":"ANAT1009 - Acid-Base Balance","page":34}},
-
-  {"id":"digest-001","lecture":"Digestive System","topic":"Macronutrients","type":"single","difficulty":"Easy","prompt":"What are the breakdown products of carbohydrates listed in the lecture?","options":["Amino acids","Fatty acids and glycerol","Simple sugars (monosaccharides)","Nucleotides"],"answer":2,"explanation":"The slides state that carbohydrates provide energy and support cell recognition; their breakdown products are simple sugars (monosaccharides).","source":{"file":"ANAT1009 - Digestive","page":3}},
-  {"id":"digest-002","lecture":"Digestive System","topic":"Macronutrients","type":"single","difficulty":"Easy","prompt":"Which breakdown products are listed for lipids?","options":["Amino acids","Fatty acids and glycerol","Monosaccharides","Glucose and glycogen"],"answer":1,"explanation":"The lecture lists fatty acids and glycerol as lipid breakdown products. Lipids have roles in energy storage, cushioning and cell membranes.","source":{"file":"ANAT1009 - Digestive","page":4}},
-  {"id":"digest-003","lecture":"Digestive System","topic":"Digestive anatomy","type":"single","difficulty":"Moderate","prompt":"Which statement distinguishes the alimentary canal from accessory digestive organs?","options":["The alimentary canal is the tube from mouth to anus; accessory organs are other digestive components not part of that tube","The alimentary canal includes only the stomach and intestines","Accessory organs are all parts of the tube from mouth to anus","There is no distinction between them"],"answer":0,"explanation":"The slides define the alimentary canal as all structures along the tube from mouth to anus. Accessory organs include other components such as the liver, gallbladder, pancreas, tongue, teeth and salivary glands.","source":{"file":"ANAT1009 - Digestive","page":8}},
-  {"id":"digest-004","lecture":"Digestive System","topic":"Swallowing and motility","type":"single","difficulty":"Moderate","prompt":"What is peristalsis?","options":["Voluntary chewing in the oral cavity","Involuntary smooth-muscle contractions that move contents through the digestive tract","The chemical breakdown of fats by bile","Absorption of nutrients through villi"],"answer":1,"explanation":"The lecture defines peristalsis as involuntary smooth-muscle contraction that moves ingested nutrients through the digestive tract.","source":{"file":"ANAT1009 - Digestive","page":25}},
-  {"id":"digest-005","lecture":"Digestive System","topic":"Small intestine","type":"single","difficulty":"Moderate","prompt":"Where does the lecture identify most true nutrient absorption as occurring?","options":["Oral cavity","Stomach","Small intestine","Large intestine"],"answer":2,"explanation":"The slides state that the small intestine is where true nutrient absorption begins and that about 90% of nutrient absorption is completed there.","source":{"file":"ANAT1009 - Digestive","page":61}},
-
-  {"id":"repro-001","lecture":"Reproductive Systems","topic":"Gonads and gametes","type":"single","difficulty":"Easy","prompt":"Which structures are identified as the primary sex organs (gonads)?","options":["Prostate and uterus","Testes and ovaries","Seminal vesicles and uterine tubes","Penis and vagina"],"answer":1,"explanation":"The lecture defines the gonads as the primary sex organs: testes in males and ovaries in females. They produce gametes and sex hormones.","source":{"file":"ANAT1009 - Reproduction","page":3}},
-  {"id":"repro-002","lecture":"Reproductive Systems","topic":"Chromosome number","type":"single","difficulty":"Easy","prompt":"How many chromosomes are present in a human gamete, according to the lecture?","options":["12","23","46","92"],"answer":1,"explanation":"The slides state that gametes (sperm and ova) contain 23 chromosomes, the haploid number. Typical body cells contain 46.","source":{"file":"ANAT1009 - Reproduction","page":4}},
-  {"id":"repro-003","lecture":"Reproductive Systems","topic":"Testicular anatomy","type":"single","difficulty":"Moderate","prompt":"Which structure in the testes produces sperm?","options":["Interstitial (Leydig) cells","Seminiferous tubules","Tunica vaginalis","Tunica albuginea"],"answer":1,"explanation":"The lecture states that seminiferous tubules produce sperm, while interstitial (Leydig) cells located between the tubules produce testosterone.","source":{"file":"ANAT1009 - Reproduction","page":15}},
-  {"id":"repro-004","lecture":"Reproductive Systems","topic":"Testicular anatomy","type":"single","difficulty":"Moderate","prompt":"What is the function of interstitial (Leydig) cells?","options":["Produce sperm","Produce testosterone","Form the blood-testis barrier","Store mature sperm in the epididymis"],"answer":1,"explanation":"The slides identify interstitial (Leydig) cells between seminiferous tubules as the cells that produce testosterone.","source":{"file":"ANAT1009 - Reproduction","page":15}},
-  {"id":"repro-005","lecture":"Reproductive Systems","topic":"Hormonal regulation","type":"single","difficulty":"Moderate","prompt":"Which hormone from the anterior pituitary stimulates interstitial (Leydig) cells to secrete testosterone?","options":["FSH","LH","Prolactin","Oxytocin"],"answer":1,"explanation":"The lecture states that GnRH from the hypothalamus stimulates release of LH and FSH from the anterior pituitary. LH stimulates Leydig cells to secrete testosterone; FSH stimulates spermatogenesis.","source":{"file":"ANAT1009 - Reproduction","page":29}}
+  {
+    "id": "intro-001",
+    "lecture": "Introduction",
+    "topic": "Anatomy & physiology",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which statement best distinguishes anatomy from physiology?",
+    "options": [
+      "Anatomy studies function; physiology studies structure",
+      "Anatomy studies structure; physiology studies function",
+      "Both terms refer only to microscopic structures",
+      "Anatomy studies disease; physiology studies treatment"
+    ],
+    "answer": 1,
+    "explanation": "The lecture defines anatomy as the study of body structure (form, position, size and relationships) and physiology as the study of body function—how things work.",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 16
+    }
+  },
+  {
+    "id": "intro-002",
+    "lecture": "Introduction",
+    "topic": "Levels of organization",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which sequence correctly orders structural complexity from simplest to most complex?",
+    "options": [
+      "Cell → molecule → tissue → organ → organ system → organism",
+      "Molecule → cell → tissue → organ → organ system → organism",
+      "Tissue → cell → molecule → organ system → organ → organism",
+      "Molecule → tissue → cell → organ → organism → organ system"
+    ],
+    "answer": 1,
+    "explanation": "The slides list molecules, cells, tissues, organs, organ systems and the organism in increasing order of structural complexity.",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 19
+    }
+  },
+  {
+    "id": "intro-003",
+    "lecture": "Introduction",
+    "topic": "Homeostasis",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "A physiological variable moves away from its normal range. Which response best describes the negative-feedback process presented in the lecture?",
+    "options": [
+      "The change is amplified until the variable reaches an extreme",
+      "The body detects the change and activates mechanisms that move conditions back toward normal",
+      "The body permanently turns off all regulatory mechanisms",
+      "The variable changes without any response from the body"
+    ],
+    "answer": 1,
+    "explanation": "Homeostasis is a relatively steady internal state. Negative-feedback mechanisms respond to a deviation and act to restore conditions toward normal; once homeostasis is achieved, the mechanisms are turned off.",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 35
+    }
+  },
+  {
+    "id": "intro-004",
+    "lecture": "Introduction",
+    "topic": "Anatomical position",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which description matches the standard anatomical position?",
+    "options": [
+      "Standing erect, feet close together, arms at sides, palms facing forward",
+      "Standing erect, arms crossed, palms facing backward",
+      "Lying supine with arms above the head",
+      "Standing with palms facing the thighs"
+    ],
+    "answer": 0,
+    "explanation": "The lecture defines anatomical position as standing erect with feet close together, arms at the sides and palms facing forward. Anatomical descriptions assume this position unless stated otherwise.",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 52
+    }
+  },
+  {
+    "id": "intro-005",
+    "lecture": "Introduction",
+    "topic": "Body planes",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "A transverse plane divides the body into which portions?",
+    "options": [
+      "Left and right",
+      "Anterior and posterior",
+      "Superior and inferior",
+      "Proximal and distal"
+    ],
+    "answer": 2,
+    "explanation": "The transverse (horizontal) plane separates the body into superior and inferior portions. The sagittal plane separates left and right; the frontal (coronal) plane separates anterior and posterior.",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 68
+    }
+  },
+  {
+    "id": "cells-001",
+    "lecture": "Cells & Tissues",
+    "topic": "Genetics",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Where are human chromosomes stored in a typical body cell, according to the lecture?",
+    "options": [
+      "Cell membrane",
+      "Cytoplasm",
+      "Nucleus",
+      "Ribosome"
+    ],
+    "answer": 2,
+    "explanation": "The slides state that human DNA is divided into chromosomes and that the chromosomes are stored in the cell nucleus.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 9
+    }
+  },
+  {
+    "id": "cells-002",
+    "lecture": "Cells & Tissues",
+    "topic": "Genetics",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "What is the role of genes described in the lecture?",
+    "options": [
+      "They store fats for later use",
+      "They encode information needed to make specific proteins",
+      "They form the cell membrane",
+      "They directly produce ATP"
+    ],
+    "answer": 1,
+    "explanation": "Genes are short segments of DNA on chromosomes. The lecture describes them as blueprints containing information needed to make specific proteins.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 11
+    }
+  },
+  {
+    "id": "cells-003",
+    "lecture": "Cells & Tissues",
+    "topic": "Stem cells",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What happens when a stem cell differentiates?",
+    "options": [
+      "It loses all its DNA",
+      "It matures into a cell type with a specific function",
+      "It becomes an extracellular fluid compartment",
+      "It changes into a chromosome"
+    ],
+    "answer": 1,
+    "explanation": "The slides describe stem cells as cells without a specific function other than dividing. They can mature (differentiate) into specific cell types.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 14
+    }
+  },
+  {
+    "id": "cells-004",
+    "lecture": "Cells & Tissues",
+    "topic": "Epithelial tissue",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which combination is characteristic of epithelial tissue in the lecture?",
+    "options": [
+      "Widely spaced cells and abundant blood vessels",
+      "Tightly packed cells, a free apical surface and a basal surface attached to a basement membrane",
+      "Cells embedded in a hard mineral matrix",
+      "Long contractile cells arranged into sarcomeres"
+    ],
+    "answer": 1,
+    "explanation": "The lecture describes epithelial cells as tightly packed, with an unattached apical surface and a basal surface attached to a basement membrane. Epithelial tissue is not vascularized.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 19
+    }
+  },
+  {
+    "id": "cells-005",
+    "lecture": "Cells & Tissues",
+    "topic": "Epithelial tissue",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "A tissue appears to have multiple layers because its nuclei are at different heights, but every cell contacts the basement membrane. How is it classified?",
+    "options": [
+      "Simple",
+      "Stratified",
+      "Pseudostratified",
+      "Transitional"
+    ],
+    "answer": 2,
+    "explanation": "Pseudostratified epithelium looks stratified, but all cells are attached to the basement membrane. Simple epithelium is one cell thick; stratified epithelium has multiple layers.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 26
+    }
+  },
+  {
+    "id": "skeletal-001",
+    "lecture": "Skeletal System",
+    "topic": "Bone functions",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which of the following is NOT listed as a function of bones in the lecture?",
+    "options": [
+      "Support",
+      "Protection",
+      "Blood cell formation",
+      "Production of digestive enzymes"
+    ],
+    "answer": 3,
+    "explanation": "The lecture lists support, protection, movement, storage of minerals and fat, and blood cell formation (hematopoiesis) as bone functions.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 5
+    }
+  },
+  {
+    "id": "skeletal-002",
+    "lecture": "Skeletal System",
+    "topic": "Bone cells",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which bone cell synthesizes and secretes osteoid and initiates calcification?",
+    "options": [
+      "Osteoclast",
+      "Osteocyte",
+      "Osteoblast",
+      "Osteoprogenitor cell"
+    ],
+    "answer": 2,
+    "explanation": "Osteoblasts produce osteoid (pre-bone matrix) and initiate calcification. When surrounded by matrix, they become osteocytes.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 14
+    }
+  },
+  {
+    "id": "skeletal-003",
+    "lecture": "Skeletal System",
+    "topic": "Bone cells",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "A cell releases enzymes that dissolve bone matrix during bone resorption. Which cell is responsible?",
+    "options": [
+      "Osteoblast",
+      "Osteoclast",
+      "Osteocyte",
+      "Osteoprogenitor cell"
+    ],
+    "answer": 1,
+    "explanation": "Osteoclasts secrete enzymes that dissolve bone matrix. The slides associate them with bone growth, repair and remodeling.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 17
+    }
+  },
+  {
+    "id": "skeletal-004",
+    "lecture": "Skeletal System",
+    "topic": "Compact vs. spongy bone",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which statement correctly compares compact and spongy bone?",
+    "options": [
+      "Compact bone contains trabeculae but no osteons",
+      "Spongy bone is organized into osteons",
+      "Compact bone is composed of osteons; spongy bone is a latticework of trabeculae and has no osteons",
+      "Both types consist only of marrow"
+    ],
+    "answer": 2,
+    "explanation": "The slides describe compact bone as composed of osteons. Spongy bone is a latticework of thin plates called trabeculae and does not contain osteons.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 22
+    }
+  },
+  {
+    "id": "skeletal-005",
+    "lecture": "Skeletal System",
+    "topic": "Skeleton divisions",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which structures belong to the axial skeleton in the lecture's overview?",
+    "options": [
+      "Upper limbs, pelvic girdle and lower limbs",
+      "Skull, spinal column and thoracic cage",
+      "Only the vertebral column",
+      "Shoulder girdle, arms and hands"
+    ],
+    "answer": 1,
+    "explanation": "The axial skeleton consists of the skull, spinal column and thoracic cage. The appendicular skeleton includes the limbs and girdles.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 40
+    }
+  },
+  {
+    "id": "muscle-001",
+    "lecture": "Muscular System",
+    "topic": "Muscle organization",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which connective tissue sheath surrounds an individual skeletal muscle fibre?",
+    "options": [
+      "Epimysium",
+      "Perimysium",
+      "Endomysium",
+      "Periosteum"
+    ],
+    "answer": 2,
+    "explanation": "The slides identify endomysium as the connective tissue sheath around each muscle fibre. Perimysium surrounds a fascicle; epimysium surrounds the whole muscle.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 16
+    }
+  },
+  {
+    "id": "muscle-002",
+    "lecture": "Muscular System",
+    "topic": "Muscle organization",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "A bundle of skeletal muscle fibres is called a fascicle. Which connective tissue layer surrounds it?",
+    "options": [
+      "Endomysium",
+      "Perimysium",
+      "Epimysium",
+      "Sarcolemma"
+    ],
+    "answer": 1,
+    "explanation": "Muscle fibres are bundled into fascicles, and each fascicle is surrounded by perimysium. Epimysium surrounds the whole muscle.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 18
+    }
+  },
+  {
+    "id": "muscle-003",
+    "lecture": "Muscular System",
+    "topic": "Muscle proteins",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which protein forms the thick filaments in skeletal muscle?",
+    "options": [
+      "Actin",
+      "Myosin",
+      "Troponin",
+      "Tropomyosin"
+    ],
+    "answer": 1,
+    "explanation": "The lecture identifies myosin as the protein forming thick filaments. Thin filaments contain actin, troponin and tropomyosin.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 40
+    }
+  },
+  {
+    "id": "muscle-004",
+    "lecture": "Muscular System",
+    "topic": "Muscle contraction",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "During initiation of skeletal muscle contraction, what happens when calcium binds to troponin?",
+    "options": [
+      "Tropomyosin moves to expose myosin-binding sites on actin",
+      "Myosin filaments are broken down",
+      "ATP production stops",
+      "The sarcoplasmic reticulum permanently closes"
+    ],
+    "answer": 0,
+    "explanation": "Calcium binds to troponin, moving the troponin-tropomyosin complex and exposing myosin-binding sites on actin so cross-bridges can form.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 56
+    }
+  },
+  {
+    "id": "muscle-005",
+    "lecture": "Muscular System",
+    "topic": "Muscle contraction",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which statement describes the sliding-filament mechanism presented in the lecture?",
+    "options": [
+      "Actin and myosin filaments both shorten",
+      "Actin slides alongside myosin, shortening the sarcomere",
+      "The sarcomere lengthens as myosin detaches",
+      "Only the Z-discs shorten"
+    ],
+    "answer": 1,
+    "explanation": "The slides emphasize that actin and myosin do not themselves shorten. Actin slides alongside myosin, pulling the Z-discs closer and shortening the sarcomere.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 59
+    }
+  },
+  {
+    "id": "nervous1-001",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Nervous system organization",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which structures make up the central nervous system (CNS)?",
+    "options": [
+      "Cranial nerves and spinal nerves",
+      "Brain and spinal cord",
+      "Sensory receptors and ganglia",
+      "Brain and peripheral nerves"
+    ],
+    "answer": 1,
+    "explanation": "The lecture defines the CNS as the brain and spinal cord and describes it as the integration centre.",
+    "source": {
+      "file": "ANAT1009 - Nervous part 1",
+      "page": 8
+    }
+  },
+  {
+    "id": "nervous1-002",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Functional divisions",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which division sends motor signals to skeletal muscle and is described as voluntary?",
+    "options": [
+      "Autonomic",
+      "Enteric",
+      "Somatic",
+      "Sympathetic"
+    ],
+    "answer": 2,
+    "explanation": "The somatic nervous system carries sensory information from somatic and special-sense receptors to the CNS and motor output to skeletal muscle. The lecture labels it voluntary.",
+    "source": {
+      "file": "ANAT1009 - Nervous part 1",
+      "page": 12
+    }
+  },
+  {
+    "id": "nervous1-003",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Functional divisions",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which structures are controlled by the autonomic nervous system's motor pathways?",
+    "options": [
+      "Skeletal muscle only",
+      "Smooth muscle, cardiac muscle and glands",
+      "Bones and cartilage",
+      "Only sensory receptors in the skin"
+    ],
+    "answer": 1,
+    "explanation": "The autonomic nervous system sends motor signals to smooth muscle, cardiac muscle and glands. Its sensory input comes from visceral organs.",
+    "source": {
+      "file": "ANAT1009 - Nervous part 1",
+      "page": 13
+    }
+  },
+  {
+    "id": "nervous1-004",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neurons and glia",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which neuroglial cell forms the myelin sheath around axons in the peripheral nervous system?",
+    "options": [
+      "Oligodendrocyte",
+      "Astrocyte",
+      "Schwann cell",
+      "Ependymal cell"
+    ],
+    "answer": 2,
+    "explanation": "The slides identify Schwann cells as the cells that surround PNS axons and form their myelin sheath. Oligodendrocytes myelinate axons in the CNS.",
+    "source": {
+      "file": "ANAT1009 - Nervous part 1",
+      "page": 34
+    }
+  },
+  {
+    "id": "nervous1-005",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Action potentials",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "The lecture describes an action potential as an all-or-none response. What does this mean?",
+    "options": [
+      "A neuron can produce a partial action potential",
+      "The action potential either occurs or does not occur",
+      "An action potential occurs only in muscle cells",
+      "The action potential has no threshold"
+    ],
+    "answer": 1,
+    "explanation": "The slides state that if signals are strong enough to reach threshold, the neuron transmits an action potential. It is all-or-none rather than a partial response.",
+    "source": {
+      "file": "ANAT1009 - Nervous part 1",
+      "page": 78
+    }
+  },
+  {
+    "id": "nervous2-001",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Synaptic transmission",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What triggers neurotransmitter release at the axon terminal, according to the lecture?",
+    "options": [
+      "Potassium leaving the nucleus",
+      "An action potential arriving and calcium entering through gated channels",
+      "Chloride entering the dendrite",
+      "The myelin sheath dissolving"
+    ],
+    "answer": 1,
+    "explanation": "When an action potential reaches the axon terminal, voltage-gated calcium channels open. Calcium enters and triggers neurotransmitter release by exocytosis.",
+    "source": {
+      "file": "ANAT1009 - Nervous part 2",
+      "page": 86
+    }
+  },
+  {
+    "id": "nervous2-002",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Postsynaptic potentials",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the effect of an excitatory postsynaptic potential (EPSP) as described in the slides?",
+    "options": [
+      "It hyperpolarizes the postsynaptic membrane and makes threshold less likely",
+      "It depolarizes the postsynaptic membrane and makes threshold more likely",
+      "It prevents all neurotransmitter release",
+      "It destroys the postsynaptic receptor"
+    ],
+    "answer": 1,
+    "explanation": "The lecture says EPSPs are produced by neurotransmitters that depolarize the postsynaptic membrane, making the postsynaptic cell more likely to reach threshold.",
+    "source": {
+      "file": "ANAT1009 - Nervous part 2",
+      "page": 87
+    }
+  },
+  {
+    "id": "nervous2-003",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Neurotransmitters",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which neurotransmitter is identified in the lecture as inhibitory in the brain?",
+    "options": [
+      "Glutamate",
+      "GABA",
+      "Acetylcholine",
+      "Dopamine"
+    ],
+    "answer": 1,
+    "explanation": "The neurotransmitter slide lists glutamate as excitatory for the brain and GABA as inhibitory in the brain. It notes that acetylcholine and dopamine can have different effects depending on context.",
+    "source": {
+      "file": "ANAT1009 - Nervous part 2",
+      "page": 89
+    }
+  },
+  {
+    "id": "nervous2-004",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Meninges",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which meningeal layer is the most superficial, thick and strong?",
+    "options": [
+      "Pia mater",
+      "Arachnoid mater",
+      "Dura mater",
+      "Ependyma"
+    ],
+    "answer": 2,
+    "explanation": "The slides describe dura as the most superficial and thick, strong layer; arachnoid as an avascular network; and pia as thin and vascular, closely applied to the CNS.",
+    "source": {
+      "file": "ANAT1009 - Nervous part 2",
+      "page": 92
+    }
+  },
+  {
+    "id": "nervous2-005",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Cerebrospinal fluid",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Where is cerebrospinal fluid reabsorbed, according to the lecture?",
+    "options": [
+      "At the choroid plexuses",
+      "In arachnoid villi in the venous sinuses",
+      "In the spinal nerve roots",
+      "In the dura mater"
+    ],
+    "answer": 1,
+    "explanation": "The slides state that CSF is secreted by choroid plexuses in the ventricles and reabsorbed through arachnoid villi into venous sinuses.",
+    "source": {
+      "file": "ANAT1009 - Nervous part 2",
+      "page": 99
+    }
+  },
+  {
+    "id": "resp-001",
+    "lecture": "Respiratory System",
+    "topic": "Respiratory anatomy",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which structure is listed as part of the lower respiratory tract?",
+    "options": [
+      "Nasal cavity",
+      "Pharynx",
+      "Larynx",
+      "Alveoli"
+    ],
+    "answer": 3,
+    "explanation": "The slides list the upper respiratory tract as the nose/nasal passages, pharynx and larynx. The lower tract includes the trachea, bronchi, bronchioles and alveoli.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 4
+    }
+  },
+  {
+    "id": "resp-002",
+    "lecture": "Respiratory System",
+    "topic": "Respiratory epithelium",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which cells produce mucus in the respiratory epithelium shown in the lecture?",
+    "options": [
+      "Goblet cells",
+      "Olfactory receptor cells",
+      "Alveolar macrophages",
+      "Smooth muscle cells"
+    ],
+    "answer": 0,
+    "explanation": "The nasal cavity slides identify goblet cells in the pseudostratified ciliated columnar respiratory epithelium. Mucus helps trap material, while cilia move material along the surface.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 7
+    }
+  },
+  {
+    "id": "resp-003",
+    "lecture": "Respiratory System",
+    "topic": "Nasal cavity",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "What is the function of the olfactory epithelium?",
+    "options": [
+      "Warm inspired air",
+      "House receptors for smell",
+      "Produce surfactant",
+      "Exchange oxygen and carbon dioxide"
+    ],
+    "answer": 1,
+    "explanation": "The lecture identifies the olfactory epithelium as the area that houses receptors for smell.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 7
+    }
+  },
+  {
+    "id": "resp-004",
+    "lecture": "Respiratory System",
+    "topic": "Respiratory function",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which set of functions is assigned to respiratory passageways in the lecture?",
+    "options": [
+      "Filter, humidify and warm or cool air",
+      "Produce red blood cells, regulate glucose and digest proteins",
+      "Store bile, absorb nutrients and eliminate urine",
+      "Control heart rate, blood pressure and blood clotting"
+    ],
+    "answer": 0,
+    "explanation": "The lecture states that respiratory passageways purify (filter), humidify, and warm or cool the air. Gas exchange is a separate function that occurs in the respiratory region.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 3
+    }
+  },
+  {
+    "id": "resp-005",
+    "lecture": "Respiratory System",
+    "topic": "Respiratory anatomy",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which sequence correctly follows the airflow pathway from the upper to lower respiratory tract, using the structures listed in the lecture?",
+    "options": [
+      "Alveoli → bronchioles → bronchi → trachea → larynx",
+      "Nose/nasal passages → pharynx → larynx → trachea → bronchi → bronchioles → alveoli",
+      "Pharynx → nose → trachea → alveoli → larynx",
+      "Larynx → pharynx → bronchioles → bronchi → alveoli"
+    ],
+    "answer": 1,
+    "explanation": "The lecture's tract outline places the nasal passages, pharynx and larynx in the upper tract, followed by the trachea, bronchi, bronchioles and alveoli in the lower tract.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 4
+    }
+  },
+  {
+    "id": "endo-001",
+    "lecture": "Endocrine System",
+    "topic": "Endocrine vs. nervous communication",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which comparison between endocrine and nervous communication matches the lecture?",
+    "options": [
+      "Endocrine communication is faster and shorter lasting",
+      "Nervous communication uses hormones in blood",
+      "Endocrine communication uses hormones carried in body fluids and is generally slower acting but longer lasting",
+      "Both systems communicate only through direct cell contact"
+    ],
+    "answer": 2,
+    "explanation": "The slides contrast endocrine communication (hormones carried by body fluids; slower acting and longer lasting) with nervous communication (nerve impulses transmitted through neurons; fast acting and short lasting).",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 2
+    }
+  },
+  {
+    "id": "endo-002",
+    "lecture": "Endocrine System",
+    "topic": "Endocrine glands",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "How does an endocrine gland differ from an exocrine gland in the lecture?",
+    "options": [
+      "Endocrine glands use ducts to release digestive fluid",
+      "Endocrine glands secrete hormones directly into blood or body fluid; exocrine glands release products to a cavity or body surface",
+      "Exocrine glands release hormones directly into blood",
+      "There is no functional difference"
+    ],
+    "answer": 1,
+    "explanation": "The lecture defines endocrine glands as secreting hormones directly into blood or body fluid. Exocrine glands secrete fluids to an open cavity or body surface and have ducts.",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 3
+    }
+  },
+  {
+    "id": "endo-003",
+    "lecture": "Endocrine System",
+    "topic": "Hormones and receptors",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Why does a hormone affect only certain target cells?",
+    "options": [
+      "Only target cells have the specific receptors for that hormone",
+      "The hormone enters every cell but is destroyed in most",
+      "Only target cells have a nucleus",
+      "Hormones act only on cells next to the gland"
+    ],
+    "answer": 0,
+    "explanation": "The slides state that hormones affect only cells with the specific receptors for that hormone. Receptor availability helps determine the target cell's response.",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 8
+    }
+  },
+  {
+    "id": "endo-004",
+    "lecture": "Endocrine System",
+    "topic": "Feedback regulation",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What happens in the negative-feedback mechanism described in the endocrine lecture once the desired biological effect occurs?",
+    "options": [
+      "The pathway that caused the effect shuts down",
+      "The hormone is produced at an ever-increasing rate",
+      "All target-cell receptors are permanently removed",
+      "The endocrine gland becomes an exocrine gland"
+    ],
+    "answer": 0,
+    "explanation": "The lecture states that most hormones are regulated by negative feedback: once the desired biological effect occurs, the pathway that caused it shuts down.",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 10
+    }
+  },
+  {
+    "id": "endo-005",
+    "lecture": "Endocrine System",
+    "topic": "Hormone categories",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which two chemical categories of hormones are listed in the lecture?",
+    "options": [
+      "Acidic and alkaline",
+      "Steroid (lipid-soluble) and protein (water-soluble)",
+      "Enzymatic and structural",
+      "Intracellular and extracellular"
+    ],
+    "answer": 1,
+    "explanation": "The slides classify hormones into steroid hormones, which are lipid-soluble, and protein hormones, which are water-soluble.",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 11
+    }
+  },
+  {
+    "id": "cardio-001",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood composition",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Approximately what proportion of blood is plasma according to the lecture?",
+    "options": [
+      "15%",
+      "25%",
+      "45%",
+      "55%"
+    ],
+    "answer": 3,
+    "explanation": "The lecture describes blood as approximately 55% plasma and 45% formed elements.",
+    "source": {
+      "file": "ANAT1009 - Cardiovascular",
+      "page": 7
+    }
+  },
+  {
+    "id": "cardio-002",
+    "lecture": "Cardiovascular System",
+    "topic": "Hematopoiesis",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is hematopoiesis?",
+    "options": [
+      "The breakdown of plasma proteins",
+      "The process of blood cell production",
+      "The movement of blood through capillaries",
+      "The formation of a blood clot"
+    ],
+    "answer": 1,
+    "explanation": "The lecture defines hematopoiesis as the process of blood cell production. In adults, it usually occurs in bone marrow.",
+    "source": {
+      "file": "ANAT1009 - Cardiovascular",
+      "page": 10
+    }
+  },
+  {
+    "id": "cardio-003",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood composition",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which components are included in the formed elements of blood?",
+    "options": [
+      "Water and dissolved solutes only",
+      "Red blood cells, white blood cells and platelets",
+      "Albumin, globulins and electrolytes only",
+      "Hormones and nutrients only"
+    ],
+    "answer": 1,
+    "explanation": "The slides divide blood into plasma and formed elements. Formed elements include red and white blood cells and platelets.",
+    "source": {
+      "file": "ANAT1009 - Cardiovascular",
+      "page": 7
+    }
+  },
+  {
+    "id": "cardio-004",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood functions",
+    "type": "multi",
+    "difficulty": "Moderate",
+    "prompt": "Which functions of blood are explicitly listed in the lecture? Select all that apply.",
+    "options": [
+      "Transport of nutrients and electrolytes",
+      "Transport of hormones and gases",
+      "Transport of wastes",
+      "Transport of heat",
+      "Production of digestive enzymes in the stomach"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "The slides list transportation of nutrients, electrolytes, hormones, gases, proteins, wastes, immune cells/proteins and heat. Production of stomach digestive enzymes is not listed as a blood function.",
+    "source": {
+      "file": "ANAT1009 - Cardiovascular",
+      "page": 3
+    }
+  },
+  {
+    "id": "cardio-005",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood cell production",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Where does hematopoiesis usually occur in adults, according to the lecture?",
+    "options": [
+      "Red bone marrow",
+      "The thymus only",
+      "The kidneys",
+      "The heart"
+    ],
+    "answer": 0,
+    "explanation": "The slides state that hematopoiesis usually occurs in bone marrow in adults, although it may occur in the spleen, liver or lymph nodes in some circumstances.",
+    "source": {
+      "file": "ANAT1009 - Cardiovascular",
+      "page": 10
+    }
+  },
+  {
+    "id": "lymph-001",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic functions",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which is one of the three major functions of the lymphatic system listed in the lecture?",
+    "options": [
+      "Produce bile",
+      "Drain excess interstitial fluid and proteins",
+      "Produce red blood cells in the lungs",
+      "Secrete digestive enzymes into the stomach"
+    ],
+    "answer": 1,
+    "explanation": "The slides list drainage of excess interstitial fluid and proteins, transport of dietary lipids, and carrying out immune responses as lymphatic-system functions.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 5
+    }
+  },
+  {
+    "id": "lymph-002",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic functions",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which combination correctly lists the three functions of the lymphatic system from the lecture?",
+    "options": [
+      "Fluid drainage, dietary lipid transport and immune response",
+      "Gas exchange, blood pressure regulation and urine formation",
+      "Hormone production, digestion and thermoregulation",
+      "Bone formation, muscle contraction and nerve conduction"
+    ],
+    "answer": 0,
+    "explanation": "The lecture outline identifies three functions: drain excess interstitial fluid, transport dietary lipids and carry out immune responses.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 5
+    }
+  },
+  {
+    "id": "lymph-003",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic circulation",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What material does the lymphatic system return from the interstitial spaces, according to the lecture?",
+    "options": [
+      "Excess interstitial fluid and proteins",
+      "Air and carbon dioxide",
+      "Urine and creatinine",
+      "Bile salts and digestive enzymes"
+    ],
+    "answer": 0,
+    "explanation": "One stated function of the lymphatic system is draining excess interstitial fluid and proteins. This helps return excess fluid from tissues to the circulation.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 5
+    }
+  },
+  {
+    "id": "lymph-004",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic functions",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which type of nutrient transport is specifically associated with the lymphatic system in the lecture?",
+    "options": [
+      "Monosaccharides",
+      "Dietary lipids",
+      "Amino acids only",
+      "Water-soluble vitamins only"
+    ],
+    "answer": 1,
+    "explanation": "The lecture specifically lists transport of dietary lipids as one of the lymphatic system's functions.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 5
+    }
+  },
+  {
+    "id": "lymph-005",
+    "lecture": "Lymphatic System",
+    "topic": "Immune function",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which broad role does the lymphatic system play in immunity?",
+    "options": [
+      "It carries out immune responses",
+      "It prevents all pathogens from entering the body",
+      "It produces all circulating hormones",
+      "It directly oxygenates blood"
+    ],
+    "answer": 0,
+    "explanation": "The slides identify carrying out immune responses as one of the three major functions of the lymphatic system.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 5
+    }
+  },
+  {
+    "id": "urinary-001",
+    "lecture": "Urinary System",
+    "topic": "Kidney functions",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which broad role of the kidneys is emphasized in the urinary-system overview?",
+    "options": [
+      "Regulating blood and maintaining homeostasis",
+      "Producing digestive enzymes",
+      "Exchanging gases with the atmosphere",
+      "Producing bile"
+    ],
+    "answer": 0,
+    "explanation": "The lecture emphasizes that the kidneys regulate many aspects of the blood and are important for maintaining homeostasis.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 2
+    }
+  },
+  {
+    "id": "urinary-002",
+    "lecture": "Urinary System",
+    "topic": "Water balance and blood pressure",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "According to the lecture, what can the kidneys do when blood pressure is low because of dehydration?",
+    "options": [
+      "Increase water loss into urine",
+      "Reabsorb water and activate the renin pathway",
+      "Stop all filtration permanently",
+      "Increase water secretion into the bladder"
+    ],
+    "answer": 1,
+    "explanation": "The slides state that when blood pressure is low, such as during dehydration, the kidneys reabsorb water to increase blood pressure and activate the renin pathway.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 5
+    }
+  },
+  {
+    "id": "urinary-003",
+    "lecture": "Urinary System",
+    "topic": "Water balance and blood pressure",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the expected kidney response when blood pressure is too high, according to the lecture?",
+    "options": [
+      "More water passes from the blood into urine, reducing blood volume and pressure",
+      "The kidneys reabsorb all water",
+      "The kidneys stop regulating electrolytes",
+      "The kidneys increase red blood cell breakdown"
+    ],
+    "answer": 0,
+    "explanation": "The lecture states that when blood pressure is too high, more water from the blood passes into urine, decreasing blood volume and therefore blood pressure.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 5
+    }
+  },
+  {
+    "id": "urinary-004",
+    "lecture": "Urinary System",
+    "topic": "Electrolyte balance",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "How do the kidneys help maintain appropriate blood electrolyte levels?",
+    "options": [
+      "By changing reabsorption or secretion of ions",
+      "By converting all ions into proteins",
+      "By moving electrolytes into the lungs",
+      "By preventing any ions from entering urine"
+    ],
+    "answer": 0,
+    "explanation": "The slides explain that kidneys maintain appropriate ion levels through reabsorption or secretion. Examples include calcium, sodium, potassium and bicarbonate.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 6
+    }
+  },
+  {
+    "id": "urinary-005",
+    "lecture": "Urinary System",
+    "topic": "Acid-base regulation",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Why are the kidneys involved in blood acid-base balance?",
+    "options": [
+      "They regulate hydrogen and bicarbonate levels",
+      "They remove all carbon dioxide from the lungs",
+      "They produce hydrochloric acid for digestion",
+      "They control oxygen binding to haemoglobin"
+    ],
+    "answer": 0,
+    "explanation": "The lecture notes that hydrogen and bicarbonate ions help control blood pH. The kidneys contribute to acid-base balance by regulating these ions through reabsorption and secretion.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 6
+    }
+  },
+  {
+    "id": "acid-001",
+    "lecture": "Acid-Base Balance",
+    "topic": "pH",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "What is the normal blood pH range given in the lecture?",
+    "options": [
+      "6.80–7.00",
+      "7.00–7.20",
+      "7.35–7.45",
+      "7.60–7.80"
+    ],
+    "answer": 2,
+    "explanation": "The lecture gives the normal blood pH range as 7.35–7.45.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 10
+    }
+  },
+  {
+    "id": "acid-002",
+    "lecture": "Acid-Base Balance",
+    "topic": "Acids and bases",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "According to the lecture, what happens when an acid is dissolved in water?",
+    "options": [
+      "It releases H+ ions",
+      "It removes all ions from solution",
+      "It necessarily releases oxygen gas",
+      "It always raises pH"
+    ],
+    "answer": 0,
+    "explanation": "The slides define an acid as a substance that dissociates into one or more hydrogen ions (H+) and one or more anions.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 11
+    }
+  },
+  {
+    "id": "acid-003",
+    "lecture": "Acid-Base Balance",
+    "topic": "Respiratory disorders",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which change is associated with respiratory acidosis in the lecture?",
+    "options": [
+      "Low pCO2 due to hyperventilation",
+      "High pCO2 due to hypoventilation",
+      "Low bicarbonate due to diarrhoea",
+      "High bicarbonate due to vomiting"
+    ],
+    "answer": 1,
+    "explanation": "The lecture associates respiratory acidosis with hypoventilation and elevated pCO2 (above 45 mmHg), which lowers blood pH.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 32
+    }
+  },
+  {
+    "id": "acid-004",
+    "lecture": "Acid-Base Balance",
+    "topic": "Respiratory disorders",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which situation is identified as a possible cause of respiratory alkalosis?",
+    "options": [
+      "Hypoventilation",
+      "Hyperventilation",
+      "Loss of bicarbonate through diarrhoea",
+      "Accumulation of hydrogen ions due to renal disease"
+    ],
+    "answer": 1,
+    "explanation": "The slides associate respiratory alkalosis with hyperventilation, which lowers pCO2. Examples listed include oxygen deficiency at high altitude, CVAs, stress and anxiety.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 33
+    }
+  },
+  {
+    "id": "acid-005",
+    "lecture": "Acid-Base Balance",
+    "topic": "Metabolic disorders",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "A patient has metabolic acidosis. Which pattern is described in the lecture?",
+    "options": [
+      "Low pH with low HCO3−",
+      "High pH with high HCO3−",
+      "Low pH with high pCO2 as the primary change",
+      "High pH with low pCO2 as the primary change"
+    ],
+    "answer": 0,
+    "explanation": "The lecture describes metabolic acidosis as a low blood pH with low bicarbonate (HCO3−). Listed causes include bicarbonate loss through diarrhoea, increased metabolic acids and renal disease.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 34
+    }
+  },
+  {
+    "id": "digest-001",
+    "lecture": "Digestive System",
+    "topic": "Macronutrients",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "What are the breakdown products of carbohydrates listed in the lecture?",
+    "options": [
+      "Amino acids",
+      "Fatty acids and glycerol",
+      "Simple sugars (monosaccharides)",
+      "Nucleotides"
+    ],
+    "answer": 2,
+    "explanation": "The slides state that carbohydrates provide energy and support cell recognition; their breakdown products are simple sugars (monosaccharides).",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 3
+    }
+  },
+  {
+    "id": "digest-002",
+    "lecture": "Digestive System",
+    "topic": "Macronutrients",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which breakdown products are listed for lipids?",
+    "options": [
+      "Amino acids",
+      "Fatty acids and glycerol",
+      "Monosaccharides",
+      "Glucose and glycogen"
+    ],
+    "answer": 1,
+    "explanation": "The lecture lists fatty acids and glycerol as lipid breakdown products. Lipids have roles in energy storage, cushioning and cell membranes.",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 4
+    }
+  },
+  {
+    "id": "digest-003",
+    "lecture": "Digestive System",
+    "topic": "Digestive anatomy",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which statement distinguishes the alimentary canal from accessory digestive organs?",
+    "options": [
+      "The alimentary canal is the tube from mouth to anus; accessory organs are other digestive components not part of that tube",
+      "The alimentary canal includes only the stomach and intestines",
+      "Accessory organs are all parts of the tube from mouth to anus",
+      "There is no distinction between them"
+    ],
+    "answer": 0,
+    "explanation": "The slides define the alimentary canal as all structures along the tube from mouth to anus. Accessory organs include other components such as the liver, gallbladder, pancreas, tongue, teeth and salivary glands.",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 8
+    }
+  },
+  {
+    "id": "digest-004",
+    "lecture": "Digestive System",
+    "topic": "Swallowing and motility",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is peristalsis?",
+    "options": [
+      "Voluntary chewing in the oral cavity",
+      "Involuntary smooth-muscle contractions that move contents through the digestive tract",
+      "The chemical breakdown of fats by bile",
+      "Absorption of nutrients through villi"
+    ],
+    "answer": 1,
+    "explanation": "The lecture defines peristalsis as involuntary smooth-muscle contraction that moves ingested nutrients through the digestive tract.",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 25
+    }
+  },
+  {
+    "id": "digest-005",
+    "lecture": "Digestive System",
+    "topic": "Small intestine",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Where does the lecture identify most true nutrient absorption as occurring?",
+    "options": [
+      "Oral cavity",
+      "Stomach",
+      "Small intestine",
+      "Large intestine"
+    ],
+    "answer": 2,
+    "explanation": "The slides state that the small intestine is where true nutrient absorption begins and that about 90% of nutrient absorption is completed there.",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 61
+    }
+  },
+  {
+    "id": "repro-001",
+    "lecture": "Reproductive Systems",
+    "topic": "Gonads and gametes",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which structures are identified as the primary sex organs (gonads)?",
+    "options": [
+      "Prostate and uterus",
+      "Testes and ovaries",
+      "Seminal vesicles and uterine tubes",
+      "Penis and vagina"
+    ],
+    "answer": 1,
+    "explanation": "The lecture defines the gonads as the primary sex organs: testes in males and ovaries in females. They produce gametes and sex hormones.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 3
+    }
+  },
+  {
+    "id": "repro-002",
+    "lecture": "Reproductive Systems",
+    "topic": "Chromosome number",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "How many chromosomes are present in a human gamete, according to the lecture?",
+    "options": [
+      "12",
+      "23",
+      "46",
+      "92"
+    ],
+    "answer": 1,
+    "explanation": "The slides state that gametes (sperm and ova) contain 23 chromosomes, the haploid number. Typical body cells contain 46.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 4
+    }
+  },
+  {
+    "id": "repro-003",
+    "lecture": "Reproductive Systems",
+    "topic": "Testicular anatomy",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which structure in the testes produces sperm?",
+    "options": [
+      "Interstitial (Leydig) cells",
+      "Seminiferous tubules",
+      "Tunica vaginalis",
+      "Tunica albuginea"
+    ],
+    "answer": 1,
+    "explanation": "The lecture states that seminiferous tubules produce sperm, while interstitial (Leydig) cells located between the tubules produce testosterone.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 15
+    }
+  },
+  {
+    "id": "repro-004",
+    "lecture": "Reproductive Systems",
+    "topic": "Testicular anatomy",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the function of interstitial (Leydig) cells?",
+    "options": [
+      "Produce sperm",
+      "Produce testosterone",
+      "Form the blood-testis barrier",
+      "Store mature sperm in the epididymis"
+    ],
+    "answer": 1,
+    "explanation": "The slides identify interstitial (Leydig) cells between seminiferous tubules as the cells that produce testosterone.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 15
+    }
+  },
+  {
+    "id": "repro-005",
+    "lecture": "Reproductive Systems",
+    "topic": "Hormonal regulation",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which hormone from the anterior pituitary stimulates interstitial (Leydig) cells to secrete testosterone?",
+    "options": [
+      "FSH",
+      "LH",
+      "Prolactin",
+      "Oxytocin"
+    ],
+    "answer": 1,
+    "explanation": "The lecture states that GnRH from the hypothalamus stimulates release of LH and FSH from the anterior pituitary. LH stimulates Leydig cells to secrete testosterone; FSH stimulates spermatogenesis.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 29
+    }
+  },
+  {
+    "id": "introduction-add-001",
+    "lecture": "Introduction",
+    "topic": "Homeostasis",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which statement best describes homeostasis?",
+    "options": [
+      "Maintaining a relatively steady internal environment",
+      "Keeping every body variable permanently fixed",
+      "Preventing any exchange between body compartments",
+      "Maintaining the same activity level in every organ"
+    ],
+    "answer": 0,
+    "explanation": "Homeostasis is a relatively steady internal state even though conditions and activities change. It is dynamic, not an absolutely fixed condition.",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 35
+    }
+  },
+  {
+    "id": "introduction-add-002",
+    "lecture": "Introduction",
+    "topic": "Levels of organization",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which sequence correctly orders structural organization from simplest to most complex?",
+    "options": [
+      "Organ → tissue → cell → organ system",
+      "Molecule → cell → tissue → organ",
+      "Cell → molecule → organ → tissue",
+      "Tissue → molecule → organ system → cell"
+    ],
+    "answer": 1,
+    "explanation": "The lecture progresses from molecules to cells, tissues, organs, organ systems and the organism.",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 19
+    }
+  },
+  {
+    "id": "introduction-add-003",
+    "lecture": "Introduction",
+    "topic": "Levels of organization",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "A structure contains several tissue types working together to perform a specific function. What level of organization is it?",
+    "options": [
+      "Cell",
+      "Tissue",
+      "Organ",
+      "Organ system"
+    ],
+    "answer": 2,
+    "explanation": "An organ is composed of two or more tissue types that work together. The liver is used as an example in the lecture.",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 25
+    }
+  },
+  {
+    "id": "introduction-add-004",
+    "lecture": "Introduction",
+    "topic": "Body fluids",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which statement distinguishes the major fluid compartments?",
+    "options": [
+      "Intracellular fluid is inside cells; extracellular fluid is outside cells",
+      "Intracellular fluid is inside blood vessels only",
+      "Extracellular fluid is found only inside cells",
+      "Both terms describe fluid inside the nucleus"
+    ],
+    "answer": 0,
+    "explanation": "The lecture distinguishes fluid inside cells (intracellular) from fluid outside cells (extracellular), including interstitial fluid and plasma.",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 39
+    }
+  },
+  {
+    "id": "introduction-add-005",
+    "lecture": "Introduction",
+    "topic": "Anatomical position",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "In anatomical position, the palms face which direction?",
+    "options": [
+      "Posteriorly",
+      "Medially",
+      "Anteriorly",
+      "Inferiorly"
+    ],
+    "answer": 2,
+    "explanation": "Anatomical position is standing erect, facing forward, with arms at the sides and palms facing forward (anteriorly).",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 52
+    }
+  },
+  {
+    "id": "introduction-add-006",
+    "lecture": "Introduction",
+    "topic": "Directional terms",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "The elbow is _____ to the wrist.",
+    "options": [
+      "Distal",
+      "Proximal",
+      "Inferior",
+      "Superficial"
+    ],
+    "answer": 1,
+    "explanation": "Proximal means nearer to the point of attachment or beginning of a limb. The elbow is closer to the shoulder than the wrist is.",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 57
+    }
+  },
+  {
+    "id": "introduction-add-007",
+    "lecture": "Introduction",
+    "topic": "Directional terms",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "The sternum is _____ to the vertebral column.",
+    "options": [
+      "Posterior",
+      "Lateral",
+      "Deep",
+      "Anterior"
+    ],
+    "answer": 3,
+    "explanation": "Anterior means toward the front of the body. The sternum lies in front of the vertebral column.",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 54
+    }
+  },
+  {
+    "id": "introduction-add-008",
+    "lecture": "Introduction",
+    "topic": "Body planes",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which plane divides the body into anterior and posterior portions?",
+    "options": [
+      "Transverse",
+      "Coronal (frontal)",
+      "Sagittal",
+      "Midsagittal"
+    ],
+    "answer": 1,
+    "explanation": "The coronal or frontal plane divides the body into front (anterior) and back (posterior) portions.",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 70
+    }
+  },
+  {
+    "id": "introduction-add-009",
+    "lecture": "Introduction",
+    "topic": "Body planes",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "A horizontal section through the abdomen separates superior and inferior portions. Which plane is used?",
+    "options": [
+      "Transverse",
+      "Sagittal",
+      "Coronal",
+      "Oblique"
+    ],
+    "answer": 0,
+    "explanation": "A transverse (horizontal) plane divides the body into superior and inferior portions.",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 71
+    }
+  },
+  {
+    "id": "introduction-add-010",
+    "lecture": "Introduction",
+    "topic": "Body cavities",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which cavity contains the brain?",
+    "options": [
+      "Thoracic",
+      "Abdominal",
+      "Cranial",
+      "Pelvic"
+    ],
+    "answer": 2,
+    "explanation": "The cranial cavity is part of the dorsal body cavity and houses the brain.",
+    "source": {
+      "file": "ANAT1009 - Introduction",
+      "page": 79
+    }
+  },
+  {
+    "id": "cells-tissues-add-001",
+    "lecture": "Cells & Tissues",
+    "topic": "Genetics",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Where are human chromosomes stored?",
+    "options": [
+      "In the cell nucleus",
+      "In the plasma membrane",
+      "In the extracellular matrix",
+      "In the Golgi apparatus"
+    ],
+    "answer": 0,
+    "explanation": "The lecture states that chromosomes, which are molecules of DNA, are stored in the cell nucleus.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 7
+    }
+  },
+  {
+    "id": "cells-tissues-add-002",
+    "lecture": "Cells & Tissues",
+    "topic": "Genetics",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the primary role of a gene as described in the lecture?",
+    "options": [
+      "To digest cellular waste",
+      "To encode information needed to make a specific protein",
+      "To form the cell membrane directly",
+      "To store oxygen for the cell"
+    ],
+    "answer": 1,
+    "explanation": "Genes are segments of DNA that encode the information necessary to make specific proteins.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 9
+    }
+  },
+  {
+    "id": "cells-tissues-add-003",
+    "lecture": "Cells & Tissues",
+    "topic": "Cell diversity",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Why can cells in the same person have different structures and functions despite containing the same DNA?",
+    "options": [
+      "Each cell has a completely different chromosome number",
+      "Different cells use different genes",
+      "Only nerve cells contain genes",
+      "DNA is present only in stem cells"
+    ],
+    "answer": 1,
+    "explanation": "The slides explain that different cells utilize different genes, even though cells have access to the same DNA.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 13
+    }
+  },
+  {
+    "id": "cells-tissues-add-004",
+    "lecture": "Cells & Tissues",
+    "topic": "Tissues",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which four broad tissue types are introduced in the course?",
+    "options": [
+      "Epithelial, connective, muscle and nervous",
+      "Bone, blood, cartilage and skin",
+      "Skeletal, cardiac, smooth and adipose",
+      "Simple, stratified, dense and loose"
+    ],
+    "answer": 0,
+    "explanation": "The course introduces epithelial, connective, muscle and nervous tissue as the primary tissue types.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 15
+    }
+  },
+  {
+    "id": "cells-tissues-add-005",
+    "lecture": "Cells & Tissues",
+    "topic": "Epithelial tissue",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which feature is characteristic of epithelial tissue?",
+    "options": [
+      "Cells are widely separated by abundant matrix",
+      "Cells are closely packed and cover or line surfaces",
+      "It is always contractile",
+      "It is found only in the brain"
+    ],
+    "answer": 1,
+    "explanation": "Epithelial tissue forms coverings and linings. Its cells are closely packed with little extracellular matrix.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 18
+    }
+  },
+  {
+    "id": "cells-tissues-add-006",
+    "lecture": "Cells & Tissues",
+    "topic": "Connective tissue",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What feature distinguishes connective tissue from epithelial tissue?",
+    "options": [
+      "It has no cells",
+      "Its cells are separated by extracellular matrix",
+      "It always has a free apical surface",
+      "It cannot contain blood vessels"
+    ],
+    "answer": 1,
+    "explanation": "Connective tissue typically has cells embedded in an extracellular matrix, which can vary in composition and consistency.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 24
+    }
+  },
+  {
+    "id": "cells-tissues-add-007",
+    "lecture": "Cells & Tissues",
+    "topic": "Body membranes",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which membrane lines body cavities that open to the exterior, such as parts of the digestive tract?",
+    "options": [
+      "Serous membrane",
+      "Mucous membrane",
+      "Cutaneous membrane",
+      "Synovial membrane"
+    ],
+    "answer": 1,
+    "explanation": "Mucous membranes line passages that communicate with the exterior and secrete mucus.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 35
+    }
+  },
+  {
+    "id": "cells-tissues-add-008",
+    "lecture": "Cells & Tissues",
+    "topic": "Body membranes",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Serous membranes are associated with which type of location?",
+    "options": [
+      "Closed ventral body cavities and covering organs within them",
+      "The outer surface of the skin only",
+      "The inside of bones only",
+      "The lumen of blood vessels only"
+    ],
+    "answer": 0,
+    "explanation": "Serous membranes line closed ventral body cavities and cover organs, with parietal and visceral layers.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 37
+    }
+  },
+  {
+    "id": "cells-tissues-add-009",
+    "lecture": "Cells & Tissues",
+    "topic": "Skin",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "What is the outermost layer of the skin?",
+    "options": [
+      "Dermis",
+      "Hypodermis",
+      "Epidermis",
+      "Subcutaneous fascia"
+    ],
+    "answer": 2,
+    "explanation": "The epidermis is the superficial epithelial layer of the skin; the dermis lies beneath it.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 43
+    }
+  },
+  {
+    "id": "cells-tissues-add-010",
+    "lecture": "Cells & Tissues",
+    "topic": "Skin",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which skin gland is primarily associated with producing sweat?",
+    "options": [
+      "Sebaceous gland",
+      "Sudoriferous gland",
+      "Endocrine follicle",
+      "Mammary lobule"
+    ],
+    "answer": 1,
+    "explanation": "Sudoriferous glands are sweat glands. The lecture distinguishes these from sebaceous glands, which produce sebum.",
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues",
+      "page": 48
+    }
+  },
+  {
+    "id": "skeletal-system-add-001",
+    "lecture": "Skeletal System",
+    "topic": "Bone functions",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which is NOT listed as a major function of bone in the lecture?",
+    "options": [
+      "Support",
+      "Protection",
+      "Mineral and fat storage",
+      "Production of digestive enzymes"
+    ],
+    "answer": 3,
+    "explanation": "The lecture lists support, protection, movement, storage of minerals/fat and blood cell formation as major bone functions.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 5
+    }
+  },
+  {
+    "id": "skeletal-system-add-002",
+    "lecture": "Skeletal System",
+    "topic": "Long bone anatomy",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "What is the diaphysis of a long bone?",
+    "options": [
+      "The shaft",
+      "The rounded end",
+      "The growth plate remnant",
+      "The membrane lining the medullary cavity"
+    ],
+    "answer": 0,
+    "explanation": "The diaphysis is the shaft of a long bone. The epiphyses are the ends.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 9
+    }
+  },
+  {
+    "id": "skeletal-system-add-003",
+    "lecture": "Skeletal System",
+    "topic": "Long bone anatomy",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which structure covers the ends of a long bone at a joint and helps minimize friction?",
+    "options": [
+      "Periosteum",
+      "Articular cartilage",
+      "Endosteum",
+      "Yellow marrow"
+    ],
+    "answer": 1,
+    "explanation": "Articular cartilage covers the epiphyses at joint surfaces and provides a smooth surface to reduce friction.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 8
+    }
+  },
+  {
+    "id": "skeletal-system-add-004",
+    "lecture": "Skeletal System",
+    "topic": "Bone cells",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which bone cell produces and secretes osteoid?",
+    "options": [
+      "Osteoclast",
+      "Osteocyte",
+      "Osteoblast",
+      "Osteoprogenitor cell"
+    ],
+    "answer": 2,
+    "explanation": "Osteoblasts synthesize and secrete osteoid, the unmineralized bone matrix.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 14
+    }
+  },
+  {
+    "id": "skeletal-system-add-005",
+    "lecture": "Skeletal System",
+    "topic": "Bone cells",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which cell type is primarily responsible for breaking down bone during remodeling?",
+    "options": [
+      "Osteoclast",
+      "Osteoblast",
+      "Osteocyte",
+      "Chondrocyte"
+    ],
+    "answer": 0,
+    "explanation": "Osteoclasts are large cells formed from fused monocytes and resorb bone.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 17
+    }
+  },
+  {
+    "id": "skeletal-system-add-006",
+    "lecture": "Skeletal System",
+    "topic": "Bone histology",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the structural unit of compact bone emphasized in the lecture?",
+    "options": [
+      "Trabecula",
+      "Osteon",
+      "Fascicle",
+      "Lacuna"
+    ],
+    "answer": 1,
+    "explanation": "Compact bone is organized into osteons, with concentric lamellae around a central canal.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 23
+    }
+  },
+  {
+    "id": "skeletal-system-add-007",
+    "lecture": "Skeletal System",
+    "topic": "Bone marrow",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which marrow is associated with blood cell formation?",
+    "options": [
+      "Yellow marrow",
+      "Red marrow",
+      "Adipose marrow only",
+      "No marrow forms blood cells"
+    ],
+    "answer": 1,
+    "explanation": "Red bone marrow is the site of hematopoiesis; yellow marrow is associated primarily with fat storage.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 8
+    }
+  },
+  {
+    "id": "skeletal-system-add-008",
+    "lecture": "Skeletal System",
+    "topic": "Bone formation",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What does the term ossification mean?",
+    "options": [
+      "Breakdown of cartilage only",
+      "Formation of bone",
+      "Movement at a joint",
+      "Storage of calcium in blood"
+    ],
+    "answer": 1,
+    "explanation": "Ossification, also called osteogenesis, is the process of bone formation.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 32
+    }
+  },
+  {
+    "id": "skeletal-system-add-009",
+    "lecture": "Skeletal System",
+    "topic": "Bone remodeling",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Why does adult bone remodeling continue throughout life?",
+    "options": [
+      "Bone is static after growth ends",
+      "Bone is continually renewed and adapted; newer bone can be more fracture resistant",
+      "It prevents all fractures",
+      "It replaces all cartilage with muscle"
+    ],
+    "answer": 1,
+    "explanation": "The lecture describes bone as dynamic and ever-changing and notes that remodeling renews bone; new bone is more fracture resistant.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 37
+    }
+  },
+  {
+    "id": "skeletal-system-add-010",
+    "lecture": "Skeletal System",
+    "topic": "Skeleton divisions",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which structures belong to the axial skeleton?",
+    "options": [
+      "Limbs and girdles",
+      "Skull, vertebral column and thoracic cage",
+      "Only the pelvis",
+      "Hands and feet"
+    ],
+    "answer": 1,
+    "explanation": "The axial skeleton forms the central axis and includes the skull, vertebral column and thoracic cage.",
+    "source": {
+      "file": "ANAT1009 - Skeletal",
+      "page": 40
+    }
+  },
+  {
+    "id": "muscular-system-add-001",
+    "lecture": "Muscular System",
+    "topic": "Muscle tissue types",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which muscle tissue is described as long, cylindrical and multinucleated?",
+    "options": [
+      "Cardiac",
+      "Smooth",
+      "Skeletal",
+      "Epithelial"
+    ],
+    "answer": 2,
+    "explanation": "Skeletal muscle fibers are long, cylindrical and multinucleated, as shown in the lecture.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 7
+    }
+  },
+  {
+    "id": "muscular-system-add-002",
+    "lecture": "Muscular System",
+    "topic": "Muscle tissue types",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which muscle tissue is composed of short, branched cells?",
+    "options": [
+      "Cardiac",
+      "Skeletal",
+      "Smooth",
+      "Dense connective"
+    ],
+    "answer": 0,
+    "explanation": "Cardiac muscle cells are short and branched, unlike the long cylindrical fibers of skeletal muscle.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 9
+    }
+  },
+  {
+    "id": "muscular-system-add-003",
+    "lecture": "Muscular System",
+    "topic": "Muscle organization",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which connective tissue layer surrounds an individual muscle fiber?",
+    "options": [
+      "Epimysium",
+      "Perimysium",
+      "Endomysium",
+      "Periosteum"
+    ],
+    "answer": 2,
+    "explanation": "Endomysium surrounds an individual muscle fiber. Perimysium surrounds a fascicle, and epimysium surrounds the whole muscle.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 16
+    }
+  },
+  {
+    "id": "muscular-system-add-004",
+    "lecture": "Muscular System",
+    "topic": "Muscle organization",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "A bundle of muscle fibers is called a:",
+    "options": [
+      "Fascicle",
+      "Sarcomere",
+      "Myofibril",
+      "Motor end plate"
+    ],
+    "answer": 0,
+    "explanation": "A fascicle is a bundle of muscle fibers surrounded by perimysium.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 19
+    }
+  },
+  {
+    "id": "muscular-system-add-005",
+    "lecture": "Muscular System",
+    "topic": "Muscle proteins",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which protein makes up the thick filaments?",
+    "options": [
+      "Actin",
+      "Myosin",
+      "Troponin",
+      "Tropomyosin"
+    ],
+    "answer": 1,
+    "explanation": "Thick filaments are composed of myosin. Thin filaments contain actin, troponin and tropomyosin.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 40
+    }
+  },
+  {
+    "id": "muscular-system-add-006",
+    "lecture": "Muscular System",
+    "topic": "Neuromuscular junction",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which neurotransmitter is released by the motor neuron at the neuromuscular junction?",
+    "options": [
+      "Dopamine",
+      "Acetylcholine",
+      "Serotonin",
+      "Norepinephrine"
+    ],
+    "answer": 1,
+    "explanation": "The motor neuron releases acetylcholine (ACh) into the synaptic cleft at the neuromuscular junction.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 48
+    }
+  },
+  {
+    "id": "muscular-system-add-007",
+    "lecture": "Muscular System",
+    "topic": "Muscle contraction",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What happens when calcium binds to troponin in skeletal muscle?",
+    "options": [
+      "Myosin is permanently destroyed",
+      "Tropomyosin shifts, exposing binding sites on actin",
+      "Actin detaches from the thin filament",
+      "ATP production stops"
+    ],
+    "answer": 1,
+    "explanation": "Calcium binding to troponin changes the regulatory complex and moves tropomyosin, exposing myosin-binding sites on actin.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 56
+    }
+  },
+  {
+    "id": "muscular-system-add-008",
+    "lecture": "Muscular System",
+    "topic": "Muscle contraction",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the role of ATP in the cross-bridge cycle?",
+    "options": [
+      "It binds to myosin and permits detachment from actin",
+      "It permanently locks myosin to actin",
+      "It replaces calcium in troponin",
+      "It forms the sarcomere"
+    ],
+    "answer": 0,
+    "explanation": "ATP binding to myosin causes myosin to detach from actin; ATP hydrolysis then re-cocks the myosin head.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 58
+    }
+  },
+  {
+    "id": "muscular-system-add-009",
+    "lecture": "Muscular System",
+    "topic": "Muscle relaxation",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What must happen to cytosolic calcium for a skeletal muscle fiber to relax?",
+    "options": [
+      "Calcium must remain bound to troponin",
+      "Calcium must be returned to the sarcoplasmic reticulum",
+      "Calcium must enter the nucleus",
+      "Calcium must bind directly to myosin"
+    ],
+    "answer": 1,
+    "explanation": "During relaxation, calcium is actively transported back into the sarcoplasmic reticulum, allowing tropomyosin to cover actin binding sites again.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 61
+    }
+  },
+  {
+    "id": "muscular-system-add-010",
+    "lecture": "Muscular System",
+    "topic": "Graded responses",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is wave summation?",
+    "options": [
+      "A second stimulus arrives before the muscle has fully relaxed, increasing tension",
+      "A muscle fiber stops responding to all stimuli",
+      "All motor units relax at the same time",
+      "The tendon stretches without contraction"
+    ],
+    "answer": 0,
+    "explanation": "Wave summation occurs when another action potential arrives before complete relaxation, producing greater tension.",
+    "source": {
+      "file": "ANAT1009 - Muscle",
+      "page": 64
+    }
+  },
+  {
+    "id": "nervous-system-part-1-add-001",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Nervous system organization",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which structures make up the central nervous system (CNS)?",
+    "options": [
+      "Brain and spinal cord",
+      "Cranial nerves and spinal nerves",
+      "Sensory receptors and muscles",
+      "Autonomic ganglia only"
+    ],
+    "answer": 0,
+    "explanation": "The CNS consists of the brain and spinal cord; the PNS includes nerves and ganglia outside the CNS.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part1",
+      "page": 8
+    }
+  },
+  {
+    "id": "nervous-system-part-1-add-002",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Functional divisions",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which division of the PNS carries information from receptors toward the CNS?",
+    "options": [
+      "Motor (efferent)",
+      "Sensory (afferent)",
+      "Autonomic only",
+      "Enteric only"
+    ],
+    "answer": 1,
+    "explanation": "Sensory or afferent pathways carry incoming information from receptors to the CNS.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part1",
+      "page": 11
+    }
+  },
+  {
+    "id": "nervous-system-part-1-add-003",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Functional divisions",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which division controls voluntary skeletal muscle activity?",
+    "options": [
+      "Somatic nervous system",
+      "Autonomic nervous system",
+      "Enteric nervous system",
+      "Sympathetic division only"
+    ],
+    "answer": 0,
+    "explanation": "The somatic nervous system is the voluntary motor division that controls skeletal muscles.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part1",
+      "page": 12
+    }
+  },
+  {
+    "id": "nervous-system-part-1-add-004",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neuron anatomy",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which neuronal structure usually receives incoming information?",
+    "options": [
+      "Axon terminal",
+      "Dendrites",
+      "Myelin sheath",
+      "Node of Ranvier"
+    ],
+    "answer": 1,
+    "explanation": "Dendrites receive information and convey it toward the cell body.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part1",
+      "page": 20
+    }
+  },
+  {
+    "id": "nervous-system-part-1-add-005",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neuron anatomy",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the usual direction of an impulse through a neuron?",
+    "options": [
+      "Axon → cell body → dendrites",
+      "Dendrites → cell body → axon",
+      "Cell body → dendrites → axon",
+      "Myelin → nucleus → synapse"
+    ],
+    "answer": 1,
+    "explanation": "The typical flow is from dendrites to the cell body and then along the axon toward its terminals.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part1",
+      "page": 23
+    }
+  },
+  {
+    "id": "nervous-system-part-1-add-006",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neuroglia",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which neuroglial cell forms myelin in the CNS?",
+    "options": [
+      "Schwann cell",
+      "Oligodendrocyte",
+      "Satellite cell",
+      "Microglial cell"
+    ],
+    "answer": 1,
+    "explanation": "Oligodendrocytes form myelin in the CNS. Schwann cells form myelin in the PNS.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part1",
+      "page": 30
+    }
+  },
+  {
+    "id": "nervous-system-part-1-add-007",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neuroglia",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which cell forms myelin around axons in the PNS?",
+    "options": [
+      "Astrocyte",
+      "Ependymal cell",
+      "Schwann cell",
+      "Oligodendrocyte"
+    ],
+    "answer": 2,
+    "explanation": "Schwann cells wrap around PNS axons to form the myelin sheath.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part1",
+      "page": 34
+    }
+  },
+  {
+    "id": "nervous-system-part-1-add-008",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Myelin",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the main functional effect of myelin on an axon?",
+    "options": [
+      "Slows all impulse transmission",
+      "Insulates the axon and increases conduction speed",
+      "Prevents action potentials from occurring",
+      "Produces neurotransmitter"
+    ],
+    "answer": 1,
+    "explanation": "Myelin electrically insulates the axon and allows impulses to travel more rapidly, including saltatory conduction between nodes.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part1",
+      "page": 36
+    }
+  },
+  {
+    "id": "nervous-system-part-1-add-009",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Electrical signals",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which ion movement is primarily responsible for the rising phase of neuronal depolarization?",
+    "options": [
+      "Potassium moving into the cell",
+      "Sodium moving into the cell",
+      "Chloride moving out of the cell",
+      "Calcium moving out of the cell"
+    ],
+    "answer": 1,
+    "explanation": "Opening of voltage-gated sodium channels allows Na+ to enter, making the inside less negative and producing depolarization.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part1",
+      "page": 66
+    }
+  },
+  {
+    "id": "nervous-system-part-1-add-010",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Electrical signals",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "During repolarization of a typical neuron action potential, which event is most important?",
+    "options": [
+      "Sodium continues to rush inward",
+      "Potassium leaves the cell",
+      "Chloride leaves the nucleus",
+      "Myelin dissolves"
+    ],
+    "answer": 1,
+    "explanation": "Voltage-gated potassium channels allow K+ to leave the neuron, helping restore the negative membrane potential.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part1",
+      "page": 70
+    }
+  },
+  {
+    "id": "nervous-system-part-2-add-001",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Synapses",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "At a typical chemical synapse, what triggers neurotransmitter release from the presynaptic terminal?",
+    "options": [
+      "Potassium leaving the postsynaptic cell",
+      "Calcium entering the presynaptic terminal",
+      "Sodium leaving the nucleus",
+      "Myelin breakdown"
+    ],
+    "answer": 1,
+    "explanation": "Arrival of an action potential opens voltage-gated calcium channels. Calcium entry triggers synaptic vesicles to release neurotransmitter.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part2",
+      "page": 15
+    }
+  },
+  {
+    "id": "nervous-system-part-2-add-002",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Synapses",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "What is the synaptic cleft?",
+    "options": [
+      "The gap between communicating neurons",
+      "The center of the spinal cord",
+      "The space inside a myelin sheath",
+      "The cavity inside the brain"
+    ],
+    "answer": 0,
+    "explanation": "The synaptic cleft is the small gap across which neurotransmitter diffuses from the presynaptic to the postsynaptic cell.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part2",
+      "page": 14
+    }
+  },
+  {
+    "id": "nervous-system-part-2-add-003",
+    "lecture": "Nervous System — Part 2",
+    "topic": "CNS anatomy",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which structure connects the two cerebral hemispheres?",
+    "options": [
+      "Corpus callosum",
+      "Cerebellar peduncle",
+      "Medulla",
+      "Pons"
+    ],
+    "answer": 0,
+    "explanation": "The corpus callosum is a large bundle of nerve fibers connecting the right and left cerebral hemispheres.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part2",
+      "page": 29
+    }
+  },
+  {
+    "id": "nervous-system-part-2-add-004",
+    "lecture": "Nervous System — Part 2",
+    "topic": "CNS anatomy",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which brain region is most directly associated with coordination of movement and balance?",
+    "options": [
+      "Cerebellum",
+      "Hypothalamus",
+      "Thalamus",
+      "Medulla"
+    ],
+    "answer": 0,
+    "explanation": "The cerebellum helps coordinate movement, posture and balance.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part2",
+      "page": 34
+    }
+  },
+  {
+    "id": "nervous-system-part-2-add-005",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Brainstem",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which brainstem region contains vital centers involved in regulating breathing and cardiovascular activity?",
+    "options": [
+      "Medulla oblongata",
+      "Cerebellar cortex",
+      "Corpus callosum",
+      "Occipital lobe"
+    ],
+    "answer": 0,
+    "explanation": "The medulla contains important autonomic centers involved in cardiovascular and respiratory regulation.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part2",
+      "page": 39
+    }
+  },
+  {
+    "id": "nervous-system-part-2-add-006",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Spinal cord",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "In a spinal nerve, what does the dorsal root carry?",
+    "options": [
+      "Motor output away from the CNS",
+      "Sensory input toward the CNS",
+      "Only autonomic output",
+      "Blood to the spinal cord"
+    ],
+    "answer": 1,
+    "explanation": "The dorsal root carries sensory (afferent) information into the spinal cord; the ventral root carries motor output.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part2",
+      "page": 48
+    }
+  },
+  {
+    "id": "nervous-system-part-2-add-007",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Reflexes",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is a defining feature of a reflex response?",
+    "options": [
+      "It always requires conscious planning",
+      "It is a rapid, automatic response to a stimulus",
+      "It occurs only in the brain",
+      "It cannot involve the spinal cord"
+    ],
+    "answer": 1,
+    "explanation": "A reflex is a rapid, predictable and involuntary response that can be integrated in the spinal cord or brainstem.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part2",
+      "page": 55
+    }
+  },
+  {
+    "id": "nervous-system-part-2-add-008",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Autonomic nervous system",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which autonomic division is generally associated with “fight or flight” responses?",
+    "options": [
+      "Parasympathetic",
+      "Sympathetic",
+      "Somatic",
+      "Enteric"
+    ],
+    "answer": 1,
+    "explanation": "The sympathetic division prepares the body for increased activity during stress or emergency.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part2",
+      "page": 62
+    }
+  },
+  {
+    "id": "nervous-system-part-2-add-009",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Autonomic nervous system",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which response is most consistent with parasympathetic activity?",
+    "options": [
+      "Increased digestive activity",
+      "Increased heart rate during emergency",
+      "Pupil dilation for threat response",
+      "Reduced gastrointestinal motility"
+    ],
+    "answer": 0,
+    "explanation": "Parasympathetic activity supports “rest and digest” functions, including digestive activity.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part2",
+      "page": 67
+    }
+  },
+  {
+    "id": "nervous-system-part-2-add-010",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Sensory systems",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which statement best describes a sensory receptor?",
+    "options": [
+      "A structure that detects a stimulus and initiates sensory information",
+      "A gland that secretes hormones",
+      "A muscle that generates force",
+      "A neuron that only carries motor commands"
+    ],
+    "answer": 0,
+    "explanation": "Sensory receptors detect changes in the internal or external environment and transduce them into signals for the nervous system.",
+    "source": {
+      "file": "ANAT1009 - Nervous - part2",
+      "page": 72
+    }
+  },
+  {
+    "id": "respiratory-system-add-001",
+    "lecture": "Respiratory System",
+    "topic": "Respiratory anatomy",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Where does gas exchange occur in the respiratory system?",
+    "options": [
+      "Trachea",
+      "Alveoli",
+      "Larynx",
+      "Nasal cavity"
+    ],
+    "answer": 1,
+    "explanation": "Alveoli are the primary sites of gas exchange. Other structures mainly conduct, warm, humidify and filter air.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 3
+    }
+  },
+  {
+    "id": "respiratory-system-add-002",
+    "lecture": "Respiratory System",
+    "topic": "Respiratory anatomy",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which structure belongs to the upper respiratory tract in the lecture outline?",
+    "options": [
+      "Bronchioles",
+      "Alveoli",
+      "Pharynx",
+      "Trachea"
+    ],
+    "answer": 2,
+    "explanation": "The upper respiratory tract includes the nose/nasal passages, pharynx and larynx. The lower tract includes trachea, bronchi, bronchioles and alveoli.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 4
+    }
+  },
+  {
+    "id": "respiratory-system-add-003",
+    "lecture": "Respiratory System",
+    "topic": "Airway protection",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the function of the epiglottis during swallowing?",
+    "options": [
+      "It opens the auditory tube",
+      "It helps prevent food from entering the airway",
+      "It produces surfactant",
+      "It exchanges oxygen and carbon dioxide"
+    ],
+    "answer": 1,
+    "explanation": "The epiglottis helps protect the airway by covering the laryngeal inlet during swallowing.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 21
+    }
+  },
+  {
+    "id": "respiratory-system-add-004",
+    "lecture": "Respiratory System",
+    "topic": "Airway structure",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Why do terminal bronchioles differ from larger bronchi in their wall structure?",
+    "options": [
+      "Terminal bronchioles lack cartilage",
+      "Terminal bronchioles contain bone",
+      "Terminal bronchioles are lined by cardiac muscle",
+      "Terminal bronchioles have alveolar capillaries throughout their walls"
+    ],
+    "answer": 0,
+    "explanation": "The lecture notes that terminal bronchioles have no cartilage, unlike larger bronchi.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 31
+    }
+  },
+  {
+    "id": "respiratory-system-add-005",
+    "lecture": "Respiratory System",
+    "topic": "Alveoli",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Why are alveolar walls extremely thin?",
+    "options": [
+      "To prevent diffusion",
+      "To minimize the diffusion distance for gas exchange",
+      "To store mucus",
+      "To increase airway resistance"
+    ],
+    "answer": 1,
+    "explanation": "A very thin air-blood barrier facilitates diffusion of oxygen and carbon dioxide between alveolar air and blood.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 38
+    }
+  },
+  {
+    "id": "respiratory-system-add-006",
+    "lecture": "Respiratory System",
+    "topic": "Ventilation",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "During quiet inspiration, what happens to thoracic cavity volume?",
+    "options": [
+      "It decreases",
+      "It increases",
+      "It remains unchanged",
+      "It becomes zero"
+    ],
+    "answer": 1,
+    "explanation": "Contraction of the diaphragm and external intercostals expands the thoracic cavity, increasing its volume.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 55
+    }
+  },
+  {
+    "id": "respiratory-system-add-007",
+    "lecture": "Respiratory System",
+    "topic": "Ventilation",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "According to Boyle’s law, if temperature is constant, what happens to pressure when gas volume increases?",
+    "options": [
+      "Pressure increases",
+      "Pressure decreases",
+      "Pressure is unchanged",
+      "Pressure becomes negative"
+    ],
+    "answer": 1,
+    "explanation": "Boyle’s law describes an inverse relationship between gas volume and pressure. Increasing thoracic/lung volume lowers intrapulmonary pressure.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 51
+    }
+  },
+  {
+    "id": "respiratory-system-add-008",
+    "lecture": "Respiratory System",
+    "topic": "Expiration",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Quiet expiration is normally described as:",
+    "options": [
+      "An active process requiring strong muscle contraction",
+      "A passive process due largely to elastic recoil",
+      "A process driven by abdominal muscles only",
+      "A process that requires the diaphragm to contract more strongly"
+    ],
+    "answer": 1,
+    "explanation": "Quiet expiration is normally passive as inspiratory muscles relax and elastic recoil reduces thoracic and lung volume.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 60
+    }
+  },
+  {
+    "id": "respiratory-system-add-009",
+    "lecture": "Respiratory System",
+    "topic": "Gas exchange",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "In the lungs, oxygen moves from alveolar air into pulmonary capillary blood primarily because:",
+    "options": [
+      "Blood has a higher oxygen partial pressure",
+      "Alveolar air has a higher oxygen partial pressure",
+      "Oxygen is actively pumped by alveolar cells",
+      "Carbon dioxide carries oxygen across the membrane"
+    ],
+    "answer": 1,
+    "explanation": "Gases diffuse down their partial pressure gradients. Oxygen moves from alveoli, where PO2 is higher, into blood with lower PO2.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 73
+    }
+  },
+  {
+    "id": "respiratory-system-add-010",
+    "lecture": "Respiratory System",
+    "topic": "Respiratory control",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which brain regions are identified as respiratory control centers?",
+    "options": [
+      "Cerebrum and cerebellum",
+      "Pons and medulla",
+      "Thalamus and hypothalamus",
+      "Spinal cord and corpus callosum"
+    ],
+    "answer": 1,
+    "explanation": "The lecture identifies the medulla and pons as respiratory centers; the medulla establishes the basic rhythm and the pons modifies it.",
+    "source": {
+      "file": "ANAT1009 - Respiratory",
+      "page": 88
+    }
+  },
+  {
+    "id": "endocrine-system-add-001",
+    "lecture": "Endocrine System",
+    "topic": "Endocrine communication",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "How are endocrine signals typically transported to their target tissues?",
+    "options": [
+      "Through hormones carried in body fluids",
+      "Only through direct neuron-to-neuron contact",
+      "Through ducts opening onto body surfaces",
+      "Through skeletal muscle contractions"
+    ],
+    "answer": 0,
+    "explanation": "Endocrine glands release hormones into blood or body fluids, allowing signals to reach distant target cells.",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 2
+    }
+  },
+  {
+    "id": "endocrine-system-add-002",
+    "lecture": "Endocrine System",
+    "topic": "Endocrine vs exocrine",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which feature distinguishes an endocrine gland from an exocrine gland?",
+    "options": [
+      "Endocrine glands use ducts",
+      "Endocrine glands release hormones directly into blood or body fluid",
+      "Exocrine glands always release hormones",
+      "Exocrine glands have no secretory products"
+    ],
+    "answer": 1,
+    "explanation": "Endocrine glands are ductless and release hormones into body fluids. Exocrine glands use ducts to deliver secretions to a surface or cavity.",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 3
+    }
+  },
+  {
+    "id": "endocrine-system-add-003",
+    "lecture": "Endocrine System",
+    "topic": "Hormone action",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Why do only certain cells respond to a particular hormone?",
+    "options": [
+      "Only target cells possess the appropriate receptors",
+      "All cells have identical hormone receptors",
+      "Hormones enter every cell and act without receptors",
+      "Hormones act only on red blood cells"
+    ],
+    "answer": 0,
+    "explanation": "A hormone affects target cells that possess receptors able to bind that hormone.",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 7
+    }
+  },
+  {
+    "id": "endocrine-system-add-004",
+    "lecture": "Endocrine System",
+    "topic": "Hormone action",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "A hormone binds to a receptor on the cell surface. This is most consistent with a hormone that:",
+    "options": [
+      "Cannot cross the plasma membrane readily",
+      "Must bind directly to DNA in the nucleus",
+      "Is always a steroid",
+      "Is not carried in blood"
+    ],
+    "answer": 0,
+    "explanation": "Water-soluble hormones generally bind to receptors on the plasma membrane and use intracellular signalling pathways.",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 10
+    }
+  },
+  {
+    "id": "endocrine-system-add-005",
+    "lecture": "Endocrine System",
+    "topic": "Feedback regulation",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the general effect of negative feedback in endocrine regulation?",
+    "options": [
+      "It amplifies the original change indefinitely",
+      "It reduces the stimulus that initiated the response",
+      "It prevents hormone secretion from ever starting",
+      "It makes all hormones act at the same rate"
+    ],
+    "answer": 1,
+    "explanation": "Negative feedback reduces or reverses the initial stimulus, helping maintain homeostasis.",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 14
+    }
+  },
+  {
+    "id": "endocrine-system-add-006",
+    "lecture": "Endocrine System",
+    "topic": "Pituitary gland",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Why is the pituitary often described as an important endocrine control gland?",
+    "options": [
+      "It produces digestive enzymes",
+      "It releases hormones that regulate other endocrine glands and body functions",
+      "It filters blood to form urine",
+      "It stores bile"
+    ],
+    "answer": 1,
+    "explanation": "The pituitary releases several hormones that influence other endocrine glands and physiological processes.",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 18
+    }
+  },
+  {
+    "id": "endocrine-system-add-007",
+    "lecture": "Endocrine System",
+    "topic": "Thyroid gland",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which broad function is most closely associated with thyroid hormones?",
+    "options": [
+      "Regulation of metabolic rate",
+      "Formation of urine",
+      "Blood clot dissolution",
+      "Production of bile"
+    ],
+    "answer": 0,
+    "explanation": "Thyroid hormones influence metabolic activity and energy use throughout the body.",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 26
+    }
+  },
+  {
+    "id": "endocrine-system-add-008",
+    "lecture": "Endocrine System",
+    "topic": "Pancreatic hormones",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which pancreatic hormone lowers blood glucose by promoting uptake and storage of glucose?",
+    "options": [
+      "Glucagon",
+      "Insulin",
+      "Epinephrine",
+      "Aldosterone"
+    ],
+    "answer": 1,
+    "explanation": "Insulin lowers blood glucose by promoting cellular uptake and storage. Glucagon generally raises blood glucose.",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 32
+    }
+  },
+  {
+    "id": "endocrine-system-add-009",
+    "lecture": "Endocrine System",
+    "topic": "Adrenal glands",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which adrenal hormone is associated with increasing blood glucose and supporting the stress response?",
+    "options": [
+      "Cortisol",
+      "Melatonin",
+      "Calcitonin",
+      "Oxytocin"
+    ],
+    "answer": 0,
+    "explanation": "Cortisol is a glucocorticoid involved in longer-term stress responses and metabolism, including increasing glucose availability.",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 39
+    }
+  },
+  {
+    "id": "endocrine-system-add-010",
+    "lecture": "Endocrine System",
+    "topic": "Hormone regulation",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "If circulating levels of a hormone rise and then inhibit further release of that hormone, this is an example of:",
+    "options": [
+      "Positive feedback",
+      "Negative feedback",
+      "Neural summation",
+      "Filtration"
+    ],
+    "answer": 1,
+    "explanation": "The rising hormone level feeds back to reduce further secretion, a negative-feedback loop.",
+    "source": {
+      "file": "ANAT1009 - Endocrine",
+      "page": 16
+    }
+  },
+  {
+    "id": "cardiovascular-system-add-001",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood composition",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which component makes up the liquid portion of blood?",
+    "options": [
+      "Formed elements",
+      "Plasma",
+      "Platelets only",
+      "Erythrocytes only"
+    ],
+    "answer": 1,
+    "explanation": "Plasma is the liquid portion of blood and contains water and dissolved solutes. Formed elements include cells and platelets.",
+    "source": {
+      "file": "ANAT1009 - Cardio",
+      "page": 7
+    }
+  },
+  {
+    "id": "cardiovascular-system-add-002",
+    "lecture": "Cardiovascular System",
+    "topic": "Hematopoiesis",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is hematopoiesis?",
+    "options": [
+      "The breakdown of fibrin clots",
+      "The production of blood cells",
+      "The contraction of the heart",
+      "The exchange of gases in tissues"
+    ],
+    "answer": 1,
+    "explanation": "Hematopoiesis is blood cell production, which in adults normally occurs in red bone marrow.",
+    "source": {
+      "file": "ANAT1009 - Cardio",
+      "page": 10
+    }
+  },
+  {
+    "id": "cardiovascular-system-add-003",
+    "lecture": "Cardiovascular System",
+    "topic": "Red blood cells",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the main function of hemoglobin in red blood cells?",
+    "options": [
+      "Transport oxygen",
+      "Produce antibodies",
+      "Initiate platelet plugs",
+      "Digest bacteria"
+    ],
+    "answer": 0,
+    "explanation": "Hemoglobin is the oxygen-binding protein in red blood cells and enables oxygen transport.",
+    "source": {
+      "file": "ANAT1009 - Cardio",
+      "page": 19
+    }
+  },
+  {
+    "id": "cardiovascular-system-add-004",
+    "lecture": "Cardiovascular System",
+    "topic": "White blood cells",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which white blood cell is described as the most abundant and a major early responder in acute inflammation?",
+    "options": [
+      "Eosinophil",
+      "Neutrophil",
+      "Basophil",
+      "Lymphocyte"
+    ],
+    "answer": 1,
+    "explanation": "Neutrophils are the most abundant white blood cells and are prominent in acute inflammatory responses.",
+    "source": {
+      "file": "ANAT1009 - Cardio",
+      "page": 23
+    }
+  },
+  {
+    "id": "cardiovascular-system-add-005",
+    "lecture": "Cardiovascular System",
+    "topic": "White blood cells",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which white blood cell type is especially associated with defence against parasitic worms?",
+    "options": [
+      "Eosinophil",
+      "Neutrophil",
+      "Monocyte",
+      "Platelet"
+    ],
+    "answer": 0,
+    "explanation": "The lecture identifies eosinophils as acting against parasitic worms.",
+    "source": {
+      "file": "ANAT1009 - Cardio",
+      "page": 27
+    }
+  },
+  {
+    "id": "cardiovascular-system-add-006",
+    "lecture": "Cardiovascular System",
+    "topic": "Hemostasis",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the first major response to blood vessel damage in hemostasis?",
+    "options": [
+      "Fibrinolysis",
+      "Vascular spasm",
+      "Red blood cell production",
+      "Antibody formation"
+    ],
+    "answer": 1,
+    "explanation": "Vascular spasm occurs almost immediately after vessel damage and helps reduce blood loss.",
+    "source": {
+      "file": "ANAT1009 - Cardio",
+      "page": 35
+    }
+  },
+  {
+    "id": "cardiovascular-system-add-007",
+    "lecture": "Cardiovascular System",
+    "topic": "Hemostasis",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Platelet plug formation is promoted when platelets encounter:",
+    "options": [
+      "Exposed collagen fibers",
+      "Intact endothelial surface only",
+      "Alveolar surfactant",
+      "Bile salts"
+    ],
+    "answer": 0,
+    "explanation": "Damage exposes underlying collagen. Platelets adhere, become activated and aggregate to form a temporary platelet plug.",
+    "source": {
+      "file": "ANAT1009 - Cardio",
+      "page": 36
+    }
+  },
+  {
+    "id": "cardiovascular-system-add-008",
+    "lecture": "Cardiovascular System",
+    "topic": "ABO blood groups",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "In the ABO system, what determines a person’s blood group?",
+    "options": [
+      "The type of antigen on the red blood cell surface",
+      "The number of platelets",
+      "The amount of plasma water",
+      "The size of the heart"
+    ],
+    "answer": 0,
+    "explanation": "ABO blood type is determined by the A and/or B antigens present on red blood cells.",
+    "source": {
+      "file": "ANAT1009 - Cardio",
+      "page": 41
+    }
+  },
+  {
+    "id": "cardiovascular-system-add-009",
+    "lecture": "Cardiovascular System",
+    "topic": "Cardiac anatomy",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which chamber pumps blood into the pulmonary trunk?",
+    "options": [
+      "Left atrium",
+      "Left ventricle",
+      "Right atrium",
+      "Right ventricle"
+    ],
+    "answer": 3,
+    "explanation": "The right ventricle pumps deoxygenated blood through the pulmonary semilunar valve into the pulmonary trunk.",
+    "source": {
+      "file": "ANAT1009 - Cardio",
+      "page": 66
+    }
+  },
+  {
+    "id": "cardiovascular-system-add-010",
+    "lecture": "Cardiovascular System",
+    "topic": "Cardiac cycle",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "During ventricular systole, what happens to the atrioventricular valves?",
+    "options": [
+      "They open to allow ventricular filling",
+      "They close as ventricular pressure rises",
+      "They remain open throughout ejection",
+      "They disappear from the heart"
+    ],
+    "answer": 1,
+    "explanation": "As ventricles contract and pressure rises, the AV valves close to prevent backflow into the atria.",
+    "source": {
+      "file": "ANAT1009 - Cardio",
+      "page": 78
+    }
+  },
+  {
+    "id": "lymphatic-system-add-001",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic functions",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which is a major function of the lymphatic system?",
+    "options": [
+      "Returning excess interstitial fluid to the bloodstream",
+      "Producing bile",
+      "Pumping blood through arteries",
+      "Exchanging gases in alveoli"
+    ],
+    "answer": 0,
+    "explanation": "The lymphatic system collects excess interstitial fluid and returns it to the blood, helping maintain fluid balance.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 4
+    }
+  },
+  {
+    "id": "lymphatic-system-add-002",
+    "lecture": "Lymphatic System",
+    "topic": "Lymph formation",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Lymph is formed when:",
+    "options": [
+      "Plasma enters the heart",
+      "Excess interstitial fluid enters lymphatic capillaries",
+      "Red blood cells leave arteries",
+      "Bile enters the small intestine"
+    ],
+    "answer": 1,
+    "explanation": "Fluid that leaves blood capillaries and is not reabsorbed enters lymphatic capillaries and is then called lymph.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 8
+    }
+  },
+  {
+    "id": "lymphatic-system-add-003",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic vessels",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Why do lymphatic vessels contain valves?",
+    "options": [
+      "To prevent lymph from flowing backward",
+      "To increase blood pressure",
+      "To produce lymphocytes",
+      "To exchange oxygen with tissues"
+    ],
+    "answer": 0,
+    "explanation": "Lymph moves at low pressure, so valves help maintain one-way flow toward larger lymphatic vessels and ducts.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 12
+    }
+  },
+  {
+    "id": "lymphatic-system-add-004",
+    "lecture": "Lymphatic System",
+    "topic": "Lymph nodes",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is a key function of lymph nodes?",
+    "options": [
+      "Filter lymph and provide sites for immune responses",
+      "Produce red blood cells in all adults",
+      "Store digestive enzymes",
+      "Regulate blood glucose"
+    ],
+    "answer": 0,
+    "explanation": "Lymph nodes filter lymph and contain immune cells that can recognize and respond to pathogens and foreign material.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 20
+    }
+  },
+  {
+    "id": "lymphatic-system-add-005",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphocytes",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which cells are central to adaptive immune responses?",
+    "options": [
+      "Lymphocytes",
+      "Erythrocytes",
+      "Platelets",
+      "Osteocytes"
+    ],
+    "answer": 0,
+    "explanation": "B and T lymphocytes are key cells of adaptive immunity.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 25
+    }
+  },
+  {
+    "id": "lymphatic-system-add-006",
+    "lecture": "Lymphatic System",
+    "topic": "Thymus",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "The thymus is especially important for the development of:",
+    "options": [
+      "T lymphocytes",
+      "Red blood cells",
+      "Platelets",
+      "Neutrophils"
+    ],
+    "answer": 0,
+    "explanation": "T lymphocytes mature in the thymus, an important primary lymphoid organ.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 31
+    }
+  },
+  {
+    "id": "lymphatic-system-add-007",
+    "lecture": "Lymphatic System",
+    "topic": "Spleen",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which statement best describes a major function of the spleen?",
+    "options": [
+      "Filters blood and helps remove aged red blood cells",
+      "Filters air entering the lungs",
+      "Produces digestive bile",
+      "Stores urine"
+    ],
+    "answer": 0,
+    "explanation": "The spleen filters blood, participates in immune surveillance and removes aged or damaged red blood cells.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 35
+    }
+  },
+  {
+    "id": "lymphatic-system-add-008",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic drainage",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the general direction of lymph flow?",
+    "options": [
+      "From lymphatic ducts back toward the venous circulation",
+      "From the heart into arteries",
+      "From the kidneys into the bladder",
+      "From the lungs into the alveoli"
+    ],
+    "answer": 0,
+    "explanation": "Lymphatic vessels ultimately return lymph to the venous circulation near the junctions of the subclavian and internal jugular veins.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 42
+    }
+  },
+  {
+    "id": "lymphatic-system-add-009",
+    "lecture": "Lymphatic System",
+    "topic": "Immunity",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the difference between innate and adaptive immunity?",
+    "options": [
+      "Innate immunity is immediate and nonspecific; adaptive immunity is targeted and develops specificity",
+      "Innate immunity requires prior exposure; adaptive immunity does not",
+      "Both are identical",
+      "Adaptive immunity involves only skin barriers"
+    ],
+    "answer": 0,
+    "explanation": "Innate defenses are nonspecific first-line responses. Adaptive immunity uses specific B- and T-cell responses and can develop memory.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 47
+    }
+  },
+  {
+    "id": "lymphatic-system-add-010",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic system",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Why is intestinal lymph important after absorption of dietary fats?",
+    "options": [
+      "It transports absorbed lipids from intestinal lacteals",
+      "It transports oxygen to the liver",
+      "It carries urine to the bladder",
+      "It produces insulin"
+    ],
+    "answer": 0,
+    "explanation": "Lacteals in intestinal villi absorb dietary lipids into lymphatic vessels for transport toward the bloodstream.",
+    "source": {
+      "file": "ANAT1009 - Lymphatics",
+      "page": 51
+    }
+  },
+  {
+    "id": "urinary-system-add-001",
+    "lecture": "Urinary System",
+    "topic": "Kidney functions",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which is a major function of the kidneys?",
+    "options": [
+      "Regulating water and electrolyte balance",
+      "Producing digestive enzymes",
+      "Exchanging gases with the atmosphere",
+      "Pumping blood through the body"
+    ],
+    "answer": 0,
+    "explanation": "The lecture emphasizes water balance, blood pressure, electrolyte levels, red blood cell production and waste elimination.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 4
+    }
+  },
+  {
+    "id": "urinary-system-add-002",
+    "lecture": "Urinary System",
+    "topic": "Kidney hormones",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which hormone produced by the kidneys stimulates red blood cell production?",
+    "options": [
+      "Insulin",
+      "Erythropoietin",
+      "ADH",
+      "Thyroxine"
+    ],
+    "answer": 1,
+    "explanation": "The kidneys produce erythropoietin, which stimulates red blood cell production in response to appropriate signals such as hypoxia.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 7
+    }
+  },
+  {
+    "id": "urinary-system-add-003",
+    "lecture": "Urinary System",
+    "topic": "Renal anatomy",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "What is the structural and functional unit of the kidney?",
+    "options": [
+      "Alveolus",
+      "Nephron",
+      "Osteon",
+      "Sarcomere"
+    ],
+    "answer": 1,
+    "explanation": "The nephron is the structural and functional unit of the kidney.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 19
+    }
+  },
+  {
+    "id": "urinary-system-add-004",
+    "lecture": "Urinary System",
+    "topic": "Renal corpuscle",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What two structures make up the renal corpuscle?",
+    "options": [
+      "Glomerulus and glomerular (Bowman’s) capsule",
+      "Loop of Henle and collecting duct",
+      "Ureter and renal pelvis",
+      "Proximal and distal urethra"
+    ],
+    "answer": 0,
+    "explanation": "The renal corpuscle consists of the glomerulus, a capillary network, enclosed by the glomerular (Bowman’s) capsule.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 20
+    }
+  },
+  {
+    "id": "urinary-system-add-005",
+    "lecture": "Urinary System",
+    "topic": "Filtration",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is glomerular filtration?",
+    "options": [
+      "Movement of water and small solutes from blood into the capsular space",
+      "Movement of urine from bladder to urethra",
+      "Return of glucose from tubule to blood",
+      "Movement of proteins into the collecting duct"
+    ],
+    "answer": 0,
+    "explanation": "Filtration is a passive, relatively nonselective process that pushes water and small solutes from glomerular blood into the capsule; large proteins and cells are normally retained.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 31
+    }
+  },
+  {
+    "id": "urinary-system-add-006",
+    "lecture": "Urinary System",
+    "topic": "GFR",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Why must glomerular filtration rate (GFR) be regulated?",
+    "options": [
+      "To maintain a suitable rate of filtrate formation and kidney function",
+      "To stop all filtration",
+      "To ensure proteins enter the filtrate",
+      "To control lung ventilation"
+    ],
+    "answer": 0,
+    "explanation": "The lecture emphasizes that a relatively constant GFR is needed for effective filtration and homeostasis.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 34
+    }
+  },
+  {
+    "id": "urinary-system-add-007",
+    "lecture": "Urinary System",
+    "topic": "Reabsorption",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is tubular reabsorption?",
+    "options": [
+      "Movement of useful substances from filtrate back into the blood",
+      "Movement of substances from blood into the tubule",
+      "Movement of urine into the bladder",
+      "Filtration of blood cells into the capsule"
+    ],
+    "answer": 0,
+    "explanation": "Reabsorption returns useful substances from the tubular filtrate to the peritubular capillaries.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 37
+    }
+  },
+  {
+    "id": "urinary-system-add-008",
+    "lecture": "Urinary System",
+    "topic": "Reabsorption",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which nephron segment reabsorbs the largest proportion of filtered water and many nutrients?",
+    "options": [
+      "Proximal convoluted tubule",
+      "Distal convoluted tubule",
+      "Collecting duct only",
+      "Ureter"
+    ],
+    "answer": 0,
+    "explanation": "The lecture notes that approximately 65% of filtered water and many nutrients are reabsorbed in the proximal convoluted tubule.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 41
+    }
+  },
+  {
+    "id": "urinary-system-add-009",
+    "lecture": "Urinary System",
+    "topic": "ADH",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the overall effect of antidiuretic hormone (ADH) on urine production?",
+    "options": [
+      "It increases water reabsorption and reduces urine volume",
+      "It prevents water reabsorption",
+      "It increases glucose filtration only",
+      "It causes the bladder to contract continuously"
+    ],
+    "answer": 0,
+    "explanation": "ADH increases water reabsorption in the kidney, producing a smaller volume of more concentrated urine.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 43
+    }
+  },
+  {
+    "id": "urinary-system-add-010",
+    "lecture": "Urinary System",
+    "topic": "Tubular secretion",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is tubular secretion?",
+    "options": [
+      "Movement of selected substances from blood into the tubular fluid",
+      "Movement of filtrate into glomerular capillaries",
+      "Movement of urine from bladder to ureter",
+      "Movement of water from alveoli into blood"
+    ],
+    "answer": 0,
+    "explanation": "Secretion transfers substances from peritubular blood into the nephron lumen, helping eliminate substances that were not filtered or require additional removal.",
+    "source": {
+      "file": "ANAT1009 - Urinary",
+      "page": 44
+    }
+  },
+  {
+    "id": "acid-base-balance-add-001",
+    "lecture": "Acid-Base Balance",
+    "topic": "pH basics",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "What does pH primarily measure?",
+    "options": [
+      "The concentration of hydrogen ions in a solution",
+      "The amount of oxygen in blood",
+      "The concentration of red blood cells",
+      "The amount of glucose in plasma"
+    ],
+    "answer": 0,
+    "explanation": "The lecture defines pH as a measure related to the amount of hydrogen ions (H+) in a solution.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 10
+    }
+  },
+  {
+    "id": "acid-base-balance-add-002",
+    "lecture": "Acid-Base Balance",
+    "topic": "Blood pH",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "What is the normal blood pH range given in the lecture?",
+    "options": [
+      "6.8–7.0",
+      "7.35–7.45",
+      "7.8–8.2",
+      "7.0–7.2"
+    ],
+    "answer": 1,
+    "explanation": "The lecture identifies 7.35–7.45 as the normal blood pH range.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 28
+    }
+  },
+  {
+    "id": "acid-base-balance-add-003",
+    "lecture": "Acid-Base Balance",
+    "topic": "Buffers",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the immediate role of buffer systems in acid-base balance?",
+    "options": [
+      "Prevent rapid, drastic changes in pH",
+      "Remove all carbon dioxide from the body",
+      "Replace the kidneys",
+      "Stop all metabolic acid production"
+    ],
+    "answer": 0,
+    "explanation": "Buffers act immediately by resisting rapid changes in pH when acids or bases are added.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 17
+    }
+  },
+  {
+    "id": "acid-base-balance-add-004",
+    "lecture": "Acid-Base Balance",
+    "topic": "Buffers",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which three buffer systems are identified in the lecture?",
+    "options": [
+      "Protein, phosphate and bicarbonate",
+      "Insulin, glucagon and cortisol",
+      "Sodium, potassium and calcium",
+      "Oxygen, nitrogen and carbon dioxide"
+    ],
+    "answer": 0,
+    "explanation": "The lecture identifies protein, phosphate and bicarbonate buffer systems.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 18
+    }
+  },
+  {
+    "id": "acid-base-balance-add-005",
+    "lecture": "Acid-Base Balance",
+    "topic": "Respiratory regulation",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "How can increased ventilation influence blood pH?",
+    "options": [
+      "It removes more CO2, tending to reduce H+ and raise pH",
+      "It retains CO2 and lowers pH",
+      "It directly adds bicarbonate to blood",
+      "It stops buffer systems from working"
+    ],
+    "answer": 0,
+    "explanation": "Increasing ventilation removes CO2. Because CO2 participates in the carbonic acid/bicarbonate system, reducing CO2 tends to reduce H+ and raise pH.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 24
+    }
+  },
+  {
+    "id": "acid-base-balance-add-006",
+    "lecture": "Acid-Base Balance",
+    "topic": "Acid-base disorders",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "A blood pH below 7.35 indicates:",
+    "options": [
+      "Alkalosis",
+      "Acidosis",
+      "Normal compensation",
+      "A neutral solution"
+    ],
+    "answer": 1,
+    "explanation": "A pH below the normal range of 7.35–7.45 indicates acidosis.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 29
+    }
+  },
+  {
+    "id": "acid-base-balance-add-007",
+    "lecture": "Acid-Base Balance",
+    "topic": "Respiratory imbalance",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "A primary increase in blood PCO2 tends to cause which imbalance?",
+    "options": [
+      "Respiratory acidosis",
+      "Respiratory alkalosis",
+      "Metabolic alkalosis",
+      "Metabolic acidosis"
+    ],
+    "answer": 0,
+    "explanation": "Elevated CO2 shifts the carbonic acid equilibrium toward more H+, lowering pH and causing respiratory acidosis.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 31
+    }
+  },
+  {
+    "id": "acid-base-balance-add-008",
+    "lecture": "Acid-Base Balance",
+    "topic": "Metabolic imbalance",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Loss of bicarbonate through severe diarrhea can contribute to:",
+    "options": [
+      "Metabolic acidosis",
+      "Respiratory alkalosis",
+      "Respiratory acidosis",
+      "Metabolic alkalosis"
+    ],
+    "answer": 0,
+    "explanation": "The lecture lists loss of bicarbonate ions due to diarrhea as a cause of metabolic acidosis.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 34
+    }
+  },
+  {
+    "id": "acid-base-balance-add-009",
+    "lecture": "Acid-Base Balance",
+    "topic": "Compensation",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which organs provide the slower renal component of acid-base compensation?",
+    "options": [
+      "Kidneys",
+      "Skin",
+      "Spleen",
+      "Pancreas"
+    ],
+    "answer": 0,
+    "explanation": "The kidneys provide renal compensation by altering hydrogen ion secretion and bicarbonate handling; this is slower than buffering and respiratory adjustments.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 42
+    }
+  },
+  {
+    "id": "acid-base-balance-add-010",
+    "lecture": "Acid-Base Balance",
+    "topic": "Clinical interpretation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has pH 7.25 and PCO2 62 mmHg. Which primary disorder is most consistent with these values?",
+    "options": [
+      "Respiratory acidosis",
+      "Respiratory alkalosis",
+      "Metabolic alkalosis",
+      "Normal acid-base status"
+    ],
+    "answer": 0,
+    "explanation": "The pH is low (acidosis) and PCO2 is elevated. The CO2 change explains the direction of the pH change, indicating respiratory acidosis. The lecture uses this type of blood-gas interpretation.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance",
+      "page": 3
+    }
+  },
+  {
+    "id": "digestive-system-add-001",
+    "lecture": "Digestive System",
+    "topic": "Macronutrients",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "What are the main breakdown products of carbohydrates listed in the lecture?",
+    "options": [
+      "Amino acids",
+      "Simple sugars (monosaccharides)",
+      "Fatty acids and glycerol",
+      "Nucleotides only"
+    ],
+    "answer": 1,
+    "explanation": "Carbohydrates are broken down into simple sugars, specifically monosaccharides, for absorption.",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 3
+    }
+  },
+  {
+    "id": "digestive-system-add-002",
+    "lecture": "Digestive System",
+    "topic": "Macronutrients",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Proteins are digested into which absorbable building blocks?",
+    "options": [
+      "Monosaccharides",
+      "Fatty acids",
+      "Amino acids",
+      "Glycerol only"
+    ],
+    "answer": 2,
+    "explanation": "Proteins are broken down into amino acids, which can be absorbed and used by the body.",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 5
+    }
+  },
+  {
+    "id": "digestive-system-add-003",
+    "lecture": "Digestive System",
+    "topic": "Digestive anatomy",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which structure is part of the alimentary canal?",
+    "options": [
+      "Liver",
+      "Pancreas",
+      "Esophagus",
+      "Gallbladder"
+    ],
+    "answer": 2,
+    "explanation": "The alimentary canal is the continuous tube from mouth to anus and includes the esophagus. The liver, pancreas and gallbladder are accessory organs.",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 8
+    }
+  },
+  {
+    "id": "digestive-system-add-004",
+    "lecture": "Digestive System",
+    "topic": "Digestive processes",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Which process is described as the voluntary act of putting food into the mouth?",
+    "options": [
+      "Absorption",
+      "Ingestion",
+      "Defecation",
+      "Secretion"
+    ],
+    "answer": 1,
+    "explanation": "Ingestion is the active, voluntary process of taking food into the mouth.",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 14
+    }
+  },
+  {
+    "id": "digestive-system-add-005",
+    "lecture": "Digestive System",
+    "topic": "Digestion",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Does absorption occur in the oral cavity according to the lecture?",
+    "options": [
+      "Yes, most nutrients are absorbed there",
+      "No, no absorption occurs in the oral cavity",
+      "Only proteins are absorbed there",
+      "Only fats are absorbed there"
+    ],
+    "answer": 1,
+    "explanation": "The oral cavity performs ingestion and mechanical and chemical digestion, but the lecture explicitly states that no absorption occurs there.",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 14
+    }
+  },
+  {
+    "id": "digestive-system-add-006",
+    "lecture": "Digestive System",
+    "topic": "GI tract wall",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which layer of the GI tract contains the epithelium and is involved in secretion and absorption?",
+    "options": [
+      "Mucosa",
+      "Serosa",
+      "Muscularis externa",
+      "Adventitia"
+    ],
+    "answer": 0,
+    "explanation": "The mucosa is the innermost layer and includes the epithelial lining, connective tissue and muscularis mucosae.",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 30
+    }
+  },
+  {
+    "id": "digestive-system-add-007",
+    "lecture": "Digestive System",
+    "topic": "Peristalsis",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is peristalsis?",
+    "options": [
+      "Involuntary smooth muscle contractions that propel contents through the GI tract",
+      "The chemical breakdown of fats by bile",
+      "Absorption of water by the colon",
+      "Voluntary chewing"
+    ],
+    "answer": 0,
+    "explanation": "Peristalsis is a wave-like pattern of involuntary smooth muscle contraction that propels material along the digestive tract.",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 25
+    }
+  },
+  {
+    "id": "digestive-system-add-008",
+    "lecture": "Digestive System",
+    "topic": "Small intestine",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the functional importance of villi and microvilli in the small intestine?",
+    "options": [
+      "They decrease surface area",
+      "They increase surface area for absorption",
+      "They prevent all digestion",
+      "They produce red blood cells"
+    ],
+    "answer": 1,
+    "explanation": "Villi and microvilli greatly increase the surface area available for nutrient absorption.",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 56
+    }
+  },
+  {
+    "id": "digestive-system-add-009",
+    "lecture": "Digestive System",
+    "topic": "Large intestine",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which is a major function of the large intestine emphasized in the lecture?",
+    "options": [
+      "Absorption of water and formation of feces",
+      "Most enzymatic digestion of proteins",
+      "Production of insulin",
+      "Gas exchange"
+    ],
+    "answer": 0,
+    "explanation": "The large intestine absorbs water and electrolytes and compacts indigestible material into feces.",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 74
+    }
+  },
+  {
+    "id": "digestive-system-add-010",
+    "lecture": "Digestive System",
+    "topic": "Accessory organs",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the major digestive role of bile?",
+    "options": [
+      "Emulsifying fats to aid their digestion",
+      "Breaking proteins into amino acids directly",
+      "Digesting starch into glucose",
+      "Activating red blood cells"
+    ],
+    "answer": 0,
+    "explanation": "Bile helps emulsify dietary fats, increasing the surface area available for digestive enzymes. It is produced by the liver and stored in the gallbladder.",
+    "source": {
+      "file": "ANAT1009 - Digestive",
+      "page": 97
+    }
+  },
+  {
+    "id": "reproductive-systems-add-001",
+    "lecture": "Reproductive Systems",
+    "topic": "Male reproductive anatomy",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "What is the main function of the scrotum in the male reproductive system?",
+    "options": [
+      "Support the testes and help regulate their temperature",
+      "Produce seminal fluid only",
+      "Store urine",
+      "Produce testosterone in the prostate"
+    ],
+    "answer": 0,
+    "explanation": "The scrotum supports the testes and helps maintain a temperature slightly below core body temperature, important for sperm production.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 51
+    }
+  },
+  {
+    "id": "reproductive-systems-add-002",
+    "lecture": "Reproductive Systems",
+    "topic": "Male reproductive anatomy",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which muscle elevates the testes in response to cold or arousal?",
+    "options": [
+      "Dartos",
+      "Cremaster",
+      "Detrusor",
+      "Myometrium"
+    ],
+    "answer": 1,
+    "explanation": "The cremaster muscle elevates the testes. The dartos muscle wrinkles the scrotal skin and helps reduce heat loss.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 52
+    }
+  },
+  {
+    "id": "reproductive-systems-add-003",
+    "lecture": "Reproductive Systems",
+    "topic": "Spermatogenesis",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Where does sperm production occur?",
+    "options": [
+      "Seminiferous tubules of the testes",
+      "Prostate gland",
+      "Seminal vesicles",
+      "Epididymal duct only"
+    ],
+    "answer": 0,
+    "explanation": "Sperm are produced in the seminiferous tubules within the testes and then mature as they pass through the epididymis.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 35
+    }
+  },
+  {
+    "id": "reproductive-systems-add-004",
+    "lecture": "Reproductive Systems",
+    "topic": "Male reproductive glands",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which accessory gland contributes a fructose-rich secretion that supports sperm?",
+    "options": [
+      "Seminal vesicles",
+      "Thyroid gland",
+      "Adrenal cortex",
+      "Bulbourethral gland only"
+    ],
+    "answer": 0,
+    "explanation": "The seminal vesicles contribute a substantial portion of semen and provide nutrients such as fructose to support sperm.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 48
+    }
+  },
+  {
+    "id": "reproductive-systems-add-005",
+    "lecture": "Reproductive Systems",
+    "topic": "Female reproductive anatomy",
+    "type": "single",
+    "difficulty": "Easy",
+    "prompt": "Where are ova produced?",
+    "options": [
+      "Uterus",
+      "Ovaries",
+      "Vagina",
+      "Uterine tubes"
+    ],
+    "answer": 1,
+    "explanation": "The ovaries are the female gonads and produce oocytes as well as reproductive hormones.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 61
+    }
+  },
+  {
+    "id": "reproductive-systems-add-006",
+    "lecture": "Reproductive Systems",
+    "topic": "Oogenesis",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What is the purpose of meiosis during oogenesis?",
+    "options": [
+      "To produce an egg with half the usual chromosome number",
+      "To double the chromosome number in every egg",
+      "To produce four identical mature ova",
+      "To prevent genetic variation"
+    ],
+    "answer": 0,
+    "explanation": "Meiosis reduces the chromosome number by half so that fertilization restores the diploid number. The lecture also describes polar bodies.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 66
+    }
+  },
+  {
+    "id": "reproductive-systems-add-007",
+    "lecture": "Reproductive Systems",
+    "topic": "Uterine anatomy",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which uterine layer is the muscular layer responsible for contractions?",
+    "options": [
+      "Endometrium",
+      "Myometrium",
+      "Perimetrium",
+      "Mesothelium"
+    ],
+    "answer": 1,
+    "explanation": "The myometrium is the smooth muscle layer of the uterine wall and produces uterine contractions.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 77
+    }
+  },
+  {
+    "id": "reproductive-systems-add-008",
+    "lecture": "Reproductive Systems",
+    "topic": "Uterine anatomy",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Where does implantation normally occur?",
+    "options": [
+      "Endometrium of the uterus",
+      "Myometrium",
+      "Ovary surface",
+      "Vaginal wall"
+    ],
+    "answer": 0,
+    "explanation": "The endometrium is the uterine lining and is the site of implantation.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 76
+    }
+  },
+  {
+    "id": "reproductive-systems-add-009",
+    "lecture": "Reproductive Systems",
+    "topic": "Reproductive hormones",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "Which hormone is associated with development and maintenance of the endometrium during the secretory phase?",
+    "options": [
+      "Progesterone",
+      "Insulin",
+      "Erythropoietin",
+      "ADH"
+    ],
+    "answer": 0,
+    "explanation": "Progesterone, produced primarily by the corpus luteum after ovulation, supports the secretory endometrium in preparation for possible implantation.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 89
+    }
+  },
+  {
+    "id": "reproductive-systems-add-010",
+    "lecture": "Reproductive Systems",
+    "topic": "Menstrual cycle",
+    "type": "single",
+    "difficulty": "Moderate",
+    "prompt": "What event marks ovulation?",
+    "options": [
+      "Release of an oocyte from the ovary",
+      "Shedding of the endometrium",
+      "Formation of the placenta",
+      "Implantation in the uterus"
+    ],
+    "answer": 0,
+    "explanation": "Ovulation is the release of an oocyte from the ovary. The lecture relates this event to hormonal changes, including a surge in LH.",
+    "source": {
+      "file": "ANAT1009 - Reproduction",
+      "page": 95
+    }
+  }
 ]

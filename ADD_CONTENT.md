@@ -17,6 +17,7 @@ Open `content/anat1009/questions.json` and add another object to the array. Keep
   "options": ["Option A", "Option B", "Option C", "Option D"],
   "answer": 1,
   "explanation": "Explain why the correct answer is correct.",
+  "optionExplanations": ["Why A is incorrect.", "Why B is correct.", "Why C is incorrect.", "Why D is incorrect."],
   "source": {"file": "ANAT1009 - Respiratory", "page": 12}
 }
 ```
@@ -24,6 +25,7 @@ Open `content/anat1009/questions.json` and add another object to the array. Keep
 - `type: "single"` means one correct option. `answer` is a zero-based option index (`0` = A, `1` = B, etc.).
 - `type: "multi"` means select all that apply. `answer` is an array of zero-based indexes, for example `[0, 2, 3]`.
 - `lecture` is the grouping label shown in the site. Reuse the same spelling to keep questions together.
+- `optionExplanations` is optional. When included, provide one rationale per answer choice in the same order as `options`. This enables detailed feedback explaining why each choice is right or wrong. Do not invent rationales that are not supported by the lecture.
 - `source` records the lecture PDF name and slide/page number so you can trace the question back to the supplied material.
 - Keep valid JSON: double quotes around keys and strings, commas between objects, and no trailing comma after the last object.
 
@@ -58,6 +60,11 @@ The course selector will show the new course automatically. The same exam engine
 - Make the stem unambiguous and avoid trick wording.
 - Ensure one best answer for single-answer questions.
 - Make every distractor plausible but clearly incorrect based on the lecture.
-- Write an explanation that teaches the concept, not just repeats the answer.
+- Write an explanation that teaches the concept, not just repeats the answer. This is displayed immediately after each submitted response.
+- When possible, add `optionExplanations` so learners understand why their selected distractor is incorrect and why the other choices do or do not fit.
 - Verify the source slide/page and answer key before publishing.
 - Mark uncertain, image-only or incomplete slide material for manual review rather than guessing.
+
+
+### Current ANAT1009 bank size
+The current bank has 210 questions across 14 lecture groups (15 per group: 5 original + 10 added). New items should use unique IDs, retain exact lecture labels, and include `source.file` and `source.page`. Keep the bank as valid JSON and test it in the browser after updates.

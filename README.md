@@ -6,7 +6,7 @@
 
 StudyDeck is a reusable, static, browser-based practice-exam platform. The application engine is intentionally separated from course content:
 
-- The **engine** provides navigation, course selection, practice exams, question browsing, flashcards, grading, answer review, and local progress tracking.
+- The **engine** provides navigation, course selection, practice exams with immediate per-question feedback, question browsing, flashcards, grading, answer review, and local progress tracking.
 - **Course metadata** determines which courses appear in the course selector.
 - **Question-bank JSON files** contain the actual learning content.
 
@@ -131,6 +131,7 @@ Each course's question file is a JSON array. Every question is an object with th
   ],
   "answer": 1,
   "explanation": "Explain why the correct option is supported by the source.",
+  "optionExplanations": ["Why option A is incorrect.", "Why option B is correct.", "Why option C is incorrect.", "Why option D is incorrect."],
   "source": {
     "file": "ANAT1009 - Respiratory System",
     "page": 12
@@ -150,7 +151,8 @@ Each course's question file is a JSON array. Every question is an object with th
 | `prompt` | string | Clear, self-contained question stem. |
 | `options` | string array | Answer choices. Use at least two; normally four for MCQ. |
 | `answer` | number or number array | Zero-based index/indices into `options`. |
-| `explanation` | string | Teaching explanation for the correct answer. |
+| `explanation` | string | Teaching explanation shown immediately after the learner submits an answer. |
+| `optionExplanations` | optional string array | One rationale per option, in the same order as `options`. Use this to explain why each distractor is incorrect and why each correct option is correct. If omitted, the app still shows the main explanation and a general clarification for an incorrect selection. |
 | `source` | object | Include source `file` and `page` where known. |
 
 ### Answer indexing
@@ -215,7 +217,7 @@ Before delivering changes:
 5. Check `type` is exactly `single` or `multi`.
 6. Check every question has a non-empty explanation and a source reference where the source provides one.
 7. Check course `questionFile` paths resolve to existing files.
-8. Run the site locally and test course selection, exam creation, single-answer grading, SATA grading, review explanations, flashcards, search/filtering, and progress display.
+8. Run the site locally and test course selection, exam creation, single-answer grading, SATA grading, immediate feedback after Submit answer, locked checked answers, end-of-session review, flashcards, search/filtering, and progress display.
 9. Check browser console/network errors and confirm all JSON files load successfully.
 10. Summarize the number of questions added, coverage by lecture, and any source material that could not be reliably interpreted.
 
@@ -285,7 +287,8 @@ The current starter version includes:
 - Randomized and lecture-filtered practice exams.
 - Question bank browsing/search.
 - Flashcards generated from the question bank.
-- Answer explanations and source references in exam review.
+- Immediate per-question answer feedback, correct-answer highlighting, explanations, and optional option-by-option rationales.
+- End-of-session score and answer review with source references.
 - Per-course progress saved in browser localStorage.
 
 The current version does **not** include:
@@ -305,3 +308,10 @@ These can be added, but they require explicit design and testing rather than sim
 When giving this project to another AI assistant, use the following instruction:
 
 > You are maintaining StudyDeck, a reusable static practice-exam website. First read `README.md` and `ADD_CONTENT.md`, then inspect the actual source files before making changes. Preserve the separation between the shared application engine and course-specific JSON content. Use the supplied course materials as the source of truth; do not invent source details, slide references, or unsupported facts. Keep existing question IDs stable. The current schema supports only `single` and `multi` questions, with zero-based answer indexes. Validate all JSON, IDs, answer indexes, course paths, and app behavior after editing. Update documentation whenever the schema or workflow changes. Report what changed, what was validated, and what still needs human review.
+
+
+## Question-bank expansion (December 2026)
+
+The ANAT1009 bank now contains 210 questions: the original 70 plus 140 additional source-linked questions (10 added to each of the 14 lecture groups). The expansion prioritizes concepts explicitly emphasized in the supplied lecture PDFs: learning objectives, recurring mechanisms, system functions, key anatomical structures, physiological processes, and selected clinical interpretation. Each added question includes a lecture source and PDF page/slide reference.
+
+The additional questions are primarily single-best-answer MCQs. They include recall, comprehension, and application items. Explanations are grounded in the lecture content; where a question uses a standard explanatory connection that is implicit in a slide, it is phrased conservatively. Review the source slide before treating any item as an authoritative exam key. The source references use PDF page order (the slide/page number in the exported PDF).
