@@ -1,0 +1,10 @@
+[
+  {
+    "id": "anat1009",
+    "name": "Anatomy & Physiology",
+    "code": "ANAT1009",
+    "description": "Lecture-based practice questions organized by anatomical system.",
+    "questionFile": "content/anat1009/questions.json",
+    "color": "blue"
+  }
+]

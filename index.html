@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A reusable, lecture-based Anatomy & Physiology practice exam platform.">
+  <title>StudyDeck — ANAT1009</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">S</div><div><strong>StudyDeck</strong><small>Course practice platform</small></div></div>
+      <div class="course-switcher"><label for="courseSelect">CURRENT COURSE</label><select id="courseSelect"></select></div>
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="dashboard"><span>▦</span> Overview</button>
+        <button class="nav-item" data-view="practice"><span>▤</span> Practice exams</button>
+        <button class="nav-item" data-view="flashcards"><span>▣</span> Flashcards</button>
+        <button class="nav-item" data-view="bank"><span>☷</span> Question bank</button>
+        <button class="nav-item" data-view="progress"><span>◷</span> My progress</button>
+      </nav>
+      <div class="sidebar-foot"><div class="status-dot"></div><span>Progress saved on this device</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button><div><div class="eyebrow" id="courseCode">ANAT1009</div><div class="top-title" id="courseTitle">Anatomy &amp; Physiology</div></div><div class="top-actions"><span class="local-pill">● Local study mode</span></div></header>
+      <section id="viewRoot" class="view-root"><div class="loading">Loading your course…</div></section>
+      <footer class="footer">StudyDeck <span>•</span> Lecture-aligned practice <span>•</span> Content is editable in JSON files</footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
