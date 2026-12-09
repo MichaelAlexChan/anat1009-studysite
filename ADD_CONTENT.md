@@ -1,7 +1,17 @@
-# Slide-aligned question additions
+# StudyDeck update notes
 
-Added 10 new Hard questions for each of the 14 ANAT1009 lecture categories (140 additions total), based on the supplied Fall 2026 student lecture slide PDFs.
+This update builds on the slide-aligned ANAT1009 question bank.
 
-Each new question is tagged `difficulty: Hard` and includes a `source.file` and `source.page` reference to the relevant slide deck. The original 210 questions and website structure were retained.
+## Question content
+- Preserved all 350 question prompts, answers, lecture categories and source references.
+- Standardized the three difficulty labels to Easy, Medium and Hard (the previous Moderate label is now Medium).
+- Added a rationale for every answer choice in all 350 questions (1,401 option rationales total). Rationales contrast each distractor with the correct concept and use the question's core explanation.
 
-Note: the slide page references are PDF page numbers (1-indexed), not printed textbook page numbers.
+## Application changes
+- Added difficulty filters to exam setup and the question bank.
+- Added a navigator state: green = checked correct, red = checked incorrect, grey = unanswered, flag marker = saved for review.
+- Added persistent question flags and quick retry sessions for incorrect and flagged questions.
+- Expanded progress analytics with accuracy by difficulty, lecture-level performance, recent completed sessions and best score.
+- Added JSON progress export/import so local progress can be backed up and restored.
+
+Progress remains local to the browser unless the learner exports and imports a backup.

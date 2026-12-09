@@ -3,3 +3,15 @@
 @media(max-width:950px){.sidebar{width:220px}.view-root{padding:28px 24px}.topbar{padding:0 24px}.stats{grid-template-columns:repeat(2,1fr)}.lecture-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:700px){.sidebar{position:fixed;z-index:10;left:-260px;top:0;bottom:0;transition:.2s;box-shadow:var(--shadow)}.sidebar.open{left:0}.mobile-menu{display:block}.topbar{height:66px;padding:0 15px}.top-title{font-size:14px}.local-pill{display:none}.view-root{padding:23px 15px}.footer{padding:13px 15px}.page-head{align-items:flex-start;flex-direction:column}.stats{gap:9px}.stat-card{padding:13px}.stat-value{font-size:22px}.dashboard-grid,.exam-layout{grid-template-columns:1fr}.lecture-grid{grid-template-columns:1fr}.exam-sidebar{order:-1}.quick-actions{grid-template-columns:1fr 1fr}.q-prompt{font-size:16px}}
 /* Immediate answer feedback */
 .answer-actions{display:flex;gap:9px;flex-wrap:wrap;justify-content:flex-end}.option.correct-option{border-color:#72c6a0;background:#eff9f4}.option.incorrect-option{border-color:#e3a0a5;background:#fff3f3}.option-mark{margin-left:auto;white-space:nowrap;font-size:10px;color:var(--green)}.incorrect-option .option-mark{color:var(--red)}.feedback-title{font:800 13px Manrope;margin-bottom:8px}.feedback p{margin:7px 0}.option-rationales{border-top:1px solid currentColor;border-top-color:#d9e7df;margin-top:12px;padding-top:9px}.q-jump.checked{background:#eff9f4;border-color:#b8e2cd;color:#24734f}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+/* StudyDeck v5: answer-state navigator, review flags, and analytics polish */
+.q-jump{position:relative;min-height:34px;font-weight:700;transition:background .15s,border-color .15s,color .15s}
+.q-jump.checked{background:#eaf7f0;border-color:#91d0ad;color:#176b4b}
+.q-jump.wrong{background:#fff0f0;border-color:#e5a0a5;color:#a8323e}
+.q-jump.flagged:after{content:'⚑';position:absolute;right:2px;top:0;font-size:8px;color:#9b6a12}
+.q-jump.current{outline:2px solid var(--blue);outline-offset:1px}
+.filter-summary{font-size:11px;color:var(--muted);margin-top:-6px}
+.option-rationales{font-size:11px;line-height:1.65}
+.option-rationales p{margin:8px 0}
+.review-item .option-rationales{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);color:#596579}
+.feedback .option-rationales{color:inherit}
+@media(max-width:700px){.page-head .answer-actions{width:100%;justify-content:flex-start;flex-wrap:wrap}.exam-controls{align-items:flex-start;flex-direction:column}.exam-controls .answer-actions{width:100%;justify-content:flex-start}.question-nav{grid-template-columns:repeat(6,1fr)}}
