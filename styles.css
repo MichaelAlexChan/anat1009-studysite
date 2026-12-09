@@ -15,3 +15,6 @@
 .review-item .option-rationales{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);color:#596579}
 .feedback .option-rationales{color:inherit}
 @media(max-width:700px){.page-head .answer-actions{width:100%;justify-content:flex-start;flex-wrap:wrap}.exam-controls{align-items:flex-start;flex-direction:column}.exam-controls .answer-actions{width:100%;justify-content:flex-start}.question-nav{grid-template-columns:repeat(6,1fr)}}
+/* v6: make the expanded concept-learning rationales easier to scan */
+.option-rationales p{white-space:normal;line-height:1.75}
+.option-rationales p br+br{display:block;content:"";margin-top:4px}

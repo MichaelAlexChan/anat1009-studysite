@@ -1,30 +1,17 @@
-# StudyDeck — ANAT1009
+# StudyDeck ANAT1009 — v6 Concept-Learning Explanations
 
-StudyDeck is a browser-based ANAT1009 practice platform with a slide-aligned 350-question bank.
+This version builds on v5 Smart Practice and keeps the existing 350-question bank, difficulty filters, colour-coded navigator, analytics, progress backup/import, and question sources.
 
-## Question bank
-- 350 questions across 14 lecture categories.
-- 62 Easy, 147 Medium and 141 Hard questions.
-- 140 slide-aligned Hard questions added to the original 210-question bank.
-- Every question includes an option-by-option rationale for each answer choice.
-- New hard questions retain their lecture PDF filename and page reference.
+## New in v6
 
-## Study features
-- Build practice sessions by lecture, difficulty and question count.
-- Immediate marking and detailed option-by-option feedback.
-- Question navigator: green for correct, red for incorrect, grey for unanswered; flagged questions show a flag.
-- Flag questions for later review and retry incorrect or flagged questions.
-- Analytics for overall accuracy, accuracy by difficulty, lecture-level performance and recent sessions.
-- Export and import local progress backups.
+- Every incorrect answer choice now has a **What it means** section followed by **Why it is not correct here**.
+- Common anatomy and physiology distractors have concise definitions (for example gas exchange, hemostasis, fibrinolysis, filtration, endocrine hormones, muscle structures, nervous-system terms, and respiratory structures).
+- When an answer choice is a longer claim rather than a named term, the feedback translates the claim into plain language and explains that it is a different process from the one asked about.
+- Correct answer choices continue to receive a reinforcement explanation.
+- The same expanded feedback appears during practice and in the completed-exam review.
 
-## Run
-Serve this folder with a static HTTP server or publish it with GitHub Pages. For example:
+Definitions use standard anatomy and physiology knowledge where a slide does not explicitly define the distractor. The lecture explanation and source reference remain visible so students can connect the correction to course material.
 
-```bash
-python -m http.server 8000
-```
+## Publish
 
-Then open `http://localhost:8000`.
-
-## Progress storage
-Progress is saved in the browser's local storage on the current device/browser. Export a backup before clearing browser data or moving to another device. Progress is not automatically synced between devices or GitHub accounts.
+Extract the ZIP and replace the existing repository files with the contents, keeping the folder structure. Commit the update to the branch and folder configured in GitHub Pages (for this project, `main` and the repository root).

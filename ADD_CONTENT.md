@@ -1,17 +1,12 @@
-# StudyDeck update notes
+# v6 update notes
 
-This update builds on the slide-aligned ANAT1009 question bank.
+## Learning-focused wrong-answer feedback
 
-## Question content
-- Preserved all 350 question prompts, answers, lecture categories and source references.
-- Standardized the three difficulty labels to Easy, Medium and Hard (the previous Moderate label is now Medium).
-- Added a rationale for every answer choice in all 350 questions (1,401 option rationales total). Rationales contrast each distractor with the correct concept and use the question's core explanation.
+The feedback now teaches the distractor as well as identifying why it does not answer the question. For each incorrect option it displays:
 
-## Application changes
-- Added difficulty filters to exam setup and the question bank.
-- Added a navigator state: green = checked correct, red = checked incorrect, grey = unanswered, flag marker = saved for review.
-- Added persistent question flags and quick retry sessions for incorrect and flagged questions.
-- Expanded progress analytics with accuracy by difficulty, lecture-level performance, recent completed sessions and best score.
-- Added JSON progress export/import so local progress can be backed up and restored.
+1. **What it means** — a short plain-language definition or interpretation of the structure, process, or claim.
+2. **Why it is not correct here** — relates the distractor back to the question, identifies the correct answer, and reinforces the key distinction from the lecture explanation.
 
-Progress remains local to the browser unless the learner exports and imports a backup.
+A glossary covers common course concepts. Longer statement-style distractors are translated into plain language rather than being presented as if they were established scientific terms. Standard A&P knowledge is used for definitions when the lecture slide does not provide one.
+
+The update preserves the v5 question bank and application features.
