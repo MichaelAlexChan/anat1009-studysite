@@ -1,12 +1,11 @@
-# v6 update notes
+# StudyDeck ANAT1009 — Update v7
 
-## Learning-focused wrong-answer feedback
+## Simplified answer feedback
 
-The feedback now teaches the distractor as well as identifying why it does not answer the question. For each incorrect option it displays:
+The answer feedback and end-of-practice review have been streamlined:
+- Show the correct answer.
+- Show the core concept explanation.
+- Do not show explanations for individual incorrect answer choices.
+- Keep lecture source references in the review.
 
-1. **What it means** — a short plain-language definition or interpretation of the structure, process, or claim.
-2. **Why it is not correct here** — relates the distractor back to the question, identifies the correct answer, and reinforces the key distinction from the lecture explanation.
-
-A glossary covers common course concepts. Longer statement-style distractors are translated into plain language rather than being presented as if they were established scientific terms. Standard A&P knowledge is used for definitions when the lecture slide does not provide one.
-
-The update preserves the v5 question bank and application features.
+All question content and the existing practice features are retained.

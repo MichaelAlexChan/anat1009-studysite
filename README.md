@@ -1,17 +1,16 @@
-# StudyDeck ANAT1009 — v6 Concept-Learning Explanations
+# StudyDeck ANAT1009 — v7
 
-This version builds on v5 Smart Practice and keeps the existing 350-question bank, difficulty filters, colour-coded navigator, analytics, progress backup/import, and question sources.
+A browser-based ANAT1009 practice site.
 
-## New in v6
+## v7 update
+Answer feedback is intentionally concise. After submitting an answer, the learner sees only:
+1. The correct answer.
+2. The core concept explanation.
 
-- Every incorrect answer choice now has a **What it means** section followed by **Why it is not correct here**.
-- Common anatomy and physiology distractors have concise definitions (for example gas exchange, hemostasis, fibrinolysis, filtration, endocrine hormones, muscle structures, nervous-system terms, and respiratory structures).
-- When an answer choice is a longer claim rather than a named term, the feedback translates the claim into plain language and explains that it is a different process from the one asked about.
-- Correct answer choices continue to receive a reinforcement explanation.
-- The same expanded feedback appears during practice and in the completed-exam review.
+The review at the end of a practice session follows the same format. Individual distractor explanations have been removed from the displayed feedback. Question content, difficulty filters, question navigation, progress tracking, analytics, and backup tools are retained from v6.
 
-Definitions use standard anatomy and physiology knowledge where a slide does not explicitly define the distractor. The lecture explanation and source reference remain visible so students can connect the correction to course material.
+## Run locally
+Open `index.html` in a modern browser. For local hosting, serve this folder with any static web server.
 
-## Publish
-
-Extract the ZIP and replace the existing repository files with the contents, keeping the folder structure. Commit the update to the branch and folder configured in GitHub Pages (for this project, `main` and the repository root).
+## Publish with GitHub Pages
+Upload/commit the extracted contents to the repository's publishing branch and folder (typically `main` and `/ (root)`). Keep the folder structure intact, especially `content/courses.json` and `content/anat1009/questions.json`.
