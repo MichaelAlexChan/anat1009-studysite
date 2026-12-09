@@ -4204,5 +4204,3639 @@
       "file": "ANAT1009 - Reproduction",
       "page": 95
     }
+  },
+  {
+    "id": "introduction-slide-hard-001",
+    "lecture": "Introduction",
+    "topic": "Homeostasis",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A rise in body temperature triggers sweating, which helps lower temperature. Why is this a negative-feedback response?",
+    "options": [
+      "The response amplifies the original temperature rise",
+      "The response opposes the initial change and moves the variable toward its normal range",
+      "The response permanently fixes temperature at one value",
+      "The response occurs only before a deviation is detected"
+    ],
+    "answer": 1,
+    "explanation": "Negative feedback counteracts the initial deviation. Sweating promotes heat loss, reducing the rise in temperature.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Introduction -F26-Lecture-student",
+      "page": 34
+    }
+  },
+  {
+    "id": "introduction-slide-hard-002",
+    "lecture": "Introduction",
+    "topic": "Homeostasis",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A homeostatic response has restored a variable toward its normal range. What should happen to the corrective mechanism?",
+    "options": [
+      "It should continue increasing without limit",
+      "It should reverse direction and cause an opposite disorder",
+      "Its activity should diminish as the deviation is corrected",
+      "It should become independent of the regulated variable"
+    ],
+    "answer": 2,
+    "explanation": "Negative-feedback activity is reduced or switched off as the regulated condition returns toward its normal range.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Introduction -F26-Lecture-student",
+      "page": 34
+    }
+  },
+  {
+    "id": "introduction-slide-hard-003",
+    "lecture": "Introduction",
+    "topic": "Homeostasis",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A student classifies the kidney as an organ because it contains several tissue types working together. Which reasoning best supports this classification?",
+    "options": [
+      "An organ is any single specialized cell",
+      "An organ consists of multiple tissue types coordinated for a specific function",
+      "An organ is a group of organs with a shared function",
+      "An organ is the same organizational level as a tissue"
+    ],
+    "answer": 1,
+    "explanation": "An organ contains two or more tissue types that work together to perform particular functions.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Introduction -F26-Lecture-student",
+      "page": 28
+    }
+  },
+  {
+    "id": "introduction-slide-hard-004",
+    "lecture": "Introduction",
+    "topic": "Homeostasis",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A sample contains fluid surrounding cells but outside their membranes. Which compartment is being sampled?",
+    "options": [
+      "Intracellular fluid",
+      "Interstitial fluid",
+      "Nuclear fluid",
+      "Cytosol"
+    ],
+    "answer": 1,
+    "explanation": "Interstitial fluid is extracellular fluid located between and around tissue cells; intracellular fluid is inside cells.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Introduction -F26-Lecture-student",
+      "page": 42
+    }
+  },
+  {
+    "id": "introduction-slide-hard-005",
+    "lecture": "Introduction",
+    "topic": "Homeostasis",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A scan shows a section that separates the body into unequal left and right portions. Which plane was most likely used?",
+    "options": [
+      "Transverse",
+      "Frontal",
+      "Sagittal",
+      "Horizontal"
+    ],
+    "answer": 2,
+    "explanation": "A sagittal plane divides the body into left and right portions; it need not divide them equally.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Introduction -F26-Lecture-student",
+      "page": 67
+    }
+  },
+  {
+    "id": "introduction-slide-hard-006",
+    "lecture": "Introduction",
+    "topic": "Homeostasis",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A structure is located closer to the trunk than another structure on the same limb. Which directional term expresses this relationship?",
+    "options": [
+      "Distal",
+      "Proximal",
+      "Inferior",
+      "Superficial"
+    ],
+    "answer": 1,
+    "explanation": "Proximal means nearer to the point of attachment or the trunk; distal means farther away.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Introduction -F26-Lecture-student",
+      "page": 57
+    }
+  },
+  {
+    "id": "introduction-slide-hard-007",
+    "lecture": "Introduction",
+    "topic": "Homeostasis",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A clinician describes the sternum as anterior to the heart. Which interpretation is correct?",
+    "options": [
+      "The sternum is closer to the feet",
+      "The sternum is toward the front relative to the heart",
+      "The sternum is farther from the body surface",
+      "The sternum is on the same side as the heart"
+    ],
+    "answer": 1,
+    "explanation": "Anterior means toward the front of the body, using standard anatomical position.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Introduction -F26-Lecture-student",
+      "page": 51
+    }
+  },
+  {
+    "id": "introduction-slide-hard-008",
+    "lecture": "Introduction",
+    "topic": "Homeostasis",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A horizontal image slice divides the thorax into upper and lower portions. Which plane describes the slice?",
+    "options": [
+      "Frontal",
+      "Sagittal",
+      "Transverse",
+      "Midsagittal"
+    ],
+    "answer": 2,
+    "explanation": "The transverse plane separates superior and inferior portions.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Introduction -F26-Lecture-student",
+      "page": 67
+    }
+  },
+  {
+    "id": "introduction-slide-hard-009",
+    "lecture": "Introduction",
+    "topic": "Homeostasis",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A structure is found within the dorsal body cavity but outside the cranial cavity. Which location is consistent with this description?",
+    "options": [
+      "Vertebral (spinal) cavity",
+      "Pleural cavity",
+      "Pericardial cavity",
+      "Abdominal cavity"
+    ],
+    "answer": 0,
+    "explanation": "The dorsal cavity includes the cranial cavity and vertebral cavity; the latter contains the spinal cord.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Introduction -F26-Lecture-student",
+      "page": 73
+    }
+  },
+  {
+    "id": "introduction-slide-hard-010",
+    "lecture": "Introduction",
+    "topic": "Homeostasis",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Which sequence correctly traces increasing biological organization from a protein molecule to the whole person?",
+    "options": [
+      "Molecule → tissue → cell → organ → organism",
+      "Molecule → cell → tissue → organ → organ system → organism",
+      "Cell → molecule → organ → tissue → organism",
+      "Molecule → organ → tissue → organ system → organism"
+    ],
+    "answer": 1,
+    "explanation": "The hierarchy proceeds from molecules to cells, tissues, organs, organ systems and the organism.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Introduction -F26-Lecture-student",
+      "page": 42
+    }
+  },
+  {
+    "id": "cells-tissues-slide-hard-001",
+    "lecture": "Cells & Tissues",
+    "topic": "Cell and tissue integration",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Two cells contain the same DNA, but one produces a protein that the other does not. Which explanation best matches the lecture?",
+    "options": [
+      "The cells must have different chromosome numbers",
+      "Different cells use different subsets of genes",
+      "Only the cell producing the protein contains genes",
+      "DNA changes into protein in only one cell type"
+    ],
+    "answer": 1,
+    "explanation": "Cells can have the same genetic information yet express different genes, producing different proteins and specialized functions.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues-F26-Lecture-student",
+      "page": 14
+    }
+  },
+  {
+    "id": "cells-tissues-slide-hard-002",
+    "lecture": "Cells & Tissues",
+    "topic": "Cell and tissue integration",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A tissue looks multilayered because nuclei lie at different heights, but every cell reaches the basement membrane. Which classification is most accurate?",
+    "options": [
+      "Stratified squamous",
+      "Simple columnar",
+      "Pseudostratified epithelium",
+      "Transitional epithelium"
+    ],
+    "answer": 2,
+    "explanation": "Pseudostratified epithelium appears layered, but all cells contact the basement membrane.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues-F26-Lecture-student",
+      "page": 26
+    }
+  },
+  {
+    "id": "cells-tissues-slide-hard-003",
+    "lecture": "Cells & Tissues",
+    "topic": "Cell and tissue integration",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A tissue has widely spaced cells embedded in abundant extracellular material. Which tissue type is most consistent with this observation?",
+    "options": [
+      "Epithelial",
+      "Connective",
+      "Muscle",
+      "Nervous"
+    ],
+    "answer": 1,
+    "explanation": "Connective tissue is characterized by cells embedded in an extracellular matrix, unlike tightly packed epithelial cells.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues-F26-Lecture-student",
+      "page": 42
+    }
+  },
+  {
+    "id": "cells-tissues-slide-hard-004",
+    "lecture": "Cells & Tissues",
+    "topic": "Cell and tissue integration",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A lining is exposed to a passage that opens to the external environment and releases mucus. Which membrane type is expected?",
+    "options": [
+      "Serous",
+      "Mucous",
+      "Cutaneous only",
+      "Synovial"
+    ],
+    "answer": 1,
+    "explanation": "Mucous membranes line passages that communicate with the exterior and secrete mucus.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues-F26-Lecture-student",
+      "page": 62
+    }
+  },
+  {
+    "id": "cells-tissues-slide-hard-005",
+    "lecture": "Cells & Tissues",
+    "topic": "Cell and tissue integration",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A membrane has parietal and visceral layers associated with a closed ventral cavity. Which type is it?",
+    "options": [
+      "Mucous",
+      "Serous",
+      "Epidermal",
+      "Basement"
+    ],
+    "answer": 1,
+    "explanation": "Serous membranes line closed ventral body cavities and cover organs with parietal and visceral layers.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues-F26-Lecture-student",
+      "page": 59
+    }
+  },
+  {
+    "id": "cells-tissues-slide-hard-006",
+    "lecture": "Cells & Tissues",
+    "topic": "Cell and tissue integration",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "An epithelial sheet is injured and its cells have limited direct access to blood vessels. Which tissue feature explains this?",
+    "options": [
+      "Epithelial tissue is avascular",
+      "Epithelial tissue has no basement membrane",
+      "Epithelial tissue contains no living cells",
+      "Epithelial tissue is composed only of extracellular matrix"
+    ],
+    "answer": 0,
+    "explanation": "Epithelial tissue is not vascularized; nutrients reach it by diffusion from underlying tissues.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues-F26-Lecture-student",
+      "page": 19
+    }
+  },
+  {
+    "id": "cells-tissues-slide-hard-007",
+    "lecture": "Cells & Tissues",
+    "topic": "Cell and tissue integration",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A biopsy identifies the outermost layer of skin. Which tissue layer is being examined?",
+    "options": [
+      "Dermis",
+      "Hypodermis",
+      "Epidermis",
+      "Reticular layer"
+    ],
+    "answer": 2,
+    "explanation": "The epidermis is the superficial epithelial layer; the dermis lies beneath it.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues-F26-Lecture-student",
+      "page": 70
+    }
+  },
+  {
+    "id": "cells-tissues-slide-hard-008",
+    "lecture": "Cells & Tissues",
+    "topic": "Cell and tissue integration",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A gland releases an oily product onto the skin rather than sweat. Which gland is responsible?",
+    "options": [
+      "Sudoriferous",
+      "Sebaceous",
+      "Endocrine",
+      "Goblet"
+    ],
+    "answer": 1,
+    "explanation": "Sebaceous glands secrete sebum; sudoriferous glands produce sweat.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues-F26-Lecture-student",
+      "page": 89
+    }
+  },
+  {
+    "id": "cells-tissues-slide-hard-009",
+    "lecture": "Cells & Tissues",
+    "topic": "Cell and tissue integration",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A stem cell gives rise to a specialized cell with a defined role. What process has occurred?",
+    "options": [
+      "Osmosis",
+      "Differentiation",
+      "Filtration",
+      "Resorption"
+    ],
+    "answer": 1,
+    "explanation": "Differentiation is the process by which a less specialized stem cell matures into a specific cell type.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues-F26-Lecture-student",
+      "page": 15
+    }
+  },
+  {
+    "id": "cells-tissues-slide-hard-010",
+    "lecture": "Cells & Tissues",
+    "topic": "Cell and tissue integration",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Which observation most strongly distinguishes epithelium from connective tissue in a histology slide?",
+    "options": [
+      "Epithelial cells are tightly packed with little extracellular matrix",
+      "Epithelial cells are always separated by abundant matrix",
+      "Connective tissue has no extracellular matrix",
+      "Both tissues are necessarily avascular"
+    ],
+    "answer": 0,
+    "explanation": "Closely packed cells and little extracellular matrix are characteristic of epithelium; connective tissue has cells embedded in matrix.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cells and Tissues-F26-Lecture-student",
+      "page": 42
+    }
+  },
+  {
+    "id": "skeletal-system-slide-hard-001",
+    "lecture": "Skeletal System",
+    "topic": "Bone structure and remodeling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A bone-remodelling sample shows cells releasing enzymes that dissolve matrix. Which process and cell are being observed?",
+    "options": [
+      "Osteoid synthesis by osteoblasts",
+      "Bone resorption by osteoclasts",
+      "Matrix maintenance by osteocytes",
+      "Calcification by chondrocytes"
+    ],
+    "answer": 1,
+    "explanation": "Osteoclasts resorb bone by breaking down the matrix; osteoblasts build new bone.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Skeletal -F26-Lecture-student",
+      "page": 16
+    }
+  },
+  {
+    "id": "skeletal-system-slide-hard-002",
+    "lecture": "Skeletal System",
+    "topic": "Bone structure and remodeling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A cell secretes osteoid and later becomes enclosed within the matrix it produced. Which sequence describes its development?",
+    "options": [
+      "Osteoclast → osteocyte",
+      "Osteoblast → osteocyte",
+      "Osteocyte → osteoclast",
+      "Osteocyte → osteoblast"
+    ],
+    "answer": 1,
+    "explanation": "Osteoblasts produce osteoid; when surrounded by the matrix, they mature into osteocytes.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Skeletal -F26-Lecture-student",
+      "page": 13
+    }
+  },
+  {
+    "id": "skeletal-system-slide-hard-003",
+    "lecture": "Skeletal System",
+    "topic": "Bone structure and remodeling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A histological section shows organized osteons. Which bone type is being examined?",
+    "options": [
+      "Spongy bone",
+      "Compact bone",
+      "Cartilage",
+      "Yellow marrow"
+    ],
+    "answer": 1,
+    "explanation": "Compact bone is organized into osteons, whereas spongy bone consists of trabeculae.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Skeletal -F26-Lecture-student",
+      "page": 26
+    }
+  },
+  {
+    "id": "skeletal-system-slide-hard-004",
+    "lecture": "Skeletal System",
+    "topic": "Bone structure and remodeling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A bone section contains a lattice of thin plates rather than osteons. Which structure is most likely present?",
+    "options": [
+      "Trabeculae",
+      "Diaphysis",
+      "Articular cartilage",
+      "Periosteal tendon"
+    ],
+    "answer": 0,
+    "explanation": "Spongy bone is formed by a latticework of trabeculae and does not contain osteons.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Skeletal -F26-Lecture-student",
+      "page": 26
+    }
+  },
+  {
+    "id": "skeletal-system-slide-hard-005",
+    "lecture": "Skeletal System",
+    "topic": "Bone structure and remodeling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A long bone has damage to the smooth covering at the joint surface. Which structure has most directly lost its friction-reducing role?",
+    "options": [
+      "Diaphysis",
+      "Articular cartilage",
+      "Medullary cavity",
+      "Trabeculae"
+    ],
+    "answer": 1,
+    "explanation": "Articular cartilage covers the epiphyses at joint surfaces and provides a smooth, low-friction surface.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Skeletal -F26-Lecture-student",
+      "page": 9
+    }
+  },
+  {
+    "id": "skeletal-system-slide-hard-006",
+    "lecture": "Skeletal System",
+    "topic": "Bone structure and remodeling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has impaired production of blood cells in bone marrow. Which skeletal function is affected?",
+    "options": [
+      "Mineral storage",
+      "Protection",
+      "Hematopoiesis",
+      "Movement"
+    ],
+    "answer": 2,
+    "explanation": "Hematopoiesis is blood cell formation, a function associated with bone marrow.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Skeletal -F26-Lecture-student",
+      "page": 5
+    }
+  },
+  {
+    "id": "skeletal-system-slide-hard-007",
+    "lecture": "Skeletal System",
+    "topic": "Bone structure and remodeling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A fracture occurs in the shaft of a long bone. Which anatomical region is injured?",
+    "options": [
+      "Epiphysis",
+      "Diaphysis",
+      "Articular surface",
+      "Metaphyseal plate only"
+    ],
+    "answer": 1,
+    "explanation": "The diaphysis is the shaft of a long bone; the epiphyses are its ends.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Skeletal -F26-Lecture-student",
+      "page": 9
+    }
+  },
+  {
+    "id": "skeletal-system-slide-hard-008",
+    "lecture": "Skeletal System",
+    "topic": "Bone structure and remodeling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A structure protects the brain and belongs to the axial rather than appendicular skeleton. Which structure is it?",
+    "options": [
+      "Humerus",
+      "Pelvic girdle",
+      "Skull",
+      "Femur"
+    ],
+    "answer": 2,
+    "explanation": "The axial skeleton includes the skull, vertebral column and thoracic cage.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Skeletal -F26-Lecture-student",
+      "page": 39
+    }
+  },
+  {
+    "id": "skeletal-system-slide-hard-009",
+    "lecture": "Skeletal System",
+    "topic": "Bone structure and remodeling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A person has reduced bone mineral storage. Which substances named as stored by bone are most directly relevant?",
+    "options": [
+      "Sodium and glucose only",
+      "Calcium and phosphate minerals",
+      "Oxygen and carbon dioxide",
+      "Amino acids and vitamins only"
+    ],
+    "answer": 1,
+    "explanation": "Bone stores minerals, particularly calcium and phosphate, in its matrix.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Skeletal -F26-Lecture-student",
+      "page": 5
+    }
+  },
+  {
+    "id": "skeletal-system-slide-hard-010",
+    "lecture": "Skeletal System",
+    "topic": "Bone structure and remodeling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A remodelling site requires removal of old matrix followed by deposition of new matrix. Which pairing correctly matches the two roles?",
+    "options": [
+      "Osteoblast removes; osteoclast deposits",
+      "Osteoclast removes; osteoblast deposits",
+      "Osteocyte removes; osteoblast resorbs",
+      "Osteoblast and osteocyte both resorb"
+    ],
+    "answer": 1,
+    "explanation": "Osteoclasts resorb bone; osteoblasts synthesize osteoid and support new bone formation.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Skeletal -F26-Lecture-student",
+      "page": 13
+    }
+  },
+  {
+    "id": "muscular-system-slide-hard-001",
+    "lecture": "Muscular System",
+    "topic": "Muscle organization and contraction",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A connective-tissue layer surrounds one skeletal muscle fibre, while another surrounds a bundle of fibres. Which pairing is correct?",
+    "options": [
+      "Perimysium around fibre; endomysium around fascicle",
+      "Endomysium around fibre; perimysium around fascicle",
+      "Epimysium around fibre; endomysium around fascicle",
+      "Periosteum around fibre; epimysium around fascicle"
+    ],
+    "answer": 1,
+    "explanation": "Endomysium surrounds an individual muscle fibre; perimysium surrounds a fascicle.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Muscle -F26- lecture- STUDENT",
+      "page": 18
+    }
+  },
+  {
+    "id": "muscular-system-slide-hard-002",
+    "lecture": "Muscular System",
+    "topic": "Muscle organization and contraction",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A whole skeletal muscle is being dissected. Which connective-tissue sheath surrounds the entire muscle?",
+    "options": [
+      "Endomysium",
+      "Perimysium",
+      "Epimysium",
+      "Sarcolemma"
+    ],
+    "answer": 2,
+    "explanation": "Epimysium surrounds the whole muscle; perimysium surrounds fascicles and endomysium surrounds fibres.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Muscle -F26- lecture- STUDENT",
+      "page": 21
+    }
+  },
+  {
+    "id": "muscular-system-slide-hard-003",
+    "lecture": "Muscular System",
+    "topic": "Muscle organization and contraction",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A muscle cell can no longer form effective cross-bridges because the interaction between its contractile proteins is disrupted. Which proteins are directly involved?",
+    "options": [
+      "Actin and myosin",
+      "Collagen and elastin",
+      "Keratin and tubulin",
+      "Insulin and glucagon"
+    ],
+    "answer": 0,
+    "explanation": "Actin and myosin are the principal contractile proteins whose interaction produces force.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Muscle -F26- lecture- STUDENT",
+      "page": 38
+    }
+  },
+  {
+    "id": "muscular-system-slide-hard-004",
+    "lecture": "Muscular System",
+    "topic": "Muscle organization and contraction",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A stimulus reaches a motor neuron terminal, but the muscle fibre does not receive the chemical signal. Which site is most directly implicated?",
+    "options": [
+      "Neuromuscular junction",
+      "Tendon insertion",
+      "Perimysium",
+      "Bone marrow"
+    ],
+    "answer": 0,
+    "explanation": "The neuromuscular junction is the communication site between a motor neuron and skeletal muscle fibre.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Muscle -F26- lecture- STUDENT",
+      "page": 44
+    }
+  },
+  {
+    "id": "muscular-system-slide-hard-005",
+    "lecture": "Muscular System",
+    "topic": "Muscle organization and contraction",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A muscle is stimulated more frequently and individual twitches begin to overlap, increasing force. Which principle best explains the increase?",
+    "options": [
+      "Temporal summation",
+      "Complete relaxation",
+      "Bone resorption",
+      "Diffusion equilibrium"
+    ],
+    "answer": 0,
+    "explanation": "When stimuli arrive before full relaxation, twitch responses can summate and increase tension.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Muscle -F26- lecture- STUDENT",
+      "page": 65
+    }
+  },
+  {
+    "id": "muscular-system-slide-hard-006",
+    "lecture": "Muscular System",
+    "topic": "Muscle organization and contraction",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A muscle fibre receives a stimulus but produces no action potential because the membrane cannot reach threshold. What is the most immediate consequence?",
+    "options": [
+      "Normal propagation of contraction signal",
+      "Failure to initiate the electrical event needed for contraction",
+      "Immediate conversion to smooth muscle",
+      "Increased tendon calcification"
+    ],
+    "answer": 1,
+    "explanation": "A threshold-triggered muscle action potential is needed to propagate excitation and initiate contraction.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Muscle -F26- lecture- STUDENT",
+      "page": 49
+    }
+  },
+  {
+    "id": "muscular-system-slide-hard-007",
+    "lecture": "Muscular System",
+    "topic": "Muscle organization and contraction",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A skeletal muscle is contracting while its overall length remains constant because the external load matches the force produced. Which contraction type is described?",
+    "options": [
+      "Isotonic concentric",
+      "Isotonic eccentric",
+      "Isometric",
+      "Passive stretch"
+    ],
+    "answer": 2,
+    "explanation": "An isometric contraction develops tension without a change in overall muscle length.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Muscle -F26- lecture- STUDENT",
+      "page": 69
+    }
+  },
+  {
+    "id": "muscular-system-slide-hard-008",
+    "lecture": "Muscular System",
+    "topic": "Muscle organization and contraction",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "During a movement, a muscle shortens while producing force. Which contraction type is occurring?",
+    "options": [
+      "Concentric",
+      "Eccentric",
+      "Isometric",
+      "Passive"
+    ],
+    "answer": 0,
+    "explanation": "A concentric contraction occurs when a muscle shortens while generating tension.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Muscle -F26- lecture- STUDENT",
+      "page": 68
+    }
+  },
+  {
+    "id": "muscular-system-slide-hard-009",
+    "lecture": "Muscular System",
+    "topic": "Muscle organization and contraction",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A muscle lengthens while resisting an external load. Which contraction type best describes this?",
+    "options": [
+      "Concentric",
+      "Eccentric",
+      "Isometric",
+      "No contraction"
+    ],
+    "answer": 1,
+    "explanation": "An eccentric contraction produces tension while the muscle lengthens.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Muscle -F26- lecture- STUDENT",
+      "page": 68
+    }
+  },
+  {
+    "id": "muscular-system-slide-hard-010",
+    "lecture": "Muscular System",
+    "topic": "Muscle organization and contraction",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A muscle fibre is stimulated but calcium remains unavailable to support interaction of contractile proteins. What outcome is most likely?",
+    "options": [
+      "Cross-bridge cycling is impaired and contraction is reduced",
+      "The fibre contracts maximally without regulation",
+      "The fibre becomes a neuron",
+      "The tendon generates an action potential"
+    ],
+    "answer": 0,
+    "explanation": "Calcium availability is required for the regulatory steps that permit actin–myosin interaction.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Muscle -F26- lecture- STUDENT",
+      "page": 38
+    }
+  },
+  {
+    "id": "nervous-system-part-1-slide-hard-001",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neural organization and signalling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A signal is travelling from a receptor toward the CNS. Which functional division carries it?",
+    "options": [
+      "Motor (efferent)",
+      "Sensory (afferent)",
+      "Somatic motor",
+      "Autonomic motor"
+    ],
+    "answer": 1,
+    "explanation": "Sensory or afferent pathways carry information from receptors toward the CNS.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part1 -F26-Week5-STUDENT",
+      "page": 24
+    }
+  },
+  {
+    "id": "nervous-system-part-1-slide-hard-002",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neural organization and signalling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A motor command is sent to skeletal muscle to produce a deliberate movement. Which pathway is involved?",
+    "options": [
+      "Autonomic motor",
+      "Somatic motor",
+      "Sensory afferent",
+      "Visceral sensory"
+    ],
+    "answer": 1,
+    "explanation": "The somatic motor division carries voluntary motor commands to skeletal muscle.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part1 -F26-Week5-STUDENT",
+      "page": 12
+    }
+  },
+  {
+    "id": "nervous-system-part-1-slide-hard-003",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neural organization and signalling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has impaired regulation of smooth muscle and glands but preserved voluntary skeletal-muscle control. Which division is most directly affected?",
+    "options": [
+      "Somatic motor",
+      "Autonomic nervous system",
+      "Sensory afferent",
+      "CNS only"
+    ],
+    "answer": 1,
+    "explanation": "The autonomic nervous system regulates involuntary effectors such as smooth muscle, cardiac muscle and glands.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part1 -F26-Week5-STUDENT",
+      "page": 13
+    }
+  },
+  {
+    "id": "nervous-system-part-1-slide-hard-004",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neural organization and signalling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A neuron has a damaged myelin sheath. Which consequence is most directly expected?",
+    "options": [
+      "Faster conduction in every case",
+      "Reduced efficiency or speed of impulse conduction",
+      "Loss of all dendrites in the CNS",
+      "Conversion of the axon into a synapse"
+    ],
+    "answer": 1,
+    "explanation": "Myelin electrically insulates axons and supports rapid impulse conduction; damage can impair conduction.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part1 -F26-Week5-STUDENT",
+      "page": 36
+    }
+  },
+  {
+    "id": "nervous-system-part-1-slide-hard-005",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neural organization and signalling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A neuron receives information from many other neurons. Which structure is specialized to receive most incoming signals?",
+    "options": [
+      "Axon terminal",
+      "Dendrites",
+      "Myelin sheath",
+      "Node-free internode"
+    ],
+    "answer": 1,
+    "explanation": "Dendrites are the main receptive regions of many neurons.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part1 -F26-Week5-STUDENT",
+      "page": 20
+    }
+  },
+  {
+    "id": "nervous-system-part-1-slide-hard-006",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neural organization and signalling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A signal must travel from the cell body toward a distant target. Which neuronal region conducts it away from the soma?",
+    "options": [
+      "Dendrite",
+      "Axon",
+      "Nucleus",
+      "Nissl body"
+    ],
+    "answer": 1,
+    "explanation": "The axon conducts action potentials away from the cell body toward target cells.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part1 -F26-Week5-STUDENT",
+      "page": 78
+    }
+  },
+  {
+    "id": "nervous-system-part-1-slide-hard-007",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neural organization and signalling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A protective membrane surrounding the CNS is inflamed. Which general structure is involved?",
+    "options": [
+      "Meninges",
+      "Alveoli",
+      "Serosa of the gut",
+      "Periosteum"
+    ],
+    "answer": 0,
+    "explanation": "The meninges are connective-tissue coverings that surround and protect the brain and spinal cord.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part1 -F26-Week5-STUDENT",
+      "page": 94
+    }
+  },
+  {
+    "id": "nervous-system-part-1-slide-hard-008",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neural organization and signalling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A fluid sample is taken from the space surrounding the brain and spinal cord. Which fluid is being sampled?",
+    "options": [
+      "Interstitial fluid of muscle",
+      "Cerebrospinal fluid",
+      "Synovial fluid",
+      "Bile"
+    ],
+    "answer": 1,
+    "explanation": "Cerebrospinal fluid surrounds the CNS and provides a protective fluid environment.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part1 -F26-Week5-STUDENT",
+      "page": 96
+    }
+  },
+  {
+    "id": "nervous-system-part-1-slide-hard-009",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neural organization and signalling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A rapid involuntary response occurs through a pathway that can be organized at the spinal cord level. Which concept best describes it?",
+    "options": [
+      "Endocrine reflex",
+      "Spinal reflex",
+      "Voluntary motor planning only",
+      "Digestive peristalsis"
+    ],
+    "answer": 1,
+    "explanation": "Spinal reflexes are rapid, involuntary responses coordinated through spinal cord circuits.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part1 -F26-Week5-STUDENT",
+      "page": 4
+    }
+  },
+  {
+    "id": "nervous-system-part-1-slide-hard-010",
+    "lecture": "Nervous System — Part 1",
+    "topic": "Neural organization and signalling",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A sensory receptor detects a stimulus, but the information cannot reach the CNS. Which functional pathway is most likely disrupted?",
+    "options": [
+      "Afferent pathway",
+      "Efferent pathway",
+      "Somatic motor output",
+      "Autonomic output"
+    ],
+    "answer": 0,
+    "explanation": "Afferent pathways carry sensory information toward the CNS; efferent pathways carry commands away from it.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part1 -F26-Week5-STUDENT",
+      "page": 25
+    }
+  },
+  {
+    "id": "nervous-system-part-2-slide-hard-001",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Synaptic transmission and potentials",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "An arriving action potential opens voltage-gated calcium channels at an axon terminal. What is the immediate role of calcium entry?",
+    "options": [
+      "It directly destroys neurotransmitters",
+      "It triggers synaptic vesicle release of neurotransmitter",
+      "It closes all postsynaptic receptors",
+      "It converts the synapse into myelin"
+    ],
+    "answer": 1,
+    "explanation": "Calcium entry into the presynaptic terminal triggers vesicle fusion and neurotransmitter release.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part2 -F26-STUDENT",
+      "page": 91
+    }
+  },
+  {
+    "id": "nervous-system-part-2-slide-hard-002",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Synaptic transmission and potentials",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A neurotransmitter binds to a postsynaptic receptor and makes the inside of the cell less negative. What type of postsynaptic potential is produced?",
+    "options": [
+      "EPSP",
+      "IPSP",
+      "Resting potential only",
+      "Refractory potential"
+    ],
+    "answer": 0,
+    "explanation": "An excitatory postsynaptic potential depolarizes the postsynaptic membrane and moves it closer to threshold.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part2 -F26-STUDENT",
+      "page": 15
+    }
+  },
+  {
+    "id": "nervous-system-part-2-slide-hard-003",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Synaptic transmission and potentials",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A neurotransmitter causes the postsynaptic membrane to become more negative and less likely to reach threshold. Which response is this?",
+    "options": [
+      "EPSP",
+      "IPSP",
+      "Action potential",
+      "Saltatory conduction"
+    ],
+    "answer": 1,
+    "explanation": "An inhibitory postsynaptic potential hyperpolarizes or otherwise inhibits the postsynaptic cell, reducing firing likelihood.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part2 -F26-STUDENT",
+      "page": 93
+    }
+  },
+  {
+    "id": "nervous-system-part-2-slide-hard-004",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Synaptic transmission and potentials",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A neuron receives several small excitatory inputs at different locations at nearly the same time. Which process can combine their effects?",
+    "options": [
+      "Spatial summation",
+      "Reuptake",
+      "Myelination",
+      "Osmosis"
+    ],
+    "answer": 0,
+    "explanation": "Spatial summation combines postsynaptic potentials arriving from multiple synaptic locations.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part2 -F26-STUDENT",
+      "page": 91
+    }
+  },
+  {
+    "id": "nervous-system-part-2-slide-hard-005",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Synaptic transmission and potentials",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A single synapse fires repeatedly in rapid succession, and its postsynaptic effects accumulate. Which process is involved?",
+    "options": [
+      "Temporal summation",
+      "Spatial summation",
+      "Filtration",
+      "Repolarization only"
+    ],
+    "answer": 0,
+    "explanation": "Temporal summation occurs when postsynaptic potentials from repeated activity at one input arrive close together and add.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part2 -F26-STUDENT",
+      "page": 92
+    }
+  },
+  {
+    "id": "nervous-system-part-2-slide-hard-006",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Synaptic transmission and potentials",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A postsynaptic neuron receives both excitatory and inhibitory inputs. What determines whether it reaches threshold?",
+    "options": [
+      "Only the largest neurotransmitter molecule",
+      "The net integration of postsynaptic potentials",
+      "The number of glial cells alone",
+      "Whether the presynaptic neuron has a nucleus"
+    ],
+    "answer": 1,
+    "explanation": "The neuron integrates excitatory and inhibitory influences; their net effect determines whether threshold is reached.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part2 -F26-STUDENT",
+      "page": 91
+    }
+  },
+  {
+    "id": "nervous-system-part-2-slide-hard-007",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Synaptic transmission and potentials",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A drug prevents neurotransmitter from binding to its postsynaptic receptor. What is the most direct effect?",
+    "options": [
+      "The receptor-mediated postsynaptic response is reduced or prevented",
+      "Calcium influx at the presynaptic terminal must increase",
+      "The axon becomes longer",
+      "The action potential reverses direction"
+    ],
+    "answer": 0,
+    "explanation": "Without receptor binding, the neurotransmitter cannot produce its normal receptor-mediated postsynaptic effect.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part2 -F26-STUDENT",
+      "page": 91
+    }
+  },
+  {
+    "id": "nervous-system-part-2-slide-hard-008",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Synaptic transmission and potentials",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A signal reaches the axon terminal, but calcium entry is blocked. Which step is most directly impaired?",
+    "options": [
+      "Neurotransmitter release",
+      "DNA replication",
+      "Myelin formation",
+      "Dendritic growth"
+    ],
+    "answer": 0,
+    "explanation": "Presynaptic calcium entry is the trigger for synaptic vesicle exocytosis.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part2 -F26-STUDENT",
+      "page": 87
+    }
+  },
+  {
+    "id": "nervous-system-part-2-slide-hard-009",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Synaptic transmission and potentials",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A neurotransmitter is removed from the synaptic cleft after signalling. Why is this important?",
+    "options": [
+      "It prolongs receptor activation indefinitely",
+      "It helps terminate the synaptic signal",
+      "It creates a new action potential in the presynaptic nucleus",
+      "It prevents all future synaptic transmission"
+    ],
+    "answer": 1,
+    "explanation": "Removal or breakdown of neurotransmitter helps end the signal and allows the synapse to reset.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part2 -F26-STUDENT",
+      "page": 73
+    }
+  },
+  {
+    "id": "nervous-system-part-2-slide-hard-010",
+    "lecture": "Nervous System — Part 2",
+    "topic": "Synaptic transmission and potentials",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A postsynaptic potential is graded rather than all-or-none. Which statement best captures this distinction?",
+    "options": [
+      "Its amplitude can vary with the strength and number of inputs",
+      "It always has identical amplitude",
+      "It propagates without decrement along the entire axon",
+      "It occurs only in skeletal muscle"
+    ],
+    "answer": 0,
+    "explanation": "Postsynaptic potentials are graded; their size depends on input strength and summation, unlike all-or-none action potentials.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Nervous - part2 -F26-STUDENT",
+      "page": 74
+    }
+  },
+  {
+    "id": "respiratory-system-slide-hard-001",
+    "lecture": "Respiratory System",
+    "topic": "Ventilation and gas exchange",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A person inhales after the thoracic cavity expands. Which pressure relationship allows air to enter the lungs?",
+    "options": [
+      "Alveolar pressure rises above atmospheric pressure",
+      "Alveolar pressure falls below atmospheric pressure",
+      "Pleural pressure becomes greater than atmospheric pressure",
+      "Air moves from lower to higher pressure without a gradient"
+    ],
+    "answer": 1,
+    "explanation": "Expansion of the thoracic cavity lowers alveolar pressure below atmospheric pressure, driving air inward.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Respiratory - F26- STUDENT",
+      "page": 69
+    }
+  },
+  {
+    "id": "respiratory-system-slide-hard-002",
+    "lecture": "Respiratory System",
+    "topic": "Ventilation and gas exchange",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has damaged alveolar walls and reduced surface area. Which process is most directly compromised?",
+    "options": [
+      "Gas exchange between alveolar air and blood",
+      "Mucus production in the nasal cavity",
+      "Air filtration by nasal hairs only",
+      "Vocal-cord vibration"
+    ],
+    "answer": 0,
+    "explanation": "Alveoli provide a large surface area for diffusion of oxygen and carbon dioxide between air and blood.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Respiratory - F26- STUDENT",
+      "page": 66
+    }
+  },
+  {
+    "id": "respiratory-system-slide-hard-003",
+    "lecture": "Respiratory System",
+    "topic": "Ventilation and gas exchange",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A thickened respiratory membrane slows diffusion despite normal ventilation. Which result is most likely?",
+    "options": [
+      "Gas exchange becomes less efficient",
+      "Air enters the pharynx in reverse",
+      "The diaphragm stops receiving motor input",
+      "Mucus becomes a red blood cell"
+    ],
+    "answer": 0,
+    "explanation": "A thicker diffusion barrier increases the distance gases must cross and reduces the efficiency of gas exchange.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Respiratory - F26- STUDENT",
+      "page": 78
+    }
+  },
+  {
+    "id": "respiratory-system-slide-hard-004",
+    "lecture": "Respiratory System",
+    "topic": "Ventilation and gas exchange",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A foreign particle is trapped in mucus lining the conducting airways. Which cell type is especially associated with mucus production?",
+    "options": [
+      "Goblet cell",
+      "Alveolar macrophage only",
+      "Type I alveolar cell",
+      "Red blood cell"
+    ],
+    "answer": 0,
+    "explanation": "Goblet cells produce mucus in the respiratory epithelium, helping trap particles.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Respiratory - F26- STUDENT",
+      "page": 26
+    }
+  },
+  {
+    "id": "respiratory-system-slide-hard-005",
+    "lecture": "Respiratory System",
+    "topic": "Ventilation and gas exchange",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A swallowed bolus enters the airway because the protective closure during swallowing fails. Which structure normally helps protect the airway entrance?",
+    "options": [
+      "Epiglottis",
+      "Uvula alone",
+      "Hard palate",
+      "Diaphragm"
+    ],
+    "answer": 0,
+    "explanation": "The epiglottis helps direct swallowed material away from the laryngeal airway during swallowing.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Respiratory - F26- STUDENT",
+      "page": 82
+    }
+  },
+  {
+    "id": "respiratory-system-slide-hard-006",
+    "lecture": "Respiratory System",
+    "topic": "Ventilation and gas exchange",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A person exhales quietly at rest. Which change contributes to expiration?",
+    "options": [
+      "Diaphragm contracts and thoracic volume increases",
+      "Inspiratory muscles relax and elastic recoil reduces thoracic volume",
+      "Alveolar pressure falls below atmospheric pressure",
+      "The ribs move upward and outward"
+    ],
+    "answer": 1,
+    "explanation": "Quiet expiration is largely passive: inspiratory muscles relax and elastic recoil decreases thoracic volume, raising alveolar pressure.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Respiratory - F26- STUDENT",
+      "page": 60
+    }
+  },
+  {
+    "id": "respiratory-system-slide-hard-007",
+    "lecture": "Respiratory System",
+    "topic": "Ventilation and gas exchange",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A rise in carbon dioxide stimulates an increase in ventilation. What is the acid-base consequence of removing more CO2?",
+    "options": [
+      "Hydrogen ion concentration tends to rise and pH falls",
+      "Hydrogen ion concentration tends to fall and pH rises",
+      "Bicarbonate is instantly eliminated from all tissues",
+      "Blood pH becomes unrelated to CO2"
+    ],
+    "answer": 1,
+    "explanation": "Removing CO2 shifts the carbonic acid system toward less H+, tending to raise pH.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Respiratory - F26- STUDENT",
+      "page": 75
+    }
+  },
+  {
+    "id": "respiratory-system-slide-hard-008",
+    "lecture": "Respiratory System",
+    "topic": "Ventilation and gas exchange",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has adequate airflow to alveoli but poor diffusion into pulmonary capillaries. Which term best distinguishes the impaired process from ventilation?",
+    "options": [
+      "External respiration/gas exchange",
+      "Ingestion",
+      "Peristalsis",
+      "Tubular secretion"
+    ],
+    "answer": 0,
+    "explanation": "Ventilation moves air; gas exchange is diffusion between alveoli and blood.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Respiratory - F26- STUDENT",
+      "page": 66
+    }
+  },
+  {
+    "id": "respiratory-system-slide-hard-009",
+    "lecture": "Respiratory System",
+    "topic": "Ventilation and gas exchange",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A blockage occurs in the upper conducting pathway before air reaches the lower tract. Which function is most directly reduced?",
+    "options": [
+      "Conditioning and conducting inspired air to lower respiratory structures",
+      "Diffusion across alveolar membranes only",
+      "Oxygen transport by haemoglobin only",
+      "Carbon dioxide buffering in blood only"
+    ],
+    "answer": 0,
+    "explanation": "The conducting airways move, filter, warm and humidify air before it reaches the gas-exchange surfaces.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Respiratory - F26- STUDENT",
+      "page": 3
+    }
+  },
+  {
+    "id": "respiratory-system-slide-hard-010",
+    "lecture": "Respiratory System",
+    "topic": "Ventilation and gas exchange",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A disease reduces the number of functional alveoli. Which paired consequence is most likely?",
+    "options": [
+      "Less surface area and reduced diffusion capacity",
+      "More surface area and faster diffusion",
+      "Greater mucus production by red blood cells",
+      "Increased oxygen production by the lungs"
+    ],
+    "answer": 0,
+    "explanation": "Fewer functional alveoli reduce the surface area available for gas exchange.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Respiratory - F26- STUDENT",
+      "page": 82
+    }
+  },
+  {
+    "id": "endocrine-system-slide-hard-001",
+    "lecture": "Endocrine System",
+    "topic": "Hormonal regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A signalling molecule is released into the bloodstream and acts on distant cells that possess its receptor. Which communication mode is described?",
+    "options": [
+      "Endocrine",
+      "Synaptic only",
+      "Autocrine only",
+      "Direct electrical coupling"
+    ],
+    "answer": 0,
+    "explanation": "Endocrine glands release hormones into the blood to act on target cells, often at distant sites.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Endocrine -F26-Lecture- Student",
+      "page": 25
+    }
+  },
+  {
+    "id": "endocrine-system-slide-hard-002",
+    "lecture": "Endocrine System",
+    "topic": "Hormonal regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A hormone circulates in the blood, but a particular cell does not respond. Which explanation best fits hormone specificity?",
+    "options": [
+      "The cell may lack the appropriate receptor",
+      "All cells respond equally to every hormone",
+      "Hormones act only on red blood cells",
+      "The hormone must first become a neurotransmitter"
+    ],
+    "answer": 0,
+    "explanation": "Only target cells with the appropriate receptors respond to a given hormone.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Endocrine -F26-Lecture- Student",
+      "page": 8
+    }
+  },
+  {
+    "id": "endocrine-system-slide-hard-003",
+    "lecture": "Endocrine System",
+    "topic": "Hormonal regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A gland releases its product through a duct onto an epithelial surface. How is it classified?",
+    "options": [
+      "Endocrine",
+      "Exocrine",
+      "Neural",
+      "Lymphatic"
+    ],
+    "answer": 1,
+    "explanation": "Exocrine glands release products through ducts; endocrine glands release hormones into the blood.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Endocrine -F26-Lecture- Student",
+      "page": 3
+    }
+  },
+  {
+    "id": "endocrine-system-slide-hard-004",
+    "lecture": "Endocrine System",
+    "topic": "Hormonal regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A hypothalamic signal stimulates the anterior pituitary, which then releases a hormone that acts on another endocrine gland. What is this sequence an example of?",
+    "options": [
+      "A hormonal control axis",
+      "A somatic reflex arc",
+      "A filtration pathway",
+      "A synaptic cleft"
+    ],
+    "answer": 0,
+    "explanation": "Endocrine axes use sequential hormonal signalling, often involving hypothalamus, pituitary and target gland.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Endocrine -F26-Lecture- Student",
+      "page": 25
+    }
+  },
+  {
+    "id": "endocrine-system-slide-hard-005",
+    "lecture": "Endocrine System",
+    "topic": "Hormonal regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A hormone binds to a receptor on the cell membrane rather than entering the cell. Which hormone category is generally consistent with this pattern?",
+    "options": [
+      "Water-soluble hormone",
+      "Lipid-soluble steroid hormone only",
+      "A chromosome",
+      "A digestive enzyme"
+    ],
+    "answer": 0,
+    "explanation": "Many water-soluble hormones cannot cross the lipid bilayer and therefore bind to cell-surface receptors.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Endocrine -F26-Lecture- Student",
+      "page": 16
+    }
+  },
+  {
+    "id": "endocrine-system-slide-hard-006",
+    "lecture": "Endocrine System",
+    "topic": "Hormonal regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A lipid-soluble hormone enters a target cell and alters gene expression through an intracellular receptor. Which feature explains this mechanism?",
+    "options": [
+      "Its ability to cross the cell membrane",
+      "Its inability to circulate in blood",
+      "Its action only at a synapse",
+      "Its conversion into a red blood cell"
+    ],
+    "answer": 0,
+    "explanation": "Lipid-soluble hormones can cross the plasma membrane and bind intracellular receptors that influence gene expression.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Endocrine -F26-Lecture- Student",
+      "page": 16
+    }
+  },
+  {
+    "id": "endocrine-system-slide-hard-007",
+    "lecture": "Endocrine System",
+    "topic": "Hormonal regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A rise in blood glucose stimulates pancreatic hormone release that promotes glucose uptake and storage. Which hormone is involved?",
+    "options": [
+      "Glucagon",
+      "Insulin",
+      "ADH",
+      "Thyroxine"
+    ],
+    "answer": 1,
+    "explanation": "Insulin lowers blood glucose by promoting uptake and storage; glucagon generally raises blood glucose.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Endocrine -F26-Lecture- Student",
+      "page": 65
+    }
+  },
+  {
+    "id": "endocrine-system-slide-hard-008",
+    "lecture": "Endocrine System",
+    "topic": "Hormonal regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Blood glucose falls between meals and a pancreatic hormone promotes release of stored glucose. Which hormone is most likely elevated?",
+    "options": [
+      "Insulin",
+      "Glucagon",
+      "Oxytocin",
+      "Melatonin"
+    ],
+    "answer": 1,
+    "explanation": "Glucagon acts to raise blood glucose, including by promoting mobilization of stored glucose.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Endocrine -F26-Lecture- Student",
+      "page": 67
+    }
+  },
+  {
+    "id": "endocrine-system-slide-hard-009",
+    "lecture": "Endocrine System",
+    "topic": "Hormonal regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A thyroid hormone deficiency is suspected. Which gland should be assessed as the source of the hormone?",
+    "options": [
+      "Thyroid gland",
+      "Adrenal medulla",
+      "Thymus",
+      "Pineal gland"
+    ],
+    "answer": 0,
+    "explanation": "The thyroid gland produces thyroid hormones involved in regulation of metabolic activity.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Endocrine -F26-Lecture- Student",
+      "page": 40
+    }
+  },
+  {
+    "id": "endocrine-system-slide-hard-010",
+    "lecture": "Endocrine System",
+    "topic": "Hormonal regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A hormone level rises and then suppresses further release from the upstream control centre. Which regulatory pattern is being used?",
+    "options": [
+      "Negative feedback",
+      "Positive feedback only",
+      "Diffusion without regulation",
+      "Peristalsis"
+    ],
+    "answer": 0,
+    "explanation": "Negative feedback limits further hormone release as the regulated signal or hormone level rises.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Endocrine -F26-Lecture- Student",
+      "page": 10
+    }
+  },
+  {
+    "id": "cardiovascular-system-slide-hard-001",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood and cardiac function",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A blood sample is separated into plasma and formed elements. Which component normally makes up the larger liquid fraction?",
+    "options": [
+      "Plasma",
+      "Platelets",
+      "Leukocytes",
+      "Erythrocytes"
+    ],
+    "answer": 0,
+    "explanation": "Plasma is the liquid portion of blood and accounts for approximately 55%; formed elements make up the remainder.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cardio - F26- Student",
+      "page": 7
+    }
+  },
+  {
+    "id": "cardiovascular-system-slide-hard-002",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood and cardiac function",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has reduced red blood cell production. Which blood function is most directly compromised?",
+    "options": [
+      "Transport of oxygen",
+      "Antibody production",
+      "Blood clot formation only",
+      "Lymph drainage"
+    ],
+    "answer": 0,
+    "explanation": "Red blood cells contain haemoglobin and are central to oxygen transport.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cardio - F26- Student",
+      "page": 102
+    }
+  },
+  {
+    "id": "cardiovascular-system-slide-hard-003",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood and cardiac function",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A blood cell precursor develops into a mature circulating blood cell in marrow. What process is occurring?",
+    "options": [
+      "Hematopoiesis",
+      "Hemostasis",
+      "Fibrinolysis",
+      "Agglutination"
+    ],
+    "answer": 0,
+    "explanation": "Hematopoiesis is the production of blood cells, primarily in red bone marrow.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cardio - F26- Student",
+      "page": 10
+    }
+  },
+  {
+    "id": "cardiovascular-system-slide-hard-004",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood and cardiac function",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A vascular injury triggers platelet activity and formation of a clot to limit blood loss. Which process is described?",
+    "options": [
+      "Hematopoiesis",
+      "Hemostasis",
+      "Gas exchange",
+      "Filtration"
+    ],
+    "answer": 1,
+    "explanation": "Hemostasis is the process that stops bleeding and includes vascular, platelet and coagulation responses.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cardio - F26- Student",
+      "page": 33
+    }
+  },
+  {
+    "id": "cardiovascular-system-slide-hard-005",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood and cardiac function",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A person with type A blood receives type B red blood cells. Why can this be incompatible?",
+    "options": [
+      "The recipient's anti-B antibodies can react with donor B antigens",
+      "The donor cells contain no membrane proteins",
+      "Type A blood has no plasma",
+      "Red blood cells normally lack surface antigens"
+    ],
+    "answer": 0,
+    "explanation": "ABO compatibility depends on red-cell antigens and recipient plasma antibodies; anti-B can react with B antigens.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cardio - F26- Student",
+      "page": 44
+    }
+  },
+  {
+    "id": "cardiovascular-system-slide-hard-006",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood and cardiac function",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A cardiac chamber receives blood returning from the systemic circulation. Which chamber is it?",
+    "options": [
+      "Left ventricle",
+      "Right atrium",
+      "Left atrium",
+      "Right ventricle"
+    ],
+    "answer": 1,
+    "explanation": "The right atrium receives systemic venous blood returning to the heart.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cardio - F26- Student",
+      "page": 125
+    }
+  },
+  {
+    "id": "cardiovascular-system-slide-hard-007",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood and cardiac function",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A chamber must generate the pressure needed to propel blood through the systemic circulation. Which chamber performs this role?",
+    "options": [
+      "Right atrium",
+      "Right ventricle",
+      "Left atrium",
+      "Left ventricle"
+    ],
+    "answer": 3,
+    "explanation": "The left ventricle pumps blood into the systemic circuit and has a thick muscular wall to generate high pressure.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described."
+    ],
+    "source": {
+      "file": "ANAT1009 - Cardio - F26- Student",
+      "page": 125
+    }
+  },
+  {
+    "id": "cardiovascular-system-slide-hard-008",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood and cardiac function",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A valve closes to prevent blood from flowing backward into a ventricle during ventricular contraction. What is the valve's general function?",
+    "options": [
+      "Ensure one-way blood flow",
+      "Initiate blood cell formation",
+      "Exchange gases",
+      "Produce plasma proteins"
+    ],
+    "answer": 0,
+    "explanation": "Cardiac valves prevent backflow and help maintain one-way movement of blood.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cardio - F26- Student",
+      "page": 77
+    }
+  },
+  {
+    "id": "cardiovascular-system-slide-hard-009",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood and cardiac function",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A person has a reduced platelet count but normal red cell count. Which function is most likely to be impaired?",
+    "options": [
+      "Oxygen transport",
+      "Clot formation and primary hemostasis",
+      "Hormone transport only",
+      "Carbon dioxide production"
+    ],
+    "answer": 1,
+    "explanation": "Platelets are important in forming the platelet plug and supporting hemostasis.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cardio - F26- Student",
+      "page": 34
+    }
+  },
+  {
+    "id": "cardiovascular-system-slide-hard-010",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood and cardiac function",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A cardiac cycle phase involves ventricular contraction and ejection of blood. Which term describes this phase?",
+    "options": [
+      "Diastole",
+      "Systole",
+      "Filtration",
+      "Repolarization of skeletal muscle"
+    ],
+    "answer": 1,
+    "explanation": "Systole is the contraction phase; diastole is the relaxation and filling phase.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Cardio - F26- Student",
+      "page": 75
+    }
+  },
+  {
+    "id": "lymphatic-system-slide-hard-001",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic circulation and immunity",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Fluid leaves blood capillaries and accumulates in the spaces between cells. What happens to the excess interstitial fluid that enters lymphatic capillaries?",
+    "options": [
+      "It becomes lymph and is returned toward the blood circulation",
+      "It becomes red marrow",
+      "It is converted directly into urine",
+      "It is pumped into the alveoli"
+    ],
+    "answer": 0,
+    "explanation": "Excess interstitial fluid enters lymphatic capillaries as lymph and is ultimately returned to the bloodstream.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Lymphatics -F26-STUDENT",
+      "page": 19
+    }
+  },
+  {
+    "id": "lymphatic-system-slide-hard-002",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic circulation and immunity",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A lymphatic vessel is obstructed. Which consequence is most directly expected in the affected tissue?",
+    "options": [
+      "Reduced fluid drainage and possible swelling",
+      "Increased oxygen diffusion across alveoli",
+      "Immediate increase in red cell production",
+      "Loss of all arterial blood flow"
+    ],
+    "answer": 0,
+    "explanation": "Lymphatic vessels return excess tissue fluid; impaired drainage can cause fluid accumulation and swelling.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Lymphatics -F26-STUDENT",
+      "page": 19
+    }
+  },
+  {
+    "id": "lymphatic-system-slide-hard-003",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic circulation and immunity",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A lymph node enlarges during an infection. Which role best explains why this organ is involved?",
+    "options": [
+      "It filters lymph and provides a site for immune-cell activity",
+      "It produces bile",
+      "It filters blood to form urine",
+      "It pumps lymph using a cardiac ventricle"
+    ],
+    "answer": 0,
+    "explanation": "Lymph nodes filter lymph and contain immune cells that participate in responses to pathogens.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Lymphatics -F26-STUDENT",
+      "page": 9
+    }
+  },
+  {
+    "id": "lymphatic-system-slide-hard-004",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic circulation and immunity",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A pathogen enters tissue and is carried in lymph toward a node. Which cell group is central to adaptive immune recognition and response?",
+    "options": [
+      "Lymphocytes",
+      "Erythrocytes",
+      "Platelets",
+      "Osteocytes"
+    ],
+    "answer": 0,
+    "explanation": "Lymphocytes, including B and T cells, are central to adaptive immune responses.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Lymphatics -F26-STUDENT",
+      "page": 9
+    }
+  },
+  {
+    "id": "lymphatic-system-slide-hard-005",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic circulation and immunity",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has impaired thymic function. Which immune-cell development is most directly affected?",
+    "options": [
+      "T lymphocyte maturation",
+      "Red blood cell maturation",
+      "Platelet aggregation",
+      "Neutrophil oxygen transport"
+    ],
+    "answer": 0,
+    "explanation": "The thymus is a primary lymphoid organ involved in T-cell maturation.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Lymphatics -F26-STUDENT",
+      "page": 9
+    }
+  },
+  {
+    "id": "lymphatic-system-slide-hard-006",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic circulation and immunity",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "An organ filters blood rather than lymph and also participates in immune surveillance. Which organ is most consistent with this description?",
+    "options": [
+      "Lymph node",
+      "Spleen",
+      "Thymus",
+      "Tonsil"
+    ],
+    "answer": 1,
+    "explanation": "The spleen filters blood and supports immune responses to blood-borne antigens.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Lymphatics -F26-STUDENT",
+      "page": 33
+    }
+  },
+  {
+    "id": "lymphatic-system-slide-hard-007",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic circulation and immunity",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A lymphatic structure returns fluid to the venous circulation. Which major lymphatic function does this represent?",
+    "options": [
+      "Fluid balance",
+      "Digestion of proteins in the stomach",
+      "Ventilation",
+      "Bone mineralization"
+    ],
+    "answer": 0,
+    "explanation": "Returning excess interstitial fluid to the blood helps maintain fluid balance.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Lymphatics -F26-STUDENT",
+      "page": 11
+    }
+  },
+  {
+    "id": "lymphatic-system-slide-hard-008",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic circulation and immunity",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has impaired absorption of dietary fats from the intestine. Which lymphatic structures are most relevant to this process?",
+    "options": [
+      "Intestinal lacteals",
+      "Cervical lymph nodes only",
+      "Thymic cortex",
+      "Splenic red pulp"
+    ],
+    "answer": 0,
+    "explanation": "Lacteals in intestinal villi take up absorbed dietary lipids and transport them through lymph.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Lymphatics -F26-STUDENT",
+      "page": 16
+    }
+  },
+  {
+    "id": "lymphatic-system-slide-hard-009",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic circulation and immunity",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A lymph node contains activated immune cells responding to material in lymph. Which statement best describes the node's role?",
+    "options": [
+      "It is a filter and immune-monitoring site along lymphatic vessels",
+      "It is a pump that creates arterial pressure",
+      "It is an endocrine gland releasing insulin",
+      "It is the site of gas exchange"
+    ],
+    "answer": 0,
+    "explanation": "Lymph nodes filter lymph and provide sites where immune cells encounter antigens.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Lymphatics -F26-STUDENT",
+      "page": 9
+    }
+  },
+  {
+    "id": "lymphatic-system-slide-hard-010",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic circulation and immunity",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Which combination best captures the three broad functions of the lymphatic system emphasized in the course?",
+    "options": [
+      "Fluid return, lipid absorption, immune defence",
+      "Gas exchange, ventilation, acid secretion",
+      "Movement, support, mineral storage",
+      "Urine formation, filtration, reabsorption"
+    ],
+    "answer": 0,
+    "explanation": "The lymphatic system returns excess fluid, absorbs dietary lipids from the intestine and contributes to immune defence.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Lymphatics -F26-STUDENT",
+      "page": 4
+    }
+  },
+  {
+    "id": "urinary-system-slide-hard-001",
+    "lecture": "Urinary System",
+    "topic": "Renal filtration and regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A fall in blood pressure reduces the force driving filtration at the renal corpuscle. Which variable is most directly threatened?",
+    "options": [
+      "Glomerular filtration rate",
+      "Bile production",
+      "Alveolar surface area",
+      "Skeletal muscle tone"
+    ],
+    "answer": 0,
+    "explanation": "Glomerular filtration depends on pressure forces across the glomerular filtration barrier; reduced pressure can lower GFR.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Urinary -F26- student",
+      "page": 48
+    }
+  },
+  {
+    "id": "urinary-system-slide-hard-002",
+    "lecture": "Urinary System",
+    "topic": "Renal filtration and regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A substance is filtered at the glomerulus and then returned from the tubular fluid to the blood. Which process is occurring?",
+    "options": [
+      "Tubular secretion",
+      "Tubular reabsorption",
+      "Excretion only",
+      "Hemostasis"
+    ],
+    "answer": 1,
+    "explanation": "Tubular reabsorption moves substances from the nephron tubule back into the blood.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Urinary -F26- student",
+      "page": 48
+    }
+  },
+  {
+    "id": "urinary-system-slide-hard-003",
+    "lecture": "Urinary System",
+    "topic": "Renal filtration and regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A substance moves from peritubular blood into the nephron tubule for elimination. Which process describes this movement?",
+    "options": [
+      "Filtration",
+      "Reabsorption",
+      "Tubular secretion",
+      "Osmosis into the bladder"
+    ],
+    "answer": 2,
+    "explanation": "Tubular secretion transfers selected substances from blood into tubular fluid.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Urinary -F26- student",
+      "page": 48
+    }
+  },
+  {
+    "id": "urinary-system-slide-hard-004",
+    "lecture": "Urinary System",
+    "topic": "Renal filtration and regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A dehydrated person releases more ADH. What renal effect is expected?",
+    "options": [
+      "Reduced water reabsorption and larger urine volume",
+      "Increased water reabsorption and more concentrated urine",
+      "Complete cessation of filtration",
+      "Increased glucose synthesis in the bladder"
+    ],
+    "answer": 1,
+    "explanation": "ADH increases water reabsorption in the kidneys, helping conserve water and produce more concentrated urine.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Urinary -F26- student",
+      "page": 48
+    }
+  },
+  {
+    "id": "urinary-system-slide-hard-005",
+    "lecture": "Urinary System",
+    "topic": "Renal filtration and regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient cannot concentrate urine appropriately despite dehydration. Which hormone's action should be considered?",
+    "options": [
+      "ADH",
+      "Insulin",
+      "Glucagon",
+      "Thyroxine"
+    ],
+    "answer": 0,
+    "explanation": "ADH promotes renal water reabsorption; impaired ADH release or action can reduce urine-concentrating ability.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Urinary -F26- student",
+      "page": 48
+    }
+  },
+  {
+    "id": "urinary-system-slide-hard-006",
+    "lecture": "Urinary System",
+    "topic": "Renal filtration and regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A renal corpuscle is damaged. Which pair of structures is most directly involved in the initial filtration of blood?",
+    "options": [
+      "Glomerulus and glomerular capsule",
+      "Loop of Henle and collecting duct only",
+      "Ureter and bladder",
+      "Renal pelvis and urethra"
+    ],
+    "answer": 0,
+    "explanation": "The renal corpuscle consists of the glomerulus and glomerular (Bowman’s) capsule, where filtration begins.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Urinary -F26- student",
+      "page": 22
+    }
+  },
+  {
+    "id": "urinary-system-slide-hard-007",
+    "lecture": "Urinary System",
+    "topic": "Renal filtration and regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A kidney responds to low blood pressure by releasing a hormone that supports blood pressure regulation. Which hormone is produced by the kidney?",
+    "options": [
+      "Erythropoietin",
+      "Insulin",
+      "Thyroxine",
+      "Melatonin"
+    ],
+    "answer": 0,
+    "explanation": "The kidneys produce erythropoietin, which stimulates red blood cell production; renal regulation also involves renin release.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Urinary -F26- student",
+      "page": 7
+    }
+  },
+  {
+    "id": "urinary-system-slide-hard-008",
+    "lecture": "Urinary System",
+    "topic": "Renal filtration and regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient loses large amounts of water and becomes hypotensive. Which renal response helps restore circulating volume?",
+    "options": [
+      "Increasing water conservation",
+      "Increasing water loss in urine",
+      "Stopping all tubular reabsorption",
+      "Converting urine into plasma"
+    ],
+    "answer": 0,
+    "explanation": "The kidneys can conserve water, including through ADH-mediated reabsorption, helping support blood volume and pressure.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Urinary -F26- student",
+      "page": 48
+    }
+  },
+  {
+    "id": "urinary-system-slide-hard-009",
+    "lecture": "Urinary System",
+    "topic": "Renal filtration and regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A nephron filters a substance freely, but none appears in the final urine. Which explanation is most plausible?",
+    "options": [
+      "It was completely reabsorbed",
+      "It was never in the blood",
+      "It was converted into an alveolus",
+      "It was secreted into the bladder and reabsorbed there"
+    ],
+    "answer": 0,
+    "explanation": "A filtered substance may be completely reabsorbed from tubular fluid back into the blood.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Urinary -F26- student",
+      "page": 48
+    }
+  },
+  {
+    "id": "urinary-system-slide-hard-010",
+    "lecture": "Urinary System",
+    "topic": "Renal filtration and regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A kidney must eliminate an unwanted substance that is not sufficiently removed by filtration alone. Which nephron process can add it to tubular fluid?",
+    "options": [
+      "Tubular secretion",
+      "Tubular reabsorption",
+      "Glomerular capsule expansion",
+      "Urinary storage"
+    ],
+    "answer": 0,
+    "explanation": "Tubular secretion moves substances from blood into the tubule, contributing to elimination.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Urinary -F26- student",
+      "page": 48
+    }
+  },
+  {
+    "id": "acid-base-balance-slide-hard-001",
+    "lecture": "Acid-Base Balance",
+    "topic": "Clinical interpretation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has pH 7.25 and PCO2 62 mmHg. Which primary disorder is most consistent with these values?",
+    "options": [
+      "Respiratory acidosis",
+      "Respiratory alkalosis",
+      "Metabolic alkalosis",
+      "Normal acid-base status"
+    ],
+    "answer": 0,
+    "explanation": "The pH is low (acidosis) and PCO2 is elevated. The CO2 change explains the direction of the pH change, indicating respiratory acidosis. The lecture uses this type of blood-gas interpretation.",
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance - F26-Student",
+      "page": 44
+    }
+  },
+  {
+    "id": "acid-base-balance-slide-hard-002",
+    "lecture": "Acid-Base Balance",
+    "topic": "Acid-base interpretation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A blood gas shows pH 7.28 and elevated PCO2. Which primary disorder best explains the low pH?",
+    "options": [
+      "Respiratory acidosis",
+      "Respiratory alkalosis",
+      "Metabolic alkalosis",
+      "Normal acid-base status"
+    ],
+    "answer": 0,
+    "explanation": "A low pH indicates acidosis; elevated CO2 can drive the pH down, indicating a respiratory primary disturbance.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance - F26-Student",
+      "page": 26
+    }
+  },
+  {
+    "id": "acid-base-balance-slide-hard-003",
+    "lecture": "Acid-Base Balance",
+    "topic": "Acid-base interpretation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has pH 7.50 with a reduced PCO2. Which primary disorder is most consistent with the direction of these values?",
+    "options": [
+      "Respiratory acidosis",
+      "Respiratory alkalosis",
+      "Metabolic acidosis",
+      "Metabolic alkalosis"
+    ],
+    "answer": 1,
+    "explanation": "A high pH indicates alkalosis; reduced CO2 removes acid from the carbonic acid system, supporting respiratory alkalosis.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance - F26-Student",
+      "page": 29
+    }
+  },
+  {
+    "id": "acid-base-balance-slide-hard-004",
+    "lecture": "Acid-Base Balance",
+    "topic": "Acid-base interpretation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has low pH and low bicarbonate after severe diarrhoea. Which disorder is most likely?",
+    "options": [
+      "Metabolic acidosis",
+      "Respiratory acidosis",
+      "Metabolic alkalosis",
+      "Respiratory alkalosis"
+    ],
+    "answer": 0,
+    "explanation": "Diarrhoea can cause bicarbonate loss; low bicarbonate with low pH is consistent with metabolic acidosis.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance - F26-Student",
+      "page": 30
+    }
+  },
+  {
+    "id": "acid-base-balance-slide-hard-005",
+    "lecture": "Acid-Base Balance",
+    "topic": "Acid-base interpretation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient hyperventilates and removes excess CO2. What direction does blood pH tend to move?",
+    "options": [
+      "Downward because CO2 loss increases H+",
+      "Upward because CO2 loss reduces H+",
+      "No change because CO2 is unrelated to pH",
+      "To exactly 7.00 in all cases"
+    ],
+    "answer": 1,
+    "explanation": "Lower CO2 shifts the carbonic acid equilibrium, tending to reduce hydrogen ion concentration and raise pH.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance - F26-Student",
+      "page": 31
+    }
+  },
+  {
+    "id": "acid-base-balance-slide-hard-006",
+    "lecture": "Acid-Base Balance",
+    "topic": "Acid-base interpretation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A buffer is added to a solution before a large acid load. What is its immediate contribution?",
+    "options": [
+      "It prevents any pH change permanently",
+      "It resists a rapid change in pH",
+      "It removes all acids from the body",
+      "It replaces renal compensation"
+    ],
+    "answer": 1,
+    "explanation": "Buffers act rapidly by accepting or releasing hydrogen ions, limiting abrupt pH changes.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance - F26-Student",
+      "page": 23
+    }
+  },
+  {
+    "id": "acid-base-balance-slide-hard-007",
+    "lecture": "Acid-Base Balance",
+    "topic": "Acid-base interpretation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has pH 7.32, PCO2 30 mmHg and low bicarbonate. Which primary pattern best fits the values?",
+    "options": [
+      "Metabolic acidosis with respiratory compensation",
+      "Respiratory acidosis with metabolic compensation",
+      "Metabolic alkalosis",
+      "Respiratory alkalosis without a primary disorder"
+    ],
+    "answer": 0,
+    "explanation": "The low pH and low bicarbonate indicate metabolic acidosis; the reduced PCO2 is consistent with compensatory increased ventilation.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance - F26-Student",
+      "page": 28
+    }
+  },
+  {
+    "id": "acid-base-balance-slide-hard-008",
+    "lecture": "Acid-Base Balance",
+    "topic": "Acid-base interpretation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has pH 7.48, high bicarbonate and elevated PCO2. Which interpretation is most consistent?",
+    "options": [
+      "Metabolic alkalosis with respiratory compensation",
+      "Respiratory alkalosis with renal compensation",
+      "Metabolic acidosis",
+      "Respiratory acidosis"
+    ],
+    "answer": 0,
+    "explanation": "The high pH and high bicarbonate indicate metabolic alkalosis; increased PCO2 can reflect compensatory hypoventilation.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance - F26-Student",
+      "page": 28
+    }
+  },
+  {
+    "id": "acid-base-balance-slide-hard-009",
+    "lecture": "Acid-Base Balance",
+    "topic": "Acid-base interpretation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Which system responds most immediately to limit a sudden change in hydrogen ion concentration?",
+    "options": [
+      "Chemical buffer systems",
+      "Renal adjustment only",
+      "Bone marrow",
+      "Digestive peristalsis"
+    ],
+    "answer": 0,
+    "explanation": "Chemical buffers act immediately; respiratory and renal mechanisms provide additional regulation over different time scales.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance - F26-Student",
+      "page": 45
+    }
+  },
+  {
+    "id": "acid-base-balance-slide-hard-010",
+    "lecture": "Acid-Base Balance",
+    "topic": "Acid-base interpretation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has persistent acid-base disturbance over several days. Which organ system provides the slower compensatory adjustment by changing H+ secretion and bicarbonate handling?",
+    "options": [
+      "Respiratory system",
+      "Kidneys",
+      "Skin",
+      "Skeletal muscles only"
+    ],
+    "answer": 1,
+    "explanation": "The kidneys provide slower compensation by altering hydrogen ion secretion and bicarbonate reabsorption or generation.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Acid-Base Balance - F26-Student",
+      "page": 28
+    }
+  },
+  {
+    "id": "digestive-system-slide-hard-001",
+    "lecture": "Digestive System",
+    "topic": "Digestion and absorption",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has reduced villus and microvillus surface area. Which consequence is most directly expected?",
+    "options": [
+      "Reduced absorptive surface area in the small intestine",
+      "Failure of food ingestion in the mouth",
+      "Loss of peristalsis in the oesophagus only",
+      "Inability to produce bile in the liver"
+    ],
+    "answer": 0,
+    "explanation": "Villi and microvilli greatly increase small-intestinal surface area, supporting nutrient absorption.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Digestive -F26- Student",
+      "page": 59
+    }
+  },
+  {
+    "id": "digestive-system-slide-hard-002",
+    "lecture": "Digestive System",
+    "topic": "Digestion and absorption",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A bolus moves along the oesophagus through coordinated involuntary smooth-muscle waves. Which process is responsible?",
+    "options": [
+      "Segmentation only",
+      "Peristalsis",
+      "Filtration",
+      "Emulsification"
+    ],
+    "answer": 1,
+    "explanation": "Peristalsis is a wave-like pattern of involuntary smooth-muscle contraction that propels material through the tract.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Digestive -F26- Student",
+      "page": 25
+    }
+  },
+  {
+    "id": "digestive-system-slide-hard-003",
+    "lecture": "Digestive System",
+    "topic": "Digestion and absorption",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A digestive structure is a continuous tube extending from mouth to anus. Which classification applies?",
+    "options": [
+      "Accessory organ",
+      "Alimentary canal",
+      "Endocrine gland",
+      "Lymphatic vessel"
+    ],
+    "answer": 1,
+    "explanation": "The alimentary canal is the continuous digestive tube from mouth to anus; accessory organs assist digestion but are not part of the tube.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Digestive -F26- Student",
+      "page": 8
+    }
+  },
+  {
+    "id": "digestive-system-slide-hard-004",
+    "lecture": "Digestive System",
+    "topic": "Digestion and absorption",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has impaired bile delivery to the small intestine. Which digestive task is most directly affected?",
+    "options": [
+      "Emulsification of dietary fats",
+      "Breakdown of proteins into amino acids by pepsin only",
+      "Absorption of water in the colon only",
+      "Peristalsis in the oesophagus"
+    ],
+    "answer": 0,
+    "explanation": "Bile emulsifies fats, increasing their surface area for digestive enzyme action.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Digestive -F26- Student",
+      "page": 59
+    }
+  },
+  {
+    "id": "digestive-system-slide-hard-005",
+    "lecture": "Digestive System",
+    "topic": "Digestion and absorption",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A digestive tract biopsy shows damage to the innermost layer containing epithelium and involved in secretion and absorption. Which layer is damaged?",
+    "options": [
+      "Serosa",
+      "Muscularis externa",
+      "Mucosa",
+      "Adventitia"
+    ],
+    "answer": 2,
+    "explanation": "The mucosa is the innermost GI tract layer and contains the epithelial lining involved in secretion and absorption.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Digestive -F26- Student",
+      "page": 31
+    }
+  },
+  {
+    "id": "digestive-system-slide-hard-006",
+    "lecture": "Digestive System",
+    "topic": "Digestion and absorption",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient can mechanically and chemically digest food in the oral cavity, but nutrient absorption is not occurring there according to the lecture. Which statement follows?",
+    "options": [
+      "Digestion and absorption are identical processes",
+      "The oral cavity participates in digestion without serving as a site of nutrient absorption in this course framing",
+      "All nutrient absorption occurs in the mouth",
+      "The oral cavity is an accessory gland"
+    ],
+    "answer": 1,
+    "explanation": "The lecture distinguishes digestion from absorption and states that no absorption occurs in the oral cavity.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Digestive -F26- Student",
+      "page": 14
+    }
+  },
+  {
+    "id": "digestive-system-slide-hard-007",
+    "lecture": "Digestive System",
+    "topic": "Digestion and absorption",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has impaired large-intestinal function. Which change is most likely based on its major role?",
+    "options": [
+      "Reduced water and electrolyte absorption",
+      "Failure to produce pancreatic enzymes",
+      "Loss of bile synthesis",
+      "Failure of oxygen diffusion"
+    ],
+    "answer": 0,
+    "explanation": "The large intestine absorbs water and electrolytes and compacts indigestible material into faeces.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Digestive -F26- Student",
+      "page": 76
+    }
+  },
+  {
+    "id": "digestive-system-slide-hard-008",
+    "lecture": "Digestive System",
+    "topic": "Digestion and absorption",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A food molecule is a protein. Which final absorbable building blocks are expected after digestion?",
+    "options": [
+      "Monosaccharides",
+      "Fatty acids and glycerol",
+      "Amino acids",
+      "Nucleotides only"
+    ],
+    "answer": 2,
+    "explanation": "Proteins are digested into amino acids, which can be absorbed.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Digestive -F26- Student",
+      "page": 59
+    }
+  },
+  {
+    "id": "digestive-system-slide-hard-009",
+    "lecture": "Digestive System",
+    "topic": "Digestion and absorption",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A food molecule is a lipid. Which breakdown products are identified in the lecture?",
+    "options": [
+      "Amino acids",
+      "Monosaccharides",
+      "Fatty acids and glycerol",
+      "Glycogen and glucose only"
+    ],
+    "answer": 2,
+    "explanation": "The lecture identifies fatty acids and glycerol as lipid breakdown products.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Digestive -F26- Student",
+      "page": 4
+    }
+  },
+  {
+    "id": "digestive-system-slide-hard-010",
+    "lecture": "Digestive System",
+    "topic": "Digestion and absorption",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has normal digestion but impaired movement of intestinal contents. Which process is most directly affected?",
+    "options": [
+      "Peristalsis",
+      "Hematopoiesis",
+      "Glomerular filtration",
+      "Synaptic summation"
+    ],
+    "answer": 0,
+    "explanation": "Peristalsis propels contents along the digestive tract through coordinated smooth-muscle contraction.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Digestive -F26- Student",
+      "page": 25
+    }
+  },
+  {
+    "id": "reproductive-systems-slide-hard-001",
+    "lecture": "Reproductive Systems",
+    "topic": "Reproductive anatomy and hormonal control",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A cell formed through meiosis is destined to participate in fertilization. Which chromosome number should it contain in humans?",
+    "options": [
+      "46",
+      "23",
+      "92",
+      "44"
+    ],
+    "answer": 1,
+    "explanation": "Human gametes are haploid and contain 23 chromosomes; fertilization restores the diploid number.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Reproduction -F26- STUDENT",
+      "page": 4
+    }
+  },
+  {
+    "id": "reproductive-systems-slide-hard-002",
+    "lecture": "Reproductive Systems",
+    "topic": "Reproductive anatomy and hormonal control",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A testicular biopsy shows cells located between seminiferous tubules. Which hormone do these cells produce?",
+    "options": [
+      "Testosterone",
+      "Progesterone",
+      "Insulin",
+      "ADH"
+    ],
+    "answer": 0,
+    "explanation": "Interstitial (Leydig) cells lie between seminiferous tubules and secrete testosterone.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Reproduction -F26- STUDENT",
+      "page": 15
+    }
+  },
+  {
+    "id": "reproductive-systems-slide-hard-003",
+    "lecture": "Reproductive Systems",
+    "topic": "Reproductive anatomy and hormonal control",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A hormone stimulates Leydig cells to secrete testosterone. Which anterior pituitary hormone is responsible?",
+    "options": [
+      "FSH",
+      "LH",
+      "ADH",
+      "Prolactin"
+    ],
+    "answer": 1,
+    "explanation": "LH stimulates Leydig cells to produce testosterone; FSH supports spermatogenesis.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Reproduction -F26- STUDENT",
+      "page": 29
+    }
+  },
+  {
+    "id": "reproductive-systems-slide-hard-004",
+    "lecture": "Reproductive Systems",
+    "topic": "Reproductive anatomy and hormonal control",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has impaired sperm production despite normal testosterone secretion by Leydig cells. Which hormone's action is most directly associated with stimulation of spermatogenesis in the lecture?",
+    "options": [
+      "FSH",
+      "LH",
+      "Oxytocin",
+      "Progesterone"
+    ],
+    "answer": 0,
+    "explanation": "FSH from the anterior pituitary stimulates spermatogenesis, while LH stimulates Leydig-cell testosterone secretion.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Reproduction -F26- STUDENT",
+      "page": 33
+    }
+  },
+  {
+    "id": "reproductive-systems-slide-hard-005",
+    "lecture": "Reproductive Systems",
+    "topic": "Reproductive anatomy and hormonal control",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Sperm are produced in the testes and then undergo maturation as they pass through which structure?",
+    "options": [
+      "Epididymis",
+      "Seminal vesicle",
+      "Prostate gland",
+      "Urethral meatus"
+    ],
+    "answer": 0,
+    "explanation": "Sperm are produced in seminiferous tubules and mature as they pass through the epididymis.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Reproduction -F26- STUDENT",
+      "page": 35
+    }
+  },
+  {
+    "id": "reproductive-systems-slide-hard-006",
+    "lecture": "Reproductive Systems",
+    "topic": "Reproductive anatomy and hormonal control",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has reduced fructose contribution to semen. Which accessory gland is most likely impaired?",
+    "options": [
+      "Seminal vesicles",
+      "Thyroid gland",
+      "Adrenal cortex",
+      "Thymus"
+    ],
+    "answer": 0,
+    "explanation": "Seminal vesicles contribute fructose-rich fluid that supports sperm.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Reproduction -F26- STUDENT",
+      "page": 48
+    }
+  },
+  {
+    "id": "reproductive-systems-slide-hard-007",
+    "lecture": "Reproductive Systems",
+    "topic": "Reproductive anatomy and hormonal control",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A uterine biopsy shows a damaged muscular layer responsible for contractions. Which layer is affected?",
+    "options": [
+      "Endometrium",
+      "Myometrium",
+      "Perimetrium",
+      "Epidermis"
+    ],
+    "answer": 1,
+    "explanation": "The myometrium is the smooth-muscle layer of the uterine wall and generates contractions.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Reproduction -F26- STUDENT",
+      "page": 79
+    }
+  },
+  {
+    "id": "reproductive-systems-slide-hard-008",
+    "lecture": "Reproductive Systems",
+    "topic": "Reproductive anatomy and hormonal control",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "An embryo cannot implant because the uterine lining is not appropriately prepared. Which layer is the site of implantation?",
+    "options": [
+      "Myometrium",
+      "Endometrium",
+      "Perimetrium",
+      "Cervical cartilage"
+    ],
+    "answer": 1,
+    "explanation": "The endometrium is the uterine lining and the normal site of implantation.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Reproduction -F26- STUDENT",
+      "page": 76
+    }
+  },
+  {
+    "id": "reproductive-systems-slide-hard-009",
+    "lecture": "Reproductive Systems",
+    "topic": "Reproductive anatomy and hormonal control",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "After ovulation, a hormone supports the secretory endometrium in preparation for possible implantation. Which hormone is involved?",
+    "options": [
+      "Progesterone",
+      "Testosterone",
+      "ADH",
+      "Glucagon"
+    ],
+    "answer": 0,
+    "explanation": "Progesterone, primarily from the corpus luteum after ovulation, supports the secretory endometrium.",
+    "optionExplanations": [
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Reproduction -F26- STUDENT",
+      "page": 96
+    }
+  },
+  {
+    "id": "reproductive-systems-slide-hard-010",
+    "lecture": "Reproductive Systems",
+    "topic": "Reproductive anatomy and hormonal control",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A cycle is being monitored for the event associated with a surge in LH. What event is expected?",
+    "options": [
+      "Menstruation only",
+      "Ovulation",
+      "Sperm maturation",
+      "Implantation"
+    ],
+    "answer": 1,
+    "explanation": "The lecture links the LH surge with ovulation, the release of an oocyte from the ovary.",
+    "optionExplanations": [
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Correct. This choice matches the physiological/anatomical relationship described.",
+      "Not the best answer. It does not fit the relationship or structure being tested. ",
+      "Not the best answer. It does not fit the relationship or structure being tested. "
+    ],
+    "source": {
+      "file": "ANAT1009 - Reproduction -F26- STUDENT",
+      "page": 86
+    }
   }
 ]
