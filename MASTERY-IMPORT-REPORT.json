@@ -1,0 +1,101 @@
+{
+  "version": "v10",
+  "original_question_count": 379,
+  "source_question_count": 100,
+  "added_question_count": 90,
+  "final_question_count": 469,
+  "excluded_duplicates": {
+    "Cardiovascular Q9": "Type A/Type B transfusion incompatibility duplicates an existing item.",
+    "Cardiovascular Q11": "Chordae tendineae function duplicates an existing item.",
+    "Cardiovascular Q12": "Coronary artery origin duplicates an existing item.",
+    "Cardiovascular Q13": "Intercalated-disc structures duplicate an existing item.",
+    "Cardiovascular Q20": "ANP response to increased blood pressure duplicates an existing item.",
+    "Lymphatic System Q28": "Right lymphatic duct drainage territory duplicates an existing item.",
+    "Lymphatic System Q36": "Lymph-node outer cortex/nodules duplicates an existing item.",
+    "Lymphatic System Q38": "Peyer's patch location/function duplicates an existing item.",
+    "Digestive System Q64": "Oral-cavity absorption duplicates an existing item.",
+    "Reproductive System Q84": "Sertoli-cell support function duplicates an existing item."
+  },
+  "source_questions_with_duplicate_options_repaired": 70,
+  "added_by_body_system": {
+    "Cardiovascular System": 15,
+    "Lymphatic System": 17,
+    "Urinary System": 20,
+    "Digestive System": 19,
+    "Reproductive Systems": 19
+  },
+  "blueprint_pools": [
+    {
+      "category": "Introduction",
+      "required": 5,
+      "available": 26,
+      "topic_labels": 10
+    },
+    {
+      "category": "Tissues, skin & membranes",
+      "required": 4,
+      "available": 26,
+      "topic_labels": 10
+    },
+    {
+      "category": "Skeletal + Muscular",
+      "required": 6,
+      "available": 50,
+      "topic_labels": 22
+    },
+    {
+      "category": "Nervous",
+      "required": 11,
+      "available": 54,
+      "topic_labels": 25
+    },
+    {
+      "category": "Respiratory + Acid-Base",
+      "required": 9,
+      "available": 51,
+      "topic_labels": 27
+    },
+    {
+      "category": "Cardiovascular",
+      "required": 21,
+      "available": 63,
+      "topic_labels": 29
+    },
+    {
+      "category": "Lymphatic",
+      "required": 7,
+      "available": 41,
+      "topic_labels": 19
+    },
+    {
+      "category": "Endocrine",
+      "required": 14,
+      "available": 27,
+      "topic_labels": 16
+    },
+    {
+      "category": "Digestive",
+      "required": 13,
+      "available": 44,
+      "topic_labels": 25
+    },
+    {
+      "category": "Urinary",
+      "required": 7,
+      "available": 45,
+      "topic_labels": 30
+    },
+    {
+      "category": "Reproductive",
+      "required": 13,
+      "available": 42,
+      "topic_labels": 24
+    }
+  ],
+  "within_added_bank_high_similarity_prompt_pairs": [],
+  "content_corrections": [
+    "Changed the Paneth-cell question to describe secretion of lysozyme and antimicrobial peptides; Paneth cells are secretory cells, not phagocytes.",
+    "Generalized the large-intestinal microbiota vitamin statement to vitamin K and some B vitamins.",
+    "Qualified the sperm concentration threshold as course-reference material and noted clinical thresholds can vary."
+  ]
+}

@@ -7584,5 +7584,1715 @@
       "file": "ANAT1009 - Cardio - F26- Student",
       "page": 156
     }
+  },
+  {
+    "id": "cv-mastery-001",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood composition",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which statement accurately describes the normal composition and classification of human blood?",
+    "options": [
+      "It is an epithelial tissue composed of 55% formed elements and 45% plasma",
+      "It is a fluid connective tissue composed of 45% plasma and 55% formed elements",
+      "It is a loose connective tissue composed of equal parts serum, platelets, and erythrocytes",
+      "It is a fluid connective tissue composed of 55% plasma and 45% formed elements"
+    ],
+    "answer": 3,
+    "explanation": "It is a fluid connective tissue composed of 55% plasma and 45% formed elements.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "cv-mastery-002",
+    "lecture": "Cardiovascular System",
+    "topic": "Plasma proteins",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which plasma protein accounts for the largest percentage (approximately 58%) of total plasma proteins?",
+    "options": [
+      "Globulins",
+      "Prothrombin",
+      "Albumins",
+      "Fibrinogen"
+    ],
+    "answer": 2,
+    "explanation": "Albumins.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "cv-mastery-003",
+    "lecture": "Cardiovascular System",
+    "topic": "Hematopoiesis",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "What are the two sequential steps of hematopoiesis in red bone marrow?",
+    "options": [
+      "Vasoconstriction followed by coagulation",
+      "Proliferation followed by differentiation",
+      "Differentiation followed by proliferation",
+      "Apoptosis followed by erythropoiesis"
+    ],
+    "answer": 1,
+    "explanation": "Proliferation followed by differentiation.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "cv-mastery-004",
+    "lecture": "Cardiovascular System",
+    "topic": "Erythrocytes",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Why are mature erythrocytes unable to repair damaged proteins or divide, limiting their lifespan to roughly 120 days?",
+    "options": [
+      "They lack a nucleus and cellular organelles",
+      "They retain a nucleus but lose hemoglobin during maturation.",
+      "They lack hemoglobin and carbonic anhydrase",
+      "They remain exclusively inside the splenic red pulp"
+    ],
+    "answer": 0,
+    "explanation": "They lack a nucleus and cellular organelles.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "cv-mastery-005",
+    "lecture": "Cardiovascular System",
+    "topic": "Leukocytes",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which white blood cell is the most abundant in normal blood, acts as the first phagocyte to arrive at an acute bacterial infection, and dies to form pus?",
+    "options": [
+      "Lymphocyte",
+      "Monocyte",
+      "Eosinophil",
+      "Neutrophil (PMN)"
+    ],
+    "answer": 3,
+    "explanation": "Neutrophil (PMN).",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "cv-mastery-006",
+    "lecture": "Cardiovascular System",
+    "topic": "Leukocytes",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which leukocyte increases during parasitic worm infections and helps limit hypersensitivity by degrading histamine and immune complexes?",
+    "options": [
+      "Neutrophil",
+      "Monocyte",
+      "Eosinophil",
+      "Basophil"
+    ],
+    "answer": 2,
+    "explanation": "Eosinophil.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "cv-mastery-007",
+    "lecture": "Cardiovascular System",
+    "topic": "Hemostasis",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "During platelet plug formation, activated platelets degranulate and release ADP and serotonin. What are their respective roles?",
+    "options": [
+      "ADP blocks prostacyclin synthesis, while serotonin dilates systemic arterioles",
+      "ADP recruits and activates more platelets, while serotonin enhances vascular spasm",
+      "ADP dissolves fibrin threads, while serotonin inhibits platelet aggregation",
+      "ADP activates plasminogen, while serotonin triggers extrinsic clotting"
+    ],
+    "answer": 1,
+    "explanation": "ADP recruits and activates more platelets, while serotonin enhances vascular spasm.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "cv-mastery-008",
+    "lecture": "Cardiovascular System",
+    "topic": "Hemostasis",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "How do healthy endothelial cells prevent unwanted clot formation inside intact blood vessels?",
+    "options": [
+      "They secrete prostacyclin to oppose platelet adhesion",
+      "They continuously release tissue factor to activate coagulation in intact vessels.",
+      "They release tissue thromboplastin (Factor III) continuously",
+      "They secrete fibrinogen to prevent platelet aggregation"
+    ],
+    "answer": 0,
+    "explanation": "They secrete prostacyclin to oppose platelet adhesion.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "cv-mastery-010",
+    "lecture": "Cardiovascular System",
+    "topic": "Blood flow through the heart",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Which sequence traces a drop of blood accurately from the right atrium to the systemic aorta?",
+    "options": [
+      "Right atrium → tricuspid valve → right ventricle → aortic valve → pulmonary trunk → left atrium → bicuspid valve → left ventricle → pulmonary valve → aorta",
+      "Right atrium → tricuspid valve → left atrium → bicuspid valve → left ventricle → pulmonary valve → lungs → right ventricle → aortic valve → aorta",
+      "Right atrium → tricuspid valve → right ventricle → pulmonary valve → pulmonary trunk/lungs → pulmonary veins → left atrium → bicuspid valve → left ventricle → aortic valve → aorta",
+      "Right atrium → bicuspid valve → right ventricle → aortic valve → lungs → pulmonary veins → left atrium → tricuspid valve → left ventricle → pulmonary valve → aorta"
+    ],
+    "answer": 2,
+    "explanation": "Right atrium → tricuspid valve → right ventricle → pulmonary valve → pulmonary trunk/lungs → pulmonary veins → left atrium → bicuspid valve → left ventricle → aortic valve → aorta.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "cv-mastery-014",
+    "lecture": "Cardiovascular System",
+    "topic": "Cardiac conduction",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "If the sinoatrial (SA) node is damaged and fails to fire, which structure normally takes over as the backup pacemaker and at what intrinsic rate?",
+    "options": [
+      "Purkinje fibers at 80–100 beats per minute",
+      "Bundle of His at 15–20 beats per minute",
+      "Atrioventricular (AV) node at 40–60 beats per minute",
+      "The Purkinje fibres take over as pacemaker at 80–100 beats per minute."
+    ],
+    "answer": 2,
+    "explanation": "Atrioventricular (AV) node at 40–60 beats per minute.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "cv-mastery-015",
+    "lecture": "Cardiovascular System",
+    "topic": "Cardiac action potentials",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "What ion movement creates the prolonged plateau phase of a contractile cardiac muscle action potential, and why is this phase functionally critical?",
+    "options": [
+      "Ca2+ pumping into the SR; it speeds up ventricular relaxation",
+      "Slow Ca2+ influx balancing K+ efflux; it sustains contraction and prevents tetany",
+      "Rapid Na+ influx alone; it shortens the refractory period to allow summation",
+      "K+ influx balancing Cl- efflux; it triggers pacemaker automaticity"
+    ],
+    "answer": 1,
+    "explanation": "Slow Ca2+ influx balancing K+ efflux; it sustains contraction and prevents tetany.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "cv-mastery-016",
+    "lecture": "Cardiovascular System",
+    "topic": "Electrocardiogram",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "On a normal electrocardiogram (ECG), what electrical event does the QRS complex represent, and what mechanical event follows immediately after?",
+    "options": [
+      "Ventricular depolarization (and atrial repolarization), followed by ventricular systole",
+      "Atrial depolarization, followed by atrial diastole",
+      "Ventricular repolarization, followed by isovolumetric relaxation",
+      "Atrial repolarization, followed by semilunar valve closure"
+    ],
+    "answer": 0,
+    "explanation": "Ventricular depolarization (and atrial repolarization), followed by ventricular systole.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "cv-mastery-017",
+    "lecture": "Cardiovascular System",
+    "topic": "Cardiac output",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient's heart rate is 80 bpm, end-diastolic volume (EDV) is 130 mL, and end-systolic volume (ESV) is 60 mL. What is the patient's cardiac output (CO)?",
+    "options": [
+      "10,400 mL/min",
+      "4,800 mL/min",
+      "70 mL/min",
+      "5,600 mL/min"
+    ],
+    "answer": 3,
+    "explanation": "5,600 mL/min.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "cv-mastery-018",
+    "lecture": "Cardiovascular System",
+    "topic": "Heart sounds",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "What produces the 'lubb' and 'dupp' heart sounds heard during auscultation?",
+    "options": [
+      "'Lubb' is blood rushing through the SA node; 'dupp' is ventricular filling",
+      "'Lubb' is papillary muscle contraction; 'dupp' is chordae tendineae snap",
+      "'Lubb' is closure of the AV valves at the start of ventricular systole; 'dupp' is closure of the semilunar valves at the start of ventricular diastole",
+      "'Lubb' is closure of the semilunar valves; 'dupp' is closure of the AV valves"
+    ],
+    "answer": 2,
+    "explanation": "'Lubb' is closure of the AV valves at the start of ventricular systole; 'dupp' is closure of the semilunar valves at the start of ventricular diastole.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "cv-mastery-019",
+    "lecture": "Cardiovascular System",
+    "topic": "Capillary exchange",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "At the arterial end of a systemic capillary, which force dominates to drive bulk-flow filtration of fluid out into the interstitial space?",
+    "options": [
+      "Interstitial fluid osmotic pressure (IFOP)",
+      "Blood hydrostatic pressure (BHP)",
+      "Interstitial fluid hydrostatic pressure (IFHP).",
+      "Blood colloid osmotic pressure (BCOP)"
+    ],
+    "answer": 1,
+    "explanation": "Blood hydrostatic pressure (BHP).",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-021",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic functions",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which three primary physiological functions are performed by the human lymphatic system?",
+    "options": [
+      "Draining excess interstitial fluid, transporting dietary lipids, and carrying out immune responses",
+      "Filtering arterial blood plasma, synthesizing clotting factors, and storing glycogen",
+      "Producing surfactant, regulating blood pH via bicarbonate, and pumping systemic blood",
+      "Draining excess interstitial fluid, transporting dietary lipids, and producing red blood cells."
+    ],
+    "answer": 0,
+    "explanation": "Draining excess interstitial fluid, transporting dietary lipids, and carrying out immune responses.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-022",
+    "lecture": "Lymphatic System",
+    "topic": "Lymph formation",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Approximately how much fluid remains in the interstitial spaces over the course of a day and must be drained by the lymphatic system to prevent tissue pressure buildup?",
+    "options": [
+      "30 L",
+      "0.5 L",
+      "3 L",
+      "180 L"
+    ],
+    "answer": 2,
+    "explanation": "3 L.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-023",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic circulation",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which group of vitamins is absorbed alongside dietary lipids by intestinal lacteals and transported through the lymphatic system?",
+    "options": [
+      "Vitamin C and folic acid",
+      "Vitamins A, D, E, and K",
+      "Water-soluble vitamins B and C.",
+      "Vitamins B1, B2, B6, and B12"
+    ],
+    "answer": 1,
+    "explanation": "Vitamins A, D, E, and K.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-024",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic capillaries",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which structural feature of lymphatic capillaries prevents them from collapsing when surrounding interstitial fluid pressure rises?",
+    "options": [
+      "Anchoring filaments attaching endothelial cells to surrounding connective tissue",
+      "Thick muscular walls with valves that actively pump fluid inward.",
+      "Thick smooth muscle tunics with elastic laminae",
+      "Fenestrated basement membranes lined by podocytes"
+    ],
+    "answer": 0,
+    "explanation": "Anchoring filaments attaching endothelial cells to surrounding connective tissue.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-025",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic capillaries",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which body tissues lack lymphatic capillaries?",
+    "options": [
+      "Avascular tissues such as cartilage, the epidermis, and the cornea",
+      "Skeletal muscle, dermis, and small intestinal villi",
+      "Lung parenchyma, kidney cortex, and peripheral nerves",
+      "Highly vascular tissues such as skeletal muscle, dermis, and lung parenchyma."
+    ],
+    "answer": 0,
+    "explanation": "Avascular tissues such as cartilage, the epidermis, and the cornea.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-026",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic capillaries",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "How do overlapping endothelial cells in lymphatic capillaries ensure one-way entry of interstitial fluid without backflow?",
+    "options": [
+      "Active sodium-potassium pumps force lymph inward against pressure gradients",
+      "Tight junctions seal permanently once interstitial fluid enters",
+      "Higher interstitial pressure pushes the flaps inward to open, while higher internal lymph pressure forces the flaps shut",
+      "Lymphatic capillaries use active pumps to pull fluid inward regardless of pressure gradients."
+    ],
+    "answer": 2,
+    "explanation": "Higher interstitial pressure pushes the flaps inward to open, while higher internal lymph pressure forces the flaps shut.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-027",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic circulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "What is the correct sequence of lymph flow from tissue spaces back to the venous bloodstream?",
+    "options": [
+      "Lymphatic trunks → lymphatic capillaries → lymph nodes → collecting vessels → vena cava",
+      "Lymphatic capillaries → collecting lymphatic vessels → lymph nodes → lymphatic trunks → lymphatic ducts → subclavian veins",
+      "Lymphatic capillaries → lymphatic trunks → collecting lymphatic vessels → lymph nodes → subclavian veins → thoracic duct",
+      "Collecting lymphatic vessels → lymphatic capillaries → thoracic duct → lymph nodes → jugular veins"
+    ],
+    "answer": 1,
+    "explanation": "Lymphatic capillaries → collecting lymphatic vessels → lymph nodes → lymphatic trunks → lymphatic ducts → subclavian veins.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-029",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic ducts",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which lymphatic trunks unite to form the cisterna chyli at the inferior origin of the thoracic duct?",
+    "options": [
+      "Left and right lumbar trunks and the intestinal trunk",
+      "Bronchomediastinal, subclavian, and jugular trunks",
+      "Right and left thoracic trunks and the hepatic trunk",
+      "The right and left subclavian trunks and the intestinal trunk."
+    ],
+    "answer": 0,
+    "explanation": "Left and right lumbar trunks and the intestinal trunk.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-030",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic vessels",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Because the lymphatic system lacks a central pumping organ like the heart, which three mechanisms propel lymph forward toward the subclavian veins?",
+    "options": [
+      "Baroreceptor reflexes, cardiac systole, and arterial pulse waves",
+      "Ciliary beating, peristalsis of collecting vessels, and glomerular filtration",
+      "One-way lymphatic valves, the skeletal muscle pump, and the respiratory pump",
+      "Arterial pulse waves, cardiac systole, and baroreceptor reflexes."
+    ],
+    "answer": 2,
+    "explanation": "One-way lymphatic valves, the skeletal muscle pump, and the respiratory pump.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-031",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic disorders",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient infected with filarial worms develops severe chronic swelling (elephantiasis) of the lower limb. What is the direct physiological mechanism causing this edema?",
+    "options": [
+      "Constriction of the thoracic duct increases glomerular filtration rate",
+      "Obstruction of lymphatic vessels prevents drainage of excess interstitial fluid and proteins, raising interstitial fluid volume and pressure",
+      "Increased venous pressure forces red blood cells into the lymphatic capillaries.",
+      "Increased plasma albumin synthesis pulls excess fluid into the bloodstream"
+    ],
+    "answer": 1,
+    "explanation": "Obstruction of lymphatic vessels prevents drainage of excess interstitial fluid and proteins, raising interstitial fluid volume and pressure.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-032",
+    "lecture": "Lymphatic System",
+    "topic": "Antigen presentation",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which immune cell type resides in epithelial and lymphoid tissues, phagocytoses foreign pathogens, and migrates to lymph nodes to display antigen fragments to lymphocytes?",
+    "options": [
+      "Dendritic cell",
+      "Neutrophils that remain permanently attached to the epithelial basement membrane.",
+      "Erythrocyte",
+      "Megakaryocyte"
+    ],
+    "answer": 0,
+    "explanation": "Dendritic cell.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-033",
+    "lecture": "Lymphatic System",
+    "topic": "Lymphatic organs",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which distinction accurately contrasts primary lymphatic organs with secondary lymphatic organs and tissues?",
+    "options": [
+      "Primary organs are where B and T lymphocytes become immunocompetent, whereas secondary organs are where mature lymphocytes encounter antigens and mount immune responses",
+      "Primary organs filter lymph, whereas secondary organs produce all red blood cells",
+      "Primary organs are located only in the abdomen, whereas secondary organs are located only in the neck",
+      "Primary organs are where mature lymphocytes encounter antigens; secondary organs are where they first become immunocompetent."
+    ],
+    "answer": 0,
+    "explanation": "Primary organs are where B and T lymphocytes become immunocompetent, whereas secondary organs are where mature lymphocytes encounter antigens and mount immune responses.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-034",
+    "lecture": "Lymphatic System",
+    "topic": "Thymus",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which statement correctly describes the anatomy and developmental changes of the thymus gland?",
+    "options": [
+      "It enlarges throughout adulthood to store platelets and destroy aged red blood cells",
+      "It is located inferior to the kidneys and filters lymph from the lower extremities",
+      "It is largest in infancy, atrophies after puberty as functional tissue is replaced by fat, and programs T lymphocytes without directly fighting antigens",
+      "The thymus enlarges after puberty and remains fully active throughout adulthood."
+    ],
+    "answer": 2,
+    "explanation": "It is largest in infancy, atrophies after puberty as functional tissue is replaced by fat, and programs T lymphocytes without directly fighting antigens.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-035",
+    "lecture": "Lymphatic System",
+    "topic": "Lymph nodes",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "In a lymph node, why are there more afferent lymphatic vessels entering the convex surface than efferent lymphatic vessels exiting at the hilum?",
+    "options": [
+      "It allows lymph to bypass the cortex directly into the efferent vessels",
+      "It slows lymph flow through the sinuses, giving macrophages and lymphocytes adequate time to inspect and remove pathogens",
+      "Fewer afferent vessels increase pressure while numerous efferent vessels accelerate lymph drainage.",
+      "It increases lymph velocity through the medulla to prevent bacterial colonization"
+    ],
+    "answer": 1,
+    "explanation": "It slows lymph flow through the sinuses, giving macrophages and lymphocytes adequate time to inspect and remove pathogens.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-037",
+    "lecture": "Lymphatic System",
+    "topic": "Tonsils",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which structural feature of the tonsils helps trap inhaled or ingested bacteria so underlying lymphocytes can destroy them?",
+    "options": [
+      "Deep epithelial invaginations forming blind-ended tonsillar crypts",
+      "A thick fibrous capsule with trabeculae dividing lobules",
+      "Fenestrated sinusoidal capillaries lined by red pulp",
+      "Cilia lining tonsillar crypts sweep trapped bacteria directly into the bloodstream."
+    ],
+    "answer": 0,
+    "explanation": "Deep epithelial invaginations forming blind-ended tonsillar crypts.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-039",
+    "lecture": "Lymphatic System",
+    "topic": "Spleen",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which functional pairing accurately distinguishes the white pulp from the red pulp of the spleen?",
+    "options": [
+      "White pulp filters lymph from the lower limbs; red pulp produces surfactant",
+      "White pulp carries out immune functions via lymphocytes and macrophages around central arteries; red pulp disposes of worn-out RBCs and stores platelets",
+      "White pulp removes aged erythrocytes, while red pulp initiates adaptive immune responses.",
+      "White pulp stores platelets and breaks down hemoglobin; red pulp activates B cells in germinal centers"
+    ],
+    "answer": 1,
+    "explanation": "White pulp carries out immune functions via lymphocytes and macrophages around central arteries; red pulp disposes of worn-out RBCs and stores platelets.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "lymph-mastery-040",
+    "lecture": "Lymphatic System",
+    "topic": "Spleen",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient undergoes a surgical splenectomy following traumatic rupture in the left upper quadrant. Which physiological change is expected afterward?",
+    "options": [
+      "The liver and red bone marrow take over removal of aged erythrocytes, while circulating platelet counts may rise due to loss of the splenic platelet reservoir",
+      "The spleen is essential for all red blood cell production, so erythropoiesis ceases after removal.",
+      "Lymph drainage from the right arm stops completely",
+      "T-cell maturation ceases immediately throughout the body"
+    ],
+    "answer": 0,
+    "explanation": "The liver and red bone marrow take over removal of aged erythrocytes, while circulating platelet counts may rise due to loss of the splenic platelet reservoir.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-041",
+    "lecture": "Urinary System",
+    "topic": "Nitrogenous wastes",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which nitrogenous waste excreted by the kidneys is produced specifically from nucleic acid metabolism rather than amino acid or muscle metabolism?",
+    "options": [
+      "Uric acid",
+      "Urea",
+      "Creatinine",
+      "Bilirubin."
+    ],
+    "answer": 0,
+    "explanation": "Uric acid.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-042",
+    "lecture": "Urinary System",
+    "topic": "Renal anatomy",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which anatomical description accurately locates the adult human kidneys?",
+    "options": [
+      "Intraperitoneal organs suspended inside the pelvic cavity between S1 and S4",
+      "Thoracic organs located immediately superior to the diaphragm between T4 and T8",
+      "Retroperitoneal organs on the posterior abdominal wall between vertebrae T12 and L3",
+      "Retroperitoneal organs within the thoracic cavity between T4 and T8."
+    ],
+    "answer": 2,
+    "explanation": "Retroperitoneal organs on the posterior abdominal wall between vertebrae T12 and L3.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-043",
+    "lecture": "Urinary System",
+    "topic": "Renal anatomy",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "What is the correct order of the three protective connective tissue layers surrounding the kidney from innermost (directly on the kidney surface) to outermost?",
+    "options": [
+      "Adipose capsule → renal capsule → parietal peritoneum",
+      "Renal capsule → adipose capsule → renal fascia",
+      "Renal fascia → adipose capsule → renal capsule.",
+      "Renal capsule → renal fascia → adipose capsule."
+    ],
+    "answer": 1,
+    "explanation": "Renal capsule → adipose capsule → renal fascia.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-044",
+    "lecture": "Urinary System",
+    "topic": "Renal blood supply",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Approximately what percentage of renal blood flow is directed to the renal cortex, and why?",
+    "options": [
+      "About 90%, because the nephrons that filter blood and form urine reside in the cortex",
+      "About 10%, because most nephrons and filtration structures are located in the renal medulla.",
+      "About 10%, because the renal pelvis receives most of the arterial blood supply",
+      "About 50%, split evenly between the renal hilum and the ureters"
+    ],
+    "answer": 0,
+    "explanation": "About 90%, because the nephrons that filter blood and form urine reside in the cortex.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-045",
+    "lecture": "Urinary System",
+    "topic": "Urine flow",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Which sequence traces newly formed urine accurately from a collecting duct out of the kidney into the ureter?",
+    "options": [
+      "Collecting duct → papillary duct → renal papilla → minor calyx → major calyx → renal pelvis → ureter",
+      "Renal pelvis → major calyx → minor calyx → papillary duct → collecting duct → ureter",
+      "Minor calyx → collecting duct → renal papilla → major calyx → ureter → renal pelvis",
+      "Collecting duct → renal pelvis → papillary duct → minor calyx → ureter."
+    ],
+    "answer": 0,
+    "explanation": "Collecting duct → papillary duct → renal papilla → minor calyx → major calyx → renal pelvis → ureter.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-046",
+    "lecture": "Urinary System",
+    "topic": "Renal adaptation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "If a patient has one kidney surgically removed (uninephrectomy), how does the remaining healthy kidney respond over time?",
+    "options": [
+      "It generates millions of new nephrons until filtration reaches 200% of baseline",
+      "It stops filtering waste and shifts all excretion to the sweat glands",
+      "Its existing nephrons enlarge (hypertrophy) until the single kidney filters at about 80% of the normal two-kidney rate",
+      "The remaining kidney forms entirely new nephrons to restore the original nephron count."
+    ],
+    "answer": 2,
+    "explanation": "Its existing nephrons enlarge (hypertrophy) until the single kidney filters at about 80% of the normal two-kidney rate.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-047",
+    "lecture": "Urinary System",
+    "topic": "Glomerular filtration",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which three layers make up the glomerular filtration membrane that separates blood plasma from the capsular space?",
+    "options": [
+      "Brush-border microvilli, vasa recta endothelium, and macula densa",
+      "Fenestrated glomerular endothelium, basement membrane, and filtration slits between podocyte pedicels",
+      "The afferent arteriole, glomerular capillaries, and efferent arteriole.",
+      "Stratified squamous endothelium, smooth muscle layer, and parietal peritoneum"
+    ],
+    "answer": 1,
+    "explanation": "Fenestrated glomerular endothelium, basement membrane, and filtration slits between podocyte pedicels.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-048",
+    "lecture": "Urinary System",
+    "topic": "Glomerular filtration",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which structural feature of the glomerulus creates unusually high capillary blood pressure to drive glomerular filtration?",
+    "options": [
+      "The efferent arteriole has a much smaller diameter than the afferent arteriole",
+      "The efferent arteriole is wider than the afferent arteriole, allowing blood to leave more easily.",
+      "The afferent arteriole has a much smaller diameter than the efferent arteriole",
+      "The glomerulus is surrounded by a muscular sphincter that contracts during diastole"
+    ],
+    "answer": 0,
+    "explanation": "The efferent arteriole has a much smaller diameter than the afferent arteriole.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-049",
+    "lecture": "Urinary System",
+    "topic": "Juxtaglomerular apparatus",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "What are the two components of the juxtaglomerular apparatus (JGA), and how do they regulate glomerular filtration rate (GFR) and blood pressure?",
+    "options": [
+      "Macula densa cells in the ascending limb sense NaCl/water flow, and juxtaglomerular smooth muscle cells in the afferent arteriole release renin",
+      "Podocytes and mesangial cells sense glucose and release insulin",
+      "Principal cells and intercalated cells in the collecting duct release aldosterone and ADH",
+      "The renal pelvis and ureter detect sodium concentration and release renin."
+    ],
+    "answer": 0,
+    "explanation": "Macula densa cells in the ascending limb sense NaCl/water flow, and juxtaglomerular smooth muscle cells in the afferent arteriole release renin.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-050",
+    "lecture": "Urinary System",
+    "topic": "Glomerular filtration rate",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "What is the normal resting glomerular filtration rate (GFR) in an adult, and roughly how much total filtrate do both kidneys form per day?",
+    "options": [
+      "10–20 mL/min, producing about 1.5–2 L of filtrate per day",
+      "500–600 mL/min, producing about 700–800 L of filtrate per day",
+      "105–125 mL/min, producing about 150–180 L of filtrate per day",
+      "About 20–30 mL/min, producing approximately 30–40 L of filtrate per day."
+    ],
+    "answer": 2,
+    "explanation": "105–125 mL/min, producing about 150–180 L of filtrate per day.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-051",
+    "lecture": "Urinary System",
+    "topic": "Glomerular filtration rate",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "If glomerular filtration rate (GFR) becomes excessively high, what happens as filtrate rushes through the renal tubules?",
+    "options": [
+      "Glomerular filtration stops completely due to elevated tubular pressure",
+      "Fluid passes through the tubules too quickly for complete reabsorption, causing useful nutrients and ions to be lost in urine",
+      "Excessively slow tubular flow prevents reabsorption and causes all filtered water to be lost.",
+      "Tubular fluid remains stagnant for hours, causing 100% of urea to be reabsorbed"
+    ],
+    "answer": 1,
+    "explanation": "Fluid passes through the tubules too quickly for complete reabsorption, causing useful nutrients and ions to be lost in urine.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-052",
+    "lecture": "Urinary System",
+    "topic": "Renal blood flow",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "During extreme sympathetic nervous system stimulation (such as severe hemorrhage or intense fight-or-flight), how are renal blood vessels and GFR affected?",
+    "options": [
+      "Afferent arterioles strongly vasoconstrict, sharply decreasing GFR and urine output to conserve blood volume",
+      "Afferent arterioles dilate, increasing renal blood flow and GFR during severe hemorrhage.",
+      "Afferent arterioles strongly vasodilate, sharply increasing GFR and urine output",
+      "Sympathetic stimulation has no effect on renal arterioles or GFR"
+    ],
+    "answer": 0,
+    "explanation": "Afferent arterioles strongly vasoconstrict, sharply decreasing GFR and urine output to conserve blood volume.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-053",
+    "lecture": "Urinary System",
+    "topic": "Tubular reabsorption",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "How do paracellular reabsorption and transcellular reabsorption differ in the renal tubules?",
+    "options": [
+      "Paracellular reabsorption moves solutes passively between adjacent tubule cells, whereas transcellular reabsorption moves substances through the cells using membrane transporters",
+      "Paracellular reabsorption requires ATP pumps inside the nucleus, whereas transcellular reabsorption occurs only by simple diffusion",
+      "Paracellular reabsorption occurs only in the glomerulus, whereas transcellular reabsorption occurs only in the ureter",
+      "Paracellular reabsorption moves substances through cells, whereas transcellular reabsorption moves them between cells."
+    ],
+    "answer": 0,
+    "explanation": "Paracellular reabsorption moves solutes passively between adjacent tubule cells, whereas transcellular reabsorption moves substances through the cells using membrane transporters.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-054",
+    "lecture": "Urinary System",
+    "topic": "Proximal convoluted tubule",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "In a healthy person, what percentage of filtered glucose and amino acids is reabsorbed in the proximal convoluted tubule (PCT), and what is the osmolarity of tubular fluid leaving the PCT?",
+    "options": [
+      "0% reabsorbed; tubular fluid leaving the PCT is hypertonic (1,200 mOsm/L)",
+      "50% reabsorbed; tubular fluid leaving the PCT has an osmolarity of 50 mOsm/L",
+      "100% reabsorbed; tubular fluid leaving the PCT remains isotonic to blood (~300 mOsm/L)",
+      "65% reabsorbed; tubular fluid leaving the PCT is hypotonic (100 mOsm/L)"
+    ],
+    "answer": 2,
+    "explanation": "100% reabsorbed; tubular fluid leaving the PCT remains isotonic to blood (~300 mOsm/L).",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-055",
+    "lecture": "Urinary System",
+    "topic": "Hormonal regulation",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which hormone-to-action pairing accurately describes hormonal regulation of tubular reabsorption?",
+    "options": [
+      "PTH blocks water channels in the renal pelvis",
+      "Parathyroid hormone (PTH) increases Ca2+ reabsorption in the early distal convoluted tubule",
+      "Aldosterone inhibits Na+ reabsorption so large amounts of sodium are excreted in urine",
+      "ADH stimulates Ca2+ excretion in the proximal convoluted tubule"
+    ],
+    "answer": 1,
+    "explanation": "Parathyroid hormone (PTH) increases Ca2+ reabsorption in the early distal convoluted tubule.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-056",
+    "lecture": "Urinary System",
+    "topic": "ADH and water balance",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient with central diabetes insipidus cannot secrete antidiuretic hormone (ADH). How does the collecting duct respond, and what happens to daily urine volume?",
+    "options": [
+      "The collecting duct remains impermeable to water, leading to excretion of up to ~20 L/day of very dilute urine",
+      "The collecting duct becomes highly permeable to water, producing a small volume of concentrated urine.",
+      "The collecting duct inserts extra aquaporins, leading to excretion of <100 mL/day of concentrated urine",
+      "The collecting duct actively secretes large amounts of glucose into the urine"
+    ],
+    "answer": 0,
+    "explanation": "The collecting duct remains impermeable to water, leading to excretion of up to ~20 L/day of very dilute urine.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-057",
+    "lecture": "Urinary System",
+    "topic": "Tubular secretion",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "What is the primary physiological purpose of tubular secretion, and where in the nephron does most secretion occur?",
+    "options": [
+      "Transferring wastes, drugs, and excess H+ or K+ ions from peritubular capillaries into the tubular fluid; occurs mostly in the DCT and collecting duct",
+      "Filtering proteins and blood cells out of the glomerulus; occurs mostly in Bowman's capsule",
+      "Reabsorbing 100% of filtered water and glucose; occurs mostly in the renal papilla",
+      "Tubular secretion moves substances from the tubular fluid into the blood and occurs mainly in the glomerulus."
+    ],
+    "answer": 0,
+    "explanation": "Transferring wastes, drugs, and excess H+ or K+ ions from peritubular capillaries into the tubular fluid; occurs mostly in the DCT and collecting duct.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-058",
+    "lecture": "Urinary System",
+    "topic": "Urine composition",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which characteristic accurately describes normal freshly voided human urine?",
+    "options": [
+      "Contains abundant bacteria and red blood cells, average pH around 8.5, and ~50% water",
+      "Always strongly acidic (pH 2.0) and colored dark brown by biliverdin",
+      "Sterile, average pH around 6.0, ~95% water, and colored yellow by urochrome and urobilin pigments",
+      "Cloudy, strongly alkaline (pH 9), protein-rich fluid with no normal urinary pigments."
+    ],
+    "answer": 2,
+    "explanation": "Sterile, average pH around 6.0, ~95% water, and colored yellow by urochrome and urobilin pigments.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-059",
+    "lecture": "Urinary System",
+    "topic": "Urinary tract infections",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Why are females statistically much more susceptible to ascending urinary tract infections (UTIs) than males?",
+    "options": [
+      "The female bladder lies superior to the diaphragm and empties into the rectum",
+      "The female urethra is only 3–4 cm long and opens near the vagina and anus, whereas the male urethra is ~20 cm long",
+      "The female urethra is approximately 20 cm long, whereas the male urethra is approximately 3–4 cm long.",
+      "Females lack an external urethral sphincter and do not void urine"
+    ],
+    "answer": 1,
+    "explanation": "The female urethra is only 3–4 cm long and opens near the vagina and anus, whereas the male urethra is ~20 cm long.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "urinary-mastery-060",
+    "lecture": "Urinary System",
+    "topic": "Micturition",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "During micturition (urination), what sequence of bladder volumes and sphincter actions enables voiding?",
+    "options": [
+      "Stretch receptors trigger an urge at ~200 mL (irresistible above 500–600 mL); detrusor contraction plus relaxation of both internal and external urethral sphincters expels urine, leaving ~10 mL residual",
+      "The detrusor relaxes while both urethral sphincters contract to expel urine.",
+      "Stretch receptors trigger an urge at 1,500 mL; detrusor relaxes while both sphincters contract tightly",
+      "The external urethral sphincter opens automatically at 20 mL while the detrusor remains inhibited"
+    ],
+    "answer": 0,
+    "explanation": "Stretch receptors trigger an urge at ~200 mL (irresistible above 500–600 mL); detrusor contraction plus relaxation of both internal and external urethral sphincters expels urine, leaving ~10 mL residual.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-061",
+    "lecture": "Digestive System",
+    "topic": "Digestion and absorption",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which breakdown products are absorbed after lipid digestion, and what key cellular structure do phospholipids form?",
+    "options": [
+      "Fatty acids and glycerol; phospholipids form cell membrane bilayers",
+      "Monosaccharides and amino acids; phospholipids form myelin sheaths only",
+      "Nucleotides and ammonia; phospholipids form osteons",
+      "Monosaccharides and amino acids are absorbed, while phospholipids form triglyceride storage droplets."
+    ],
+    "answer": 0,
+    "explanation": "Fatty acids and glycerol; phospholipids form cell membrane bilayers.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-062",
+    "lecture": "Digestive System",
+    "topic": "Digestive processes",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Which sequence accurately orders the six basic digestive processes from start to finish?",
+    "options": [
+      "Ingestion, digestion, secretion, defecation, motility, absorption",
+      "Secretion, ingestion, absorption, digestion, motility, defecation",
+      "Ingestion, secretion, motility, digestion, absorption, defecation",
+      "Ingestion → digestion → absorption → secretion → motility → defecation."
+    ],
+    "answer": 2,
+    "explanation": "Ingestion, secretion, motility, digestion, absorption, defecation.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-063",
+    "lecture": "Digestive System",
+    "topic": "Digestive anatomy",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which pair of structures belongs to the accessory organs of digestion rather than the alimentary canal tube itself?",
+    "options": [
+      "Jejunum and ascending colon",
+      "Salivary glands and pancreas",
+      "The stomach and jejunum.",
+      "Esophagus and duodenum"
+    ],
+    "answer": 1,
+    "explanation": "Salivary glands and pancreas.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-065",
+    "lecture": "Digestive System",
+    "topic": "Swallowing",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "During the involuntary pharyngeal phase of swallowing (deglutition), how are the nasopharynx and larynx protected?",
+    "options": [
+      "The soft palate and uvula block the nasopharynx while the epiglottis blocks the larynx",
+      "The lower esophageal sphincter closes while the pyloric sphincter opens",
+      "The uvula seals the trachea while the hard palate covers the esophagus",
+      "The epiglottis closes the nasopharynx while the soft palate seals the larynx."
+    ],
+    "answer": 0,
+    "explanation": "The soft palate and uvula block the nasopharynx while the epiglottis blocks the larynx.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-066",
+    "lecture": "Digestive System",
+    "topic": "GI tract wall layers",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "How does the outer covering of the GI tract differ above versus below the diaphragm?",
+    "options": [
+      "Superior to the diaphragm it is parietal peritoneum; inferior to the diaphragm it is fibrous pericardium",
+      "There is no outer covering above the diaphragm",
+      "Superior to the diaphragm it is adventitia; inferior to the diaphragm it is serosa (visceral peritoneum)",
+      "Superior to the diaphragm it is serosa; inferior to the diaphragm it is adventitia"
+    ],
+    "answer": 2,
+    "explanation": "Superior to the diaphragm it is adventitia; inferior to the diaphragm it is serosa (visceral peritoneum).",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-067",
+    "lecture": "Digestive System",
+    "topic": "Enteric nervous system",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which enteric nervous system plexus lies within the submucosa and primarily regulates glandular secretion and muscularis mucosae contraction?",
+    "options": [
+      "Cardiac plexus",
+      "Submucosal plexus",
+      "Myenteric plexus.",
+      "Vagus nerve plexus."
+    ],
+    "answer": 1,
+    "explanation": "Submucosal plexus.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-068",
+    "lecture": "Digestive System",
+    "topic": "Peritoneum and mesentery",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which peritoneal fold suspends the small intestine from the posterior abdominal wall and carries blood vessels, lymphatics, and nerves?",
+    "options": [
+      "Mesentery",
+      "Greater omentum.",
+      "Lesser omentum.",
+      "Falciform ligament"
+    ],
+    "answer": 0,
+    "explanation": "Mesentery.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-069",
+    "lecture": "Digestive System",
+    "topic": "Gastric secretion",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which stomach cell type secretes hydrochloric acid (HCl), and what does HCl do in gastric digestion?",
+    "options": [
+      "Chief cells; HCl breaks down disaccharides into glucose in the stomach",
+      "Mucous neck cells; HCl emulsifies dietary fats and activates lipase",
+      "Enteroendocrine cells; HCl absorbs vitamin B12 directly across the gastric mucosa",
+      "Parietal cells; HCl kills microbes, denatures proteins, and activates pepsin at low pH"
+    ],
+    "answer": 3,
+    "explanation": "Parietal cells; HCl kills microbes, denatures proteins, and activates pepsin at low pH.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-070",
+    "lecture": "Digestive System",
+    "topic": "Stomach structure and motility",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Why does the stomach have three smooth muscle layers in its muscularis rather than the usual two?",
+    "options": [
+      "The third layer is striated skeletal muscle for voluntary stomach emptying",
+      "It prevents peristalsis from moving chyme into the duodenum",
+      "The added oblique layer helps churn and mix food with gastric juice into chyme",
+      "The extra oblique layer prevents mixing and moves food directly into the duodenum."
+    ],
+    "answer": 2,
+    "explanation": "The added oblique layer helps churn and mix food with gastric juice into chyme.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-071",
+    "lecture": "Digestive System",
+    "topic": "Small intestine",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which structural combination in the small intestine dramatically increases its absorptive surface area?",
+    "options": [
+      "Rugae, cardiac glands, and pyloric sphincters",
+      "Circular folds (plicae circulares), villi, and brush-border microvilli",
+      "Rugae, haustra, and cilia.",
+      "Haustra, teniae coli, and epiploic appendages"
+    ],
+    "answer": 1,
+    "explanation": "Circular folds (plicae circulares), villi, and brush-border microvilli.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-072",
+    "lecture": "Digestive System",
+    "topic": "Small intestine",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which mucosal cell type in the small intestine secretes lysozyme and antimicrobial peptides?",
+    "options": [
+      "Paneth cell",
+      "Goblet cell.",
+      "Parietal cell",
+      "Chief cell"
+    ],
+    "answer": 0,
+    "explanation": "Paneth cells are secretory cells at the base of small-intestinal crypts; they release lysozyme and other antimicrobial substances.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-073",
+    "lecture": "Digestive System",
+    "topic": "Large intestine",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "What are the teniae coli of the large intestine, and how do they relate to haustra?",
+    "options": [
+      "Three longitudinal smooth muscle bands whose tone gathers the colon wall into pouch-like haustra",
+      "Circular mucosal folds that absorb fat-soluble vitamins in the cecum",
+      "Lymphoid follicles located along the appendix that produce bile",
+      "Teniae coli are circular muscle rings that form villi in the colon."
+    ],
+    "answer": 0,
+    "explanation": "Three longitudinal smooth muscle bands whose tone gathers the colon wall into pouch-like haustra.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-074",
+    "lecture": "Digestive System",
+    "topic": "Large intestine microbiota",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which statement accurately describes the physiological role of resident bacteria in the large intestine?",
+    "options": [
+      "They secrete pepsin and hydrochloric acid to digest dietary proteins",
+      "They prevent all gas production and stop water absorption in the colon",
+      "They ferment remaining material, produce gases, and help synthesize vitamins such as vitamin K and some B vitamins",
+      "Resident bacteria produce bile and absorb most dietary proteins in the large intestine."
+    ],
+    "answer": 2,
+    "explanation": "Resident gut bacteria ferment material that escapes digestion, produce gases, and contribute to vitamin K and some B-vitamin synthesis.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-075",
+    "lecture": "Digestive System",
+    "topic": "Large intestine motility",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "What happens to stool consistency when chyme/feces moves too slowly versus too quickly through the large intestine?",
+    "options": [
+      "Transit time in the large intestine has no effect on water content or stool consistency",
+      "Increased time in the colon causes constipation; decreased time in the colon causes diarrhea",
+      "Slow transit causes diarrhea, while rapid transit causes constipation.",
+      "Increased time in the colon causes diarrhea; decreased time in the colon causes constipation"
+    ],
+    "answer": 1,
+    "explanation": "Increased time in the colon causes constipation; decreased time in the colon causes diarrhea.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-076",
+    "lecture": "Digestive System",
+    "topic": "Defecation",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which sphincter of the anal canal is composed of smooth muscle under involuntary control versus skeletal muscle under voluntary control?",
+    "options": [
+      "Internal anal sphincter is smooth muscle (involuntary); external anal sphincter is skeletal muscle (voluntary)",
+      "The internal sphincter is skeletal muscle under voluntary control; the external sphincter is smooth muscle under involuntary control.",
+      "Internal anal sphincter is skeletal muscle (voluntary); external anal sphincter is smooth muscle (involuntary)",
+      "Both internal and external anal sphincters are smooth muscle under involuntary control"
+    ],
+    "answer": 0,
+    "explanation": "Internal anal sphincter is smooth muscle (involuntary); external anal sphincter is skeletal muscle (voluntary).",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-077",
+    "lecture": "Digestive System",
+    "topic": "Pancreas",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Where is the pancreas located anatomically relative to the stomach, and what key digestive fluid components does it produce?",
+    "options": [
+      "Posterior to the stomach; it produces digestive enzymes and alkaline bicarbonate to neutralize acidic chyme",
+      "Anterior to the liver; it produces bile salts and stores glycogen",
+      "Inferior to the cecum; it produces gastric intrinsic factor and hydrochloric acid",
+      "Anterior to the stomach; it produces bile and stores insulin."
+    ],
+    "answer": 0,
+    "explanation": "Posterior to the stomach; it produces digestive enzymes and alkaline bicarbonate to neutralize acidic chyme.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-078",
+    "lecture": "Digestive System",
+    "topic": "Digestive hormones",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which hormone is produced by duodenal mucosal cells in response to acidic chyme entering the small intestine?",
+    "options": [
+      "Erythropoietin",
+      "Antidiuretic hormone (ADH)",
+      "Secretin",
+      "Gastrin"
+    ],
+    "answer": 2,
+    "explanation": "Secretin.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-079",
+    "lecture": "Digestive System",
+    "topic": "Pancreatic function",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has a blockage of the pancreatic duct so pancreatic enzymes and bicarbonate cannot reach the duodenum. What is a direct physiological consequence?",
+    "options": [
+      "Stool becomes overly hard and dry due to excessive water retention in the duodenum",
+      "Acidic chyme from the stomach is less effectively neutralized and enzymatic digestion of macronutrients in the small intestine is impaired",
+      "Acidic chyme is neutralized more rapidly and protein digestion in the stomach increases.",
+      "Gastric chief cells stop secreting hydrochloric acid immediately"
+    ],
+    "answer": 1,
+    "explanation": "Acidic chyme from the stomach is less effectively neutralized and enzymatic digestion of macronutrients in the small intestine is impaired.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "digestive-mastery-080",
+    "lecture": "Digestive System",
+    "topic": "Ileum",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "A patient has surgical removal of the distal ileum where aggregated lymphoid tissue and ileocecal junction are located. Which digestive anatomy and function is directly affected?",
+    "options": [
+      "The final segment of the small intestine meeting the large intestine at the ileocecal valve is altered, reducing terminal small-intestinal absorption and border defense",
+      "The ileum is the first part of the small intestine and connects the stomach to the duodenum.",
+      "The gastroesophageal junction is removed, causing loss of salivary amylase secretion",
+      "The gallbladder is removed, stopping all pancreatic bicarbonate secretion"
+    ],
+    "answer": 0,
+    "explanation": "The final segment of the small intestine meeting the large intestine at the ileocecal valve is altered, reducing terminal small-intestinal absorption and border defense.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-081",
+    "lecture": "Reproductive Systems",
+    "topic": "Gonads and gametes",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "What are the two primary functions of a gonad (testis or ovary), and what chromosome number do gametes contain?",
+    "options": [
+      "Produce gametes (haploid, 23 chromosomes) and secrete sex hormones",
+      "Produce somatic cells (diploid, 46 chromosomes) and secrete thyroid hormone",
+      "Store urine and secrete erythropoietin (haploid, 12 chromosomes)",
+      "Produce haploid gametes containing 46 chromosomes and secrete sex hormones."
+    ],
+    "answer": 0,
+    "explanation": "Produce gametes (haploid, 23 chromosomes) and secrete sex hormones.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-082",
+    "lecture": "Reproductive Systems",
+    "topic": "Male reproductive anatomy",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "In the scrotum, how do the cremaster muscle and dartos muscle help regulate testicular temperature?",
+    "options": [
+      "Cremaster dilates scrotal veins to increase heat loss; dartos lowers testes during cold exposure",
+      "Both muscles contract only during ejaculation to expel fluid from the prostate",
+      "Cremaster elevates testes during cold/arousal; dartos wrinkles scrotal skin to reduce heat loss",
+      "The cremaster lowers the testes in cold conditions, while the dartos smooths the scrotal skin to increase heat loss."
+    ],
+    "answer": 2,
+    "explanation": "Cremaster elevates testes during cold/arousal; dartos wrinkles scrotal skin to reduce heat loss.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-083",
+    "lecture": "Reproductive Systems",
+    "topic": "Male reproductive anatomy",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Within the testis, which cells produce sperm versus testosterone?",
+    "options": [
+      "Bulbourethral glands produce sperm; prostate cells produce testosterone",
+      "Seminiferous tubules produce sperm; interstitial (Leydig) cells produce testosterone",
+      "Sertoli cells produce testosterone, while Leydig cells produce sperm.",
+      "Interstitial (Leydig) cells produce sperm; seminiferous tubules produce testosterone"
+    ],
+    "answer": 1,
+    "explanation": "Seminiferous tubules produce sperm; interstitial (Leydig) cells produce testosterone.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-085",
+    "lecture": "Reproductive Systems",
+    "topic": "Spermatogenesis",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "How do spermatogenesis and spermiogenesis differ, and what are the three main regions of a mature sperm cell?",
+    "options": [
+      "Spermatogenesis is full sperm production including meiosis; spermiogenesis is final transformation into sperm; regions are head, midpiece, and tail",
+      "Spermatogenesis is only tail growth; spermiogenesis is mitosis of oogonia; regions are crown, neck, and root",
+      "Both terms mean identical meiotic division in the epididymis; regions are acinus, duct, and lobule",
+      "Spermiogenesis is the meiotic division that produces spermatids; spermatogenesis is only the final maturation of sperm."
+    ],
+    "answer": 0,
+    "explanation": "Spermatogenesis is full sperm production including meiosis; spermiogenesis is final transformation into sperm; regions are head, midpiece, and tail.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-086",
+    "lecture": "Reproductive Systems",
+    "topic": "Reproductive hormonal regulation",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "How does inhibin regulate male reproductive hormone signaling when sperm count is high (>20 million/mL)?",
+    "options": [
+      "Leydig cells increase inhibin secretion to stimulate maximal LH and testosterone surges",
+      "Inhibin stimulates the hypothalamus to release continuous surges of oxytocin",
+      "Sertoli cells increase inhibin secretion, inhibiting anterior pituitary FSH release to slow sperm production",
+      "Sertoli cells increase inhibin secretion to stimulate anterior pituitary FSH release."
+    ],
+    "answer": 2,
+    "explanation": "Sertoli cells increase inhibin secretion, inhibiting anterior pituitary FSH release to slow sperm production.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-087",
+    "lecture": "Reproductive Systems",
+    "topic": "Sperm transport",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "Which sequence traces sperm accurately from the testis toward the exterior of the body?",
+    "options": [
+      "Urethra → ejaculatory duct → ductus deferens → epididymis → testis",
+      "Testis → epididymis → ductus (vas) deferens → ejaculatory duct → urethra",
+      "Testis → ductus deferens → epididymis → urethra → ejaculatory duct",
+      "Epididymis → testis → ejaculatory duct → ductus deferens → seminal vesicle"
+    ],
+    "answer": 1,
+    "explanation": "Testis → epididymis → ductus (vas) deferens → ejaculatory duct → urethra.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-088",
+    "lecture": "Reproductive Systems",
+    "topic": "Spermatic cord",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which structures are contained within the spermatic cord as it ascends out of the scrotum?",
+    "options": [
+      "Ductus deferens, testicular artery, veins, autonomic nerves, lymphatics, and cremaster muscle",
+      "Ureter, renal artery, autonomic nerves, and the round ligament.",
+      "Ureter, renal artery, ovarian vein, and round ligament",
+      "Fallopian tube, fimbriae, cervix, and myometrium"
+    ],
+    "answer": 0,
+    "explanation": "Ductus deferens, testicular artery, veins, autonomic nerves, lymphatics, and cremaster muscle.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-089",
+    "lecture": "Reproductive Systems",
+    "topic": "Accessory glands",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "How do the secretions of the seminal vesicles and prostate gland complement each other in semen?",
+    "options": [
+      "Seminal vesicles provide alkaline fluid, fructose, prostaglandins, and clotting proteins; prostate provides milky fluid with proteolytic enzymes (PSA) to reliquefy semen and seminalplasmin",
+      "Seminal vesicles produce sperm cells; prostate stores mature ova",
+      "Seminal vesicles secrete hydrochloric acid; prostate secretes bile salts",
+      "Seminal vesicles provide PSA and proteolytic enzymes; the prostate supplies fructose and prostaglandins."
+    ],
+    "answer": 0,
+    "explanation": "Seminal vesicles provide alkaline fluid, fructose, prostaglandins, and clotting proteins; prostate provides milky fluid with proteolytic enzymes (PSA) to reliquefy semen and seminalplasmin.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-090",
+    "lecture": "Reproductive Systems",
+    "topic": "Accessory glands",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which paired glands secrete watery alkaline mucus into the urethra to lubricate and neutralize urethral acidity?",
+    "options": [
+      "Parotid glands",
+      "Adrenal glands",
+      "Bulbourethral (Cowper's) glands",
+      "The prostate glands secrete acidic mucus to lubricate and neutralize the urethra."
+    ],
+    "answer": 2,
+    "explanation": "Bulbourethral (Cowper's) glands.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-091",
+    "lecture": "Reproductive Systems",
+    "topic": "Semen analysis",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "According to the course reference, what sperm concentration is considered typical, and below what count is male infertility generally indicated?",
+    "options": [
+      "Normal is ~500–800 million sperm/mL; <250 million sperm/mL indicates infertility",
+      "Normal is ~50–150 million sperm/mL; <20 million sperm/mL indicates infertility",
+      "Normal is approximately 5–10 million sperm/mL; below 1 million sperm/mL indicates infertility.",
+      "Normal is ~1–2 million sperm/mL; <100,000 sperm/mL indicates infertility"
+    ],
+    "answer": 1,
+    "explanation": "This question follows the course reference values: approximately 50–150 million sperm/mL, with a stated threshold below 20 million/mL. Clinical reference ranges may vary by guideline and date.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-092",
+    "lecture": "Reproductive Systems",
+    "topic": "Female reproductive anatomy",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which female reproductive ligament anchors the ovary to the lateral pelvic wall?",
+    "options": [
+      "Suspensory ligament",
+      "Round ligament of the uterus.",
+      "Ovarian ligament proper",
+      "Inguinal ligament"
+    ],
+    "answer": 0,
+    "explanation": "Suspensory ligament.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-093",
+    "lecture": "Reproductive Systems",
+    "topic": "Gametogenesis",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "How does ovarian oocyte supply compare with male sperm production across the lifespan?",
+    "options": [
+      "Females are born with all ova (~2 million at birth, ~40,000 by puberty, ~400 maturing), whereas males produce millions of sperm daily starting at puberty",
+      "Males are born with all sperm cells at birth, whereas females produce millions of new oogonia daily from bone marrow",
+      "Both sexes release ~400 gametes per month starting at menarche",
+      "Males are born with all their sperm, whereas females continuously produce new oocytes after puberty."
+    ],
+    "answer": 0,
+    "explanation": "Females are born with all ova (~2 million at birth, ~40,000 by puberty, ~400 maturing), whereas males produce millions of sperm daily starting at puberty.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-094",
+    "lecture": "Reproductive Systems",
+    "topic": "Ovarian cycle",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "What happens to the ovarian follicle after ovulation releases the secondary oocyte?",
+    "options": [
+      "The remaining follicle turns into a primary spermatocyte and enters the fallopian tube",
+      "All remaining follicles immediately mature into secondary oocytes in the same cycle",
+      "The remaining follicle becomes the corpus luteum, while other growing follicles that did not ovulate degenerate",
+      "The remaining follicle becomes the corpus albicans immediately, while all other follicles mature in the same cycle."
+    ],
+    "answer": 2,
+    "explanation": "The remaining follicle becomes the corpus luteum, while other growing follicles that did not ovulate degenerate.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-095",
+    "lecture": "Reproductive Systems",
+    "topic": "Gametogenesis",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "How does female oogenesis differ from male spermatogenesis regarding functional gametes produced per meiotic sequence?",
+    "options": [
+      "Both processes produce identical numbers of diploid somatic cells",
+      "Oogenesis yields one functional ovum and small polar bodies, whereas spermatogenesis yields sperm cells",
+      "Oogenesis produces four functional ova, whereas spermatogenesis produces one sperm and three polar bodies.",
+      "Oogenesis yields four motile flagellated ova, whereas spermatogenesis yields one polar body"
+    ],
+    "answer": 1,
+    "explanation": "Oogenesis yields one functional ovum and small polar bodies, whereas spermatogenesis yields sperm cells.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-096",
+    "lecture": "Reproductive Systems",
+    "topic": "Uterine tubes",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "In the uterine (fallopian) tubes, what are the roles of fimbriae, ciliated columnar cells, and secretory (peg) cells?",
+    "options": [
+      "Fimbriae sweep to pick up ova at ovulation; ciliated cells help move the oocyte/embryo; peg cells provide fluid and nutrients",
+      "Fimbriae secrete hormones, ciliated cells nourish sperm, and peg cells form the zona pellucida.",
+      "Fimbriae contract to expel menstrual blood; ciliated cells secrete progesterone; peg cells form the placenta",
+      "Fimbriae secrete estrogen; ciliated cells absorb sperm tails; peg cells line the vagina"
+    ],
+    "answer": 0,
+    "explanation": "Fimbriae sweep to pick up ova at ovulation; ciliated cells help move the oocyte/embryo; peg cells provide fluid and nutrients.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-097",
+    "lecture": "Reproductive Systems",
+    "topic": "Uterine anatomy",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which three layers make up the uterine wall from outermost to innermost?",
+    "options": [
+      "Perimetrium, myometrium, and endometrium",
+      "Endometrium, myometrium, and perimetrium",
+      "Myometrium, serosa, and stratum basalis",
+      "Myometrium → perimetrium → endometrium."
+    ],
+    "answer": 0,
+    "explanation": "Perimetrium, myometrium, and endometrium.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-098",
+    "lecture": "Reproductive Systems",
+    "topic": "Endometrial cycle",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "How do the stratum functionalis and stratum basalis of the endometrium differ during the menstrual cycle?",
+    "options": [
+      "Stratum functionalis is permanent and never changes; stratum basalis is shed every 28 days",
+      "Both layers are composed of skeletal muscle that contracts during labor",
+      "Stratum functionalis is shed during menstruation; stratum basalis is the permanent layer that regenerates the stratum functionalis",
+      "The stratum basalis is shed during menstruation, while the stratum functionalis is permanent and regenerates it."
+    ],
+    "answer": 2,
+    "explanation": "Stratum functionalis is shed during menstruation; stratum basalis is the permanent layer that regenerates the stratum functionalis.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-099",
+    "lecture": "Reproductive Systems",
+    "topic": "Uterine anatomy",
+    "type": "single",
+    "difficulty": "Medium",
+    "prompt": "Which layer of the uterus is composed of three layers of smooth muscle and contracts during labor to expel the fetus?",
+    "options": [
+      "Perimetrium",
+      "Myometrium",
+      "Broad ligament.",
+      "Endometrium"
+    ],
+    "answer": 1,
+    "explanation": "Myometrium.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
+  },
+  {
+    "id": "repro-mastery-100",
+    "lecture": "Reproductive Systems",
+    "topic": "Vaginal anatomy",
+    "type": "single",
+    "difficulty": "Hard",
+    "prompt": "What epithelium lines the vaginal mucosa, and how does glycogen breakdown in the vagina affect its pH?",
+    "options": [
+      "Non-keratinized stratified squamous epithelium; glycogen breakdown produces an acidic pH",
+      "Simple cuboidal epithelium; glycogen breakdown makes the vagina strongly alkaline (pH 10)",
+      "Simple squamous epithelium; glycogen breakdown makes the vagina neutral (pH 7.4)",
+      "Pseudostratified ciliated columnar epithelium; glycogen breakdown makes the vagina strongly basic (pH 9)"
+    ],
+    "answer": 0,
+    "explanation": "Non-keratinized stratified squamous epithelium; glycogen breakdown produces an acidic pH.",
+    "source": {
+      "file": "ANAT1009 Mastery Question Bank (user-provided)"
+    }
   }
 ]

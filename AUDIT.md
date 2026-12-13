@@ -82,3 +82,47 @@ The simulation checks that every category has at least its required number befor
 - All questions include a source reference.
 - The 11 blueprint category quotas sum to exactly 110 and every category has a sufficient pool.
 - JavaScript syntax check passed. A full interactive browser test could not be completed in this environment, so test the deployed GitHub Pages version before relying on it for a timed mock exam.
+
+
+## Mastery question-bank integration (v10)
+
+- Imported source set: 100 questions across five body systems (20 each).
+- Added after semantic deduplication: 90 questions.
+- Excluded as substantially repetitive with existing questions: 10.
+- Corrected repeated answer options: replaced duplicate correct-answer distractors with distinct distractors.
+- Every imported question is categorized by body system and subtopic, with a source note identifying the user-provided mastery question bank.
+- Imported question explanations use concise core-concept feedback. The original source did not include slide/page citations, so these questions identify the source document without inventing slide references.
+- Existing 110-question exam blueprint and category quotas were not changed. The new questions expand the pools available to the relevant system categories.
+
+
+## v10 updated bank and exam-pool validation
+
+- Previous bank: 379 questions.
+- Mastery set reviewed: 100 questions.
+- Added: 90 questions.
+- Excluded as semantically repetitive: 10 questions (listed in `MASTERY-IMPORT-REPORT.json`).
+- Final bank: **469 questions**.
+- Imported question distribution: Cardiovascular 15; Lymphatic 17; Urinary 20; Digestive 19; Reproductive 19.
+- Repaired repeated answer choices in the imported source and checked all imported questions for four distinct options and valid answer indices.
+- Corrected the Paneth-cell wording: Paneth cells secrete lysozyme and antimicrobial peptides; they are not phagocytes.
+- Clarified the sperm-count item as a course-reference value rather than a universal current clinical diagnostic threshold.
+- Existing exam blueprint remains 110 questions and its category quotas are unchanged. All categories have sufficient pools after import.
+
+### Updated exam pool counts
+
+| Exam category | Required | Available | Topic labels |
+|---|---:|---:|---:|
+| Introduction | 5 | 26 | 10 |
+| Tissues, skin & membranes | 4 | 26 | 10 |
+| Skeletal + Muscular | 6 | 50 | 22 |
+| Nervous | 11 | 54 | 25 |
+| Respiratory + Acid-Base | 9 | 51 | 27 |
+| Cardiovascular | 21 | 63 | 29 |
+| Lymphatic | 7 | 41 | 19 |
+| Endocrine | 14 | 27 | 16 |
+| Digestive | 13 | 44 | 25 |
+| Urinary | 7 | 45 | 30 |
+| Reproductive | 13 | 42 | 24 |
+| **Total** | **110** | **469** | — |
+
+Technical checks performed: JSON parsed; question IDs unique; imported questions have four distinct options and valid answer indices; exam quotas sum to 110 and all category pools meet their quotas; JavaScript syntax check passed. A full interactive browser test remains to be performed after deployment.
